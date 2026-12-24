@@ -31,6 +31,10 @@
 
 #include <string>
 #include <fstream>
+#include <vector>
+
+#include <QString>
+
 #include "MidiEvent.h"
 #include "MidiTrack.h"
 #include "Merge.h"
@@ -66,8 +70,26 @@ public:
     void setLogLevel(int level){CMidiTrack::setLogLevel(level);}
     midiErrors_t getMidiError() { return m_midiError;}
     int numberOfTracks() const {return m_numberOfTracks;}
-    
+
+    // Lyrics (experimental). The tracks register every lyric (FF 05) and text (FF 01)
+    // event here while the file is read and put its index into a MIDI_PB_lyric event.
+    // Once the whole file is read finalizeLyrics() works out the text to display.
+    static int addLyric(const std::string &rawText, int track, int absoluteTime, bool isLyricEvent);
+    // The cleaned up syllable to show for the given index; empty means show nothing.
+    static QString lyric(int index);
+
 private:
+    struct LyricEntry {
+        QString text;       // decoded text with karaoke markers still in place
+        QString display;    // what to draw (filled in by finalizeLyrics)
+        int track;
+        int absoluteTime;
+        bool isLyricEvent;  // FF 05 rather than FF 01
+    };
+    static void clearLyrics();
+    static void finalizeLyrics();
+    static std::vector<LyricEntry> m_lyrics;
+
     bool checkMidiEventFromStream(int streamIdx);
     CMidiEvent fetchMidiEventFromStream(int streamIdx);
     void midiError(midiErrors_t error) {m_midiError = error;}

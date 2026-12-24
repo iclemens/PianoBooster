@@ -27,6 +27,7 @@
 /*********************************************************************************/
 
 #include "MidiTrack.h"
+#include "MidiFile.h"
 #include "Util.h"
 #include "StavePosition.h"
 
@@ -298,13 +299,16 @@ void CMidiTrack::readMetaEvent(byte_t type)
         break;
 
     case METATEXT:                      /* Text Event */
-        text = readTextEvent();
-        __dt(ppDebugTrack(2,"Text %s", text.c_str()));
-        break;
-
     case METALYRIC:                         /* Lyric */
         text = readTextEvent();
-        __dt(ppDebugTrack(2,"Lyric %s", text.c_str()));
+        __dt(ppDebugTrack(2, type == METALYRIC ? "Lyric %s" : "Text %s", text.c_str()));
+        if (failed())
+            break;
+        // Karaoke files often use text events for the lyrics, so keep both kinds
+        // and let CMidiFile::finalizeLyrics() decide which ones are displayed.
+        event.metaEvent(readDeltaTime(), MIDI_PB_lyric,
+                        CMidiFile::addLyric(text, m_trackNumber, m_currentTime, type == METALYRIC), 0);
+        m_trackEventQueue->push(event);
         break;
 
     case METAMARKER:

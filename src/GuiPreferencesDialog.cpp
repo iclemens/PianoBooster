@@ -135,6 +135,8 @@ bool GuiPreferencesOptionPage::apply()
 {
     Cfg::experimentalNoteLength = ui()->showNoteLengthCheck->isChecked();
     m_settings->setValue("Score/ShowNoteLength", Cfg::experimentalNoteLength);
+    Cfg::experimentalLyrics = ui()->showLyricsCheck->isChecked();
+    m_settings->setValue("Score/ShowLyrics", Cfg::experimentalLyrics);
     m_song->cfg_timingMarkersFlag = ui()->timingMarkersCheck->isChecked();
     m_settings->setValue("Score/TimingMarkers", m_song->cfg_timingMarkersFlag );
     m_settings->setNoteNamesEnabled( ui()->showNoteNamesCheck->isChecked());
@@ -152,6 +154,7 @@ bool GuiPreferencesOptionPage::apply()
 void GuiPreferencesOptionPage::reset()
 {
     ui()->showNoteLengthCheck->setChecked(Cfg::experimentalNoteLength);
+    ui()->showLyricsCheck->setChecked(Cfg::experimentalLyrics);
     ui()->timingMarkersCheck->setChecked(m_song->cfg_timingMarkersFlag);
     ui()->showNoteNamesCheck->setChecked(m_settings->isNoteNamesEnabled());
     ui()->courtesyAccidentalsCheck->setChecked(m_settings->displayCourtesyAccidentals());

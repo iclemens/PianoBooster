@@ -42,12 +42,9 @@ typedef unsigned char guint8;
 whichPart_t CDraw::m_displayHand;
 int CDraw::m_forceCompileRedraw;
 
-CDraw::CDraw(CSettings* settings)
 #ifndef NO_USE_FTGL
-    :font(nullptr)
-#endif
+static QString findFontPath()
 {
-#ifndef NO_USE_FTGL
     static const auto fontPaths = std::array<QString, 7>{
         Util::dataDir(QStringLiteral("fonts")) + QStringLiteral("/DejaVuSans.ttf"),
         QStringLiteral("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"),
@@ -58,11 +55,66 @@ CDraw::CDraw(CSettings* settings)
         QStringLiteral("/usr/local/share/fonts/dejavu/DejaVuSans.ttf"),
     };
     for (const auto &path : fontPaths) {
-        if (QFile::exists(path)) {
-            font = new FTBitmapFont(path.toUtf8().data());
-            break;
-        }
+        if (QFile::exists(path))
+            return path;
     }
+    return QString();
+}
+#endif
+
+#define LYRIC_FONT_SIZE 14
+// the baselines of the two lyric rows, relative to the centre between the staves
+static constexpr float lyricRowY[2] = { 3.0f, -15.0f };
+
+#ifndef NO_USE_FTGL
+FTFont *CDraw::lyricFont()
+{
+    // shared by all the scrolls, created on first use
+    static FTFont *const font = [] {
+        auto *const lyricFont = new FTBitmapFont(findFontPath().toUtf8().data());
+        const auto size = static_cast<unsigned int>(LYRIC_FONT_SIZE * qGuiApp->devicePixelRatio());
+        lyricFont->FaceSize(size, size);
+        return lyricFont;
+    }();
+    return font;
+}
+#endif
+
+float CDraw::lyricWidth(const QString &text)
+{
+#ifndef NO_USE_FTGL
+    // the font is sized in device pixels but the score is laid out in logical ones
+    return lyricFont()->Advance(text.toUtf8().constData()) / static_cast<float>(qGuiApp->devicePixelRatio());
+#else
+    return static_cast<float>(text.size()) * LYRIC_FONT_SIZE * 0.6f;
+#endif
+}
+
+void CDraw::drawLyric(CSymbol symbol, float x)
+{
+#ifndef NO_USE_FTGL
+    const auto text = CMidiFile::lyric(symbol.getLyricIndex());
+    if (text.isEmpty())
+        return;
+    const auto row = symbol.getLyricRow() == 0 ? 0 : 1;
+    drColor(Cfg::colorTheme().noteNameColor);
+    glRasterPos2f(x - lyricWidth(text) / 2.0f, lyricRowY[row]);
+    lyricFont()->Render(text.toUtf8().constData());
+#else
+    Q_UNUSED(symbol)
+    Q_UNUSED(x)
+#endif
+}
+
+CDraw::CDraw(CSettings* settings)
+#ifndef NO_USE_FTGL
+    :font(nullptr)
+#endif
+{
+#ifndef NO_USE_FTGL
+    const auto fontPath = findFontPath();
+    if (!fontPath.isEmpty())
+        font = new FTBitmapFont(fontPath.toUtf8().data());
     if (!font) {
         ppLogError("Font DejaVuSans.ttf was not found!");
         exit(EXIT_FAILURE);
@@ -776,6 +828,10 @@ void CDraw::drawSymbol(CSymbol symbol, float x, float y, CSlot* slot)
             drColor(colorTheme.beatMarkerColor);
             oneLine(x, CStavePos(PB_PART_right, m_beatMarkerHeight).getPosYRelative(), x, CStavePos(PB_PART_left, -m_beatMarkerHeight).getPosYRelative());
             glDisable (GL_LINE_STIPPLE);
+            break;
+
+        case PB_SYMBOL_lyric:
+            drawLyric(symbol, x);
             break;
 
          case PB_SYMBOL_playingZone:

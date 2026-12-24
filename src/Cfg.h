@@ -175,6 +175,7 @@ public:
     static int logLevel;
     static bool experimentalTempo;
     static bool experimentalNoteLength;
+    static bool experimentalLyrics;
     static int experimentalSwapInterval;
     static int tickRate;
     static bool useLogFile;

@@ -56,6 +56,7 @@
 #define MIDI_PB_keySignature        0x0ff6
 #define MIDI_PB_collateRawMidiData  0x0ff7
 #define MIDI_PB_outputRawMidiData   0x0ff8  // Raw data is used for used for a SYSTEM_EVENT
+#define MIDI_PB_lyric               0x0ff9  // A lyric or karaoke text event, data1 is the index from CMidiFile::addLyric()
 
 /*===================================*/
 /*                                   */
@@ -288,6 +289,7 @@ public:
          case MIDI_PB_keySignature:      r = "MIDI_PB_keySignature";break;
          case MIDI_PB_collateRawMidiData:r = "MIDI_PB_collateRawMidiData";break;
          case MIDI_PB_outputRawMidiData: r = "MIDI_PB_outputRawMidiData";break;
+         case MIDI_PB_lyric:             r = "MIDI_PB_lyric";break;
 
            //      case MIDI_SYSEXEVENT:           r = "MIDI_SYSEXEVENT";break;
          case METAEVENT:                 r = "METAEVENT";break;

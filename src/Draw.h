@@ -113,11 +113,17 @@ protected:
 #ifndef NO_USE_FTGL
     void renderText(float x, float y, const char* s);
 #endif
+    // the width a lyric syllable takes up on the score (experimental)
+    static float lyricWidth(const QString &text);
     CSettings* m_settings;
 
 private:
     Q_OBJECT
     void drawStaveNoteName(CSymbol symbol, float x, float y);
+    void drawLyric(CSymbol symbol, float x);
+#ifndef NO_USE_FTGL
+    static FTFont *lyricFont();
+#endif
     bool drawNote(CSymbol* symbol, float x, float y, CSlot* slot, CColor color, bool playable);
 
     void checkAccidental(CSymbol symbol, float x, float y);

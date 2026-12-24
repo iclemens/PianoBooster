@@ -92,6 +92,7 @@ private:
     };
 
     void compileSlot(CSlotDisplayList info);
+    void assignLyricRows(CSlot *slot);
     bool validPianistChord(int index);
     bool insertSlots();
     void removeSlots();
@@ -114,6 +115,8 @@ private:
     bool m_show; // set to true to show on the screen
     float m_noteSpacingFactor;
     float m_ppqnFactor; // if PulsesPerQuarterNote is 96 then the factor is 1.0
+    float m_slotX;           // the x position of the last inserted slot, used to lay out lyrics
+    float m_lyricRowEnd[2];  // where the last lyric on each row ends
 };
 
 #endif //__SCROLL_H__

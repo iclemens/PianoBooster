@@ -47,6 +47,7 @@ typedef enum
     PB_SYMBOL_beatMarker,
     PB_SYMBOL_playingZone,
     PB_SYMBOL_theEndMarker,
+    PB_SYMBOL_lyric,                // A lyric syllable (experimental), see CSymbol::lyric()
 
     PB_SYMBOL_noteHead,             // ONLY ADD NOTES BELOW THIS MAKER
     PB_SYMBOL_demisemiquaver,       // Demisemiquaver / Thirty-second note
@@ -92,6 +93,25 @@ public:
     {
         init();
     }
+
+    ////////////////////////////////////////////////////////////////////////////////
+    //@brief creates a lyric syllable
+    //@param lyricIndex the index returned by CMidiFile::addLyric()
+    static CSymbol lyric(int lyricIndex)
+    {
+        CSymbol symbol;
+        symbol.m_symbolType = PB_SYMBOL_lyric;
+        // CSlot::addSymbol() sorts by note: keep lyrics after all the notes in a slot,
+        // as code such as CNotation::calculateScoreNoteLength() expects notes first
+        symbol.m_midiNote = lyricSortNote;
+        symbol.m_lyricIndex = lyricIndex;
+        return symbol;
+    }
+
+    int getLyricIndex() {return m_lyricIndex;}
+    // the lyric row (0 or 1); alternate rows keep closely spaced syllables apart
+    int getLyricRow() {return m_lyricRow;}
+    void setLyricRow(int row) {m_lyricRow = row;}
 
     CSymbol(musicalSymbol_t type,  CStavePos stavePos, CColor color = Cfg::colorTheme().noteColor)
     {
@@ -178,7 +198,11 @@ private:
         m_pianistTiming = NOT_USED;
         setIndex(0,0);
         m_accidentalModifer = PB_ACCIDENTAL_MODIFER_noChange;
+        m_lyricIndex = -1;
+        m_lyricRow = 0;
     }
+
+    static constexpr int lyricSortNote = 128; // above every MIDI note
 
     CStavePos m_stavePos;
     musicalSymbol_t m_symbolType;
@@ -191,6 +215,8 @@ private:
     qint64 m_pianistTiming;
     int m_index;  // the number of the note per hand starting from the bottom.
     int m_total;  // the number of the notes per hand;
+    int m_lyricIndex; // for PB_SYMBOL_lyric: the index from CMidiFile::addLyric()
+    int m_lyricRow;   // for PB_SYMBOL_lyric: the row to draw it on
 };
 
 #endif // _SYMBOL_H_

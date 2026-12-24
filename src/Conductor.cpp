@@ -992,6 +992,10 @@ void CConductor::realTimeEngine(qint64 mSecTicks)
             ppLogDebug("MIDI Time Signature %d/%d", m_nextMidiEvent.data1(),m_nextMidiEvent.data2());
 
         }
+        else if (type == MIDI_PB_lyric)
+        {
+            // only used by the score: nothing to play
+        }
         else if ( type != MIDI_NONE )   // this marks the end of the piece of music
         {
             int channel = m_nextMidiEvent.channel();

@@ -29,6 +29,8 @@
 #include "Cfg.h"
 #include "Scroll.h"
 
+#include <limits>
+
 //#define NOTE_AHEAD_GAP          50
 //#define NOTE_BEHIND_GAP          14
 
@@ -61,6 +63,31 @@ void CScroll::compileSlot(CSlotDisplayList info)
     */
     glCallList (info.m_nextDisplayListId);    /* Automatically draw the next slot even if it is not there yet */
     glEndList ();
+}
+
+/*! Put each lyric on the first row where it does not run into the previous one,
+ *  so that syllables sung in quick succession alternate between the two rows
+ */
+void CScroll::assignLyricRows(CSlot *slot)
+{
+    static constexpr float minGap = 4.0f;
+    for (int i = 0; i < slot->length(); i++)
+    {
+        CSymbol *symbol = slot->getSymbolPtr(i);
+        if (symbol->getType() != PB_SYMBOL_lyric)
+            continue;
+        const float halfWidth = lyricWidth(CMidiFile::lyric(symbol->getLyricIndex())) / 2.0f;
+        const float left = m_slotX - halfWidth;
+        int row;
+        if (left >= m_lyricRowEnd[0] + minGap)
+            row = 0;
+        else if (left >= m_lyricRowEnd[1] + minGap)
+            row = 1;
+        else // both rows are crowded: use the one that clears first
+            row = m_lyricRowEnd[0] <= m_lyricRowEnd[1] ? 0 : 1;
+        symbol->setLyricRow(row);
+        m_lyricRowEnd[row] = m_slotX + halfWidth;
+    }
 }
 
 /*! Insert a symbol into the display list
@@ -99,6 +126,8 @@ bool CScroll::insertSlots()
 
         m_deltaHead += info.getDeltaTime() * SPEED_ADJUST_FACTOR;
 
+        m_slotX += static_cast<float>(info.getDeltaTime()) * m_noteSpacingFactor;
+        assignLyricRows(&info);
         compileSlot(info);
 
         m_scrollQueue->push(info);
@@ -394,6 +423,8 @@ void CScroll::reset()
     m_symbolID = 0;
 
     m_scrollQueue->clear();
+    m_slotX = 0.0f;
+    m_lyricRowEnd[0] = m_lyricRowEnd[1] = std::numeric_limits<float>::lowest();
     m_ppqnFactor = static_cast<float>(DEFAULT_PPQN) / static_cast<float>(CMidiFile::getPulsesPerQuarterNote());
     m_noteSpacingFactor = m_ppqnFactor * HORIZONTAL_SPACING_FACTOR;
 }

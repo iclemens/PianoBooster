@@ -156,6 +156,7 @@ QtWindow::QtWindow(CSettings *settings, QtUtilities::QtSettings *qtSettings, QWi
     m_song->setLatencyFix(m_settings->value("Midi/Latency", 0).toInt());
 
     Cfg::experimentalNoteLength = m_settings->value("Score/ShowNoteLength", Cfg::experimentalNoteLength).toBool();
+    Cfg::experimentalLyrics = m_settings->value("Score/ShowLyrics", Cfg::experimentalLyrics).toBool();
     m_song->cfg_timingMarkersFlag = m_settings->value("Score/TimingMarkers", m_song->cfg_timingMarkersFlag ).toBool();
     m_song->cfg_stopPointMode = static_cast<stopPointMode_t> (m_settings->value("Score/StopPointMode", m_song->cfg_stopPointMode ).toInt());
     m_song->cfg_rhythmTapping = static_cast<rhythmTapping_t> (m_settings->value("Score/RtyhemTappingMode", m_song->cfg_rhythmTapping ).toInt());
@@ -195,6 +196,7 @@ void QtWindow::displayUsage()
     fprintf(stdout, "Usage: pianobooster [flags] [midifile]\n");
     fprintf(stdout, "  -d, --debug             Increase the debug level.\n");
     fprintf(stdout, "      --Xnote-length      Displays the note length (experimental)\n");
+    fprintf(stdout, "      --Xlyrics           Displays the lyrics under the notes (experimental)\n");
     fprintf(stdout, "  -h, --help              Displays this help message.\n");
     fprintf(stdout, "  -v, --version           Displays version number and then exits.\n");
     fprintf(stdout, "  -l   --log              Write debug info to the \"pb.log\" log file.\n");
@@ -293,6 +295,8 @@ void QtWindow::decodeCommandLine()
                 Cfg::logLevel++;
             else if (arg.startsWith("--Xnote-length"))
                 Cfg::experimentalNoteLength = true;
+            else if (arg.startsWith("--Xlyrics"))
+                Cfg::experimentalLyrics = true;
             else if (arg.startsWith("--Xtick-rate")) {
                 if (validateIntegerParamWithMessage(arg)) {
                     Cfg::tickRate = decodeIntegerParam(arg, 12);

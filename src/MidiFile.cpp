@@ -20,9 +20,92 @@
 */
 #include <QMessageBox>
 
+#include <algorithm>
+
 #include "MidiFile.h"
 
 int CMidiFile::m_ppqn = DEFAULT_PPQN;
+std::vector<CMidiFile::LyricEntry> CMidiFile::m_lyrics;
+
+int CMidiFile::addLyric(const std::string &rawText, int track, int absoluteTime, bool isLyricEvent)
+{
+    // MIDI files do not say which encoding they use: prefer UTF-8 and fall back to Latin-1
+    auto text = QString::fromUtf8(rawText.data(), static_cast<qsizetype>(rawText.size()));
+    if (text.contains(QChar::ReplacementCharacter))
+        text = QString::fromLatin1(rawText.data(), static_cast<qsizetype>(rawText.size()));
+    m_lyrics.push_back(LyricEntry{text, QString(), track, absoluteTime, isLyricEvent});
+    return static_cast<int>(m_lyrics.size() - 1);
+}
+
+QString CMidiFile::lyric(int index)
+{
+    if (index < 0 || static_cast<std::size_t>(index) >= m_lyrics.size())
+        return QString();
+    return m_lyrics[static_cast<std::size_t>(index)].display;
+}
+
+void CMidiFile::clearLyrics()
+{
+    m_lyrics.clear();
+}
+
+// Decides which of the collected text events are lyrics and how each syllable is shown.
+// Two conventions are handled:
+//  - lyric events (FF 05): a syllable ending in a space ends a word, "\r" or "\n" ends a line
+//  - karaoke .kar files that use text events (FF 01): "@" starts a header field, a leading
+//    "/" or "\\" starts a new line or paragraph and a leading space starts a new word
+// Lyric events are used when a file has any; text events only when there are enough of
+// them to look like karaoke rather than comments.
+void CMidiFile::finalizeLyrics()
+{
+    static const auto isLineBreak = [](QChar c) { return c == u'\r' || c == u'\n'; };
+    static const auto isMarker = [](QChar c) { return c == u'/' || c == u'\\'; };
+
+    const auto hasLyricEvents = std::any_of(m_lyrics.cbegin(), m_lyrics.cend(), [](const LyricEntry &e) { return e.isLyricEvent; });
+    const auto isCandidate = [hasLyricEvents](const LyricEntry &e) {
+        if (e.isLyricEvent != hasLyricEvents || e.text.startsWith(u'@'))
+            return false;
+        // a multi-word text right at the start is a title or copyright notice, not a lyric
+        return !(e.absoluteTime == 0 && e.text.trimmed().contains(u' '));
+    };
+    if (!hasLyricEvents) {
+        static constexpr auto minKaraokeTextEvents = 10;
+        if (std::count_if(m_lyrics.cbegin(), m_lyrics.cend(), isCandidate) < minKaraokeTextEvents) {
+            for (auto &e : m_lyrics)
+                e.display.clear();
+            return;
+        }
+    }
+
+    for (std::size_t i = 0; i < m_lyrics.size(); ++i) {
+        auto &entry = m_lyrics[i];
+        entry.display.clear();
+        if (!isCandidate(entry))
+            continue;
+        auto core = entry.text;
+        core.removeIf(isLineBreak);
+        while (!core.isEmpty() && isMarker(core.front()))
+            core.remove(0, 1);
+        core = core.trimmed();
+        if (core.isEmpty())
+            continue; // only a line break
+        // does the word carry on in the next syllable of the same track?
+        auto endsWord = entry.text.isEmpty() || entry.text.back().isSpace() || isLineBreak(entry.text.back())
+                        || !core.back().isLetter();
+        if (!endsWord) {
+            endsWord = true; // the last syllable of a track ends its word
+            for (auto j = i + 1; j < m_lyrics.size(); ++j) {
+                const auto &next = m_lyrics[j];
+                if (next.track != entry.track || !isCandidate(next))
+                    continue;
+                const auto c = next.text.isEmpty() ? QChar(u' ') : next.text.front();
+                endsWord = c.isSpace() || isMarker(c) || isLineBreak(c);
+                break;
+            }
+        }
+        entry.display = endsWord ? core : core + u'-';
+    }
+}
 
 /* Read 16 bits from the Standard MIDI file */
 int CMidiFile::readWord(void)
@@ -102,6 +185,7 @@ void CMidiFile::rewind()
 
     midiError(SMF_NO_ERROR);
     m_ppqn = DEFAULT_PPQN;
+    clearLyrics();
 
     m_file.seekg (0, std::ios::beg);
 
@@ -141,6 +225,7 @@ void CMidiFile::rewind()
         m_file.seekg (filePos, std::ios::beg);
     }
     m_songTitle = m_tracks[0]->getTrackName();
+    finalizeLyrics();
     initMergedEvents();
 }
 

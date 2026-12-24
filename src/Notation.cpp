@@ -267,6 +267,24 @@ void CNotation::findNoteSlots()
             m_bar.setTimeSig(midi.data1(), midi.data2());
         } else if (midi.type() == MIDI_PB_keySignature) {
             CStavePos::setKeySignature(midi.data1(), midi.data2());
+        } else if (midi.type() == MIDI_PB_lyric) {
+            if (!Cfg::experimentalLyrics || CMidiFile::lyric(midi.data1()).isEmpty())
+                continue;
+            const auto lyric = CSymbol::lyric(midi.data1());
+            if (m_currentSlot.length() > 0 && m_currentDeltaTime == 0) {
+                // sung on the chord that has just started
+                m_currentSlot.addSymbol(lyric);
+                continue;
+            }
+            // otherwise it starts a slot of its own; notes at the same time join it
+            if (m_currentSlot.length() > 0) {
+                m_currentSlot.analyse();
+                m_slotQueue->push(m_currentSlot);
+                m_currentSlot.clear();
+            }
+            m_currentSlot.addSymbol(lyric);
+            m_currentSlot.addDeltaTime(m_currentDeltaTime);
+            m_currentDeltaTime = 0;
         } else if (midi.type() == MIDI_NOTE_ON) {
             const auto hand = CNote::findHand( midi, m_displayChannel, PB_PART_both);
             if (hand == PB_PART_none) {
