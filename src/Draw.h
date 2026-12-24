@@ -123,13 +123,27 @@ private:
     void drawLyric(CSymbol symbol, float x);
 #ifndef NO_USE_FTGL
     static FTFont *lyricFont();
+    // the SMuFL music font (Bravura) used for notes, clefs and accidentals, or nullptr
+    // when it is missing, in which case the symbols are drawn by hand as before
+    static FTFont *musicFont();
+    static void drawGlyph(wchar_t glyph, float x, float y);
 #endif
+    bool drawNoteGlyphs(CSymbol* symbol, float x, float y);
+    void drawNoteHeadGlyph(float x, float y);
     bool drawNote(CSymbol* symbol, float x, float y, CSlot* slot, CColor color, bool playable);
 
     void checkAccidental(CSymbol symbol, float x, float y);
     void drawStaveExtentsion(CSymbol symbol, float x, int noteWidth, bool playable);
     static int m_forceCompileRedraw;
     const static int m_beatMarkerHeight = 10; // The height of the beat markers in the stave positions
+
+    // the stem of each hand's chord in the slot being drawn, see findStems()
+    struct Stem {
+        bool valid = false;
+        bool up = true;
+        float endY = 0.0f;
+    };
+    Stem m_stems[2];
 
     CScrollProperties *m_scrollProperties;
     CScrollProperties m_scrollPropertiesHorizontal;

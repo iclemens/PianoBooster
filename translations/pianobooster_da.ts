@@ -12,37 +12,37 @@
 <context>
     <name>CDraw</name>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>C</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>D</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>E</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>F</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>G</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>A</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>B</source>
         <translation type="unfinished"></translation>
     </message>

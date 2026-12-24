@@ -315,6 +315,8 @@ if (APPLE)
     set_source_files_properties(${pianobooster_MUSIC} PROPERTIES MACOSX_PACKAGE_LOCATION "Resources/music")
     set(pianobooster_FONT ${CMAKE_CURRENT_SOURCE_DIR}/fonts/DejaVuSans.ttf)
     set_source_files_properties(${pianobooster_FONT} PROPERTIES MACOSX_PACKAGE_LOCATION "Resources/fonts")
+    set(pianobooster_MUSIC_FONT ${CMAKE_CURRENT_SOURCE_DIR}/fonts/Bravura.otf)
+    set_source_files_properties(${pianobooster_MUSIC_FONT} PROPERTIES MACOSX_PACKAGE_LOCATION "Resources/fonts")
 
     add_custom_target(install-translations cp -R -v ${CMAKE_CURRENT_BINARY_DIR}/translations/*.qm
                                            ${CMAKE_CURRENT_BINARY_DIR}/${PROJECT_NAME}.app/Contents/Resources/translations)
@@ -366,6 +368,12 @@ if (NOT USE_SYSTEM_FONT)
     configure_file(fonts/DejaVuSans.ttf ${CMAKE_CURRENT_BINARY_DIR}/fonts/DejaVuSans.ttf COPYONLY)
     install(FILES fonts/DejaVuSans.ttf DESTINATION ${DATA_DIR}/fonts/)
 endif (NOT USE_SYSTEM_FONT)
+# the Bravura music font (SIL Open Font License) is rarely packaged, so it is always bundled
+configure_file(fonts/Bravura.otf ${CMAKE_CURRENT_BINARY_DIR}/fonts/Bravura.otf COPYONLY)
+install(FILES fonts/Bravura.otf DESTINATION ${DATA_DIR}/fonts/)
+if (NOT NO_LICENSE)
+    install(FILES fonts/Bravura-OFL.txt DESTINATION share/licenses/pianobooster/)
+endif ()
 
 # configure debugging flags
 if (DEBUG_LOG_TRACE)

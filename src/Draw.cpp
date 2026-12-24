@@ -33,8 +33,11 @@
 
 #include <QGuiApplication>
 
-#include <cstdlib>
+#include <algorithm>
 #include <array>
+#include <cstdlib>
+#include <utility>
+#include <vector>
 
 typedef unsigned int guint;
 typedef unsigned char guint8;
@@ -79,6 +82,195 @@ FTFont *CDraw::lyricFont()
     return font;
 }
 #endif
+
+// Notes, clefs and accidentals come from Bravura, a SMuFL music font. SMuFL fonts are
+// sized so that the em is four staff spaces, and all their metrics are in staff spaces.
+static float staffSpace()
+{
+    return CStavePos::verticalNoteSpacing() * 2.0f;
+}
+
+// the number of flags (or beams) a note of this length has
+static int flagCount(int noteLength)
+{
+    if (noteLength <= PB_SYMBOL_threesixtyforth)
+        return 3;
+    if (noteLength <= PB_SYMBOL_threethirtysecond)
+        return 2;
+    if (noteLength <= PB_SYMBOL_threesixteenth)
+        return 1;
+    return 0;
+}
+
+#ifndef NO_USE_FTGL
+namespace Smufl {
+// code points, see https://w3c.github.io/smufl/latest/
+constexpr wchar_t gClef = 0xE050;
+constexpr wchar_t fClef = 0xE062;
+constexpr wchar_t noteheadDoubleWhole = 0xE0A0;
+constexpr wchar_t noteheadWhole = 0xE0A2;
+constexpr wchar_t noteheadHalf = 0xE0A3;
+constexpr wchar_t noteheadBlack = 0xE0A4;
+constexpr wchar_t augmentationDot = 0xE1E7;
+constexpr wchar_t flagUp[3] = { 0xE240, 0xE242, 0xE244 };   // 8th, 16th, 32nd
+constexpr wchar_t flagDown[3] = { 0xE241, 0xE243, 0xE245 };
+constexpr wchar_t accidentalFlat = 0xE260;
+constexpr wchar_t accidentalNatural = 0xE261;
+constexpr wchar_t accidentalSharp = 0xE262;
+
+// metrics from Bravura's metadata (bravura_metadata.json), in staff spaces
+constexpr float noteheadWidth = 1.18f;       // black and half note heads
+constexpr float noteheadWholeWidth = 1.688f;
+constexpr float noteheadDoubleWholeWidth = 2.396f;
+constexpr float stemAttachY = 0.168f;        // stemUpSE / stemDownNW of the note heads
+constexpr float stemThickness = 0.14f;       // a bit more than Bravura's 0.12, it is drawn small
+constexpr float stemLength = 3.5f;
+constexpr float flagUpAnchorY[3] = { -0.04f, -0.088f, 0.376f };  // stemUpNW
+constexpr float flagDownAnchorY[3] = { 0.132f, 0.128f, -0.448f }; // stemDownSW
+constexpr float flagUpWidth[3] = { 1.056f, 1.116f, 1.044f };
+constexpr float gClefWidth = 2.684f;
+constexpr float fClefWidth = 2.736f;
+constexpr float sharpWidth = 0.996f;
+constexpr float flatWidth = 0.904f;
+constexpr float naturalWidth = 0.672f;
+}
+
+static QString findMusicFontPath()
+{
+    static const auto fontPaths = std::array<QString, 4>{
+        Util::dataDir(QStringLiteral("fonts")) + QStringLiteral("/Bravura.otf"),
+        QStringLiteral("/usr/share/fonts/OTF/Bravura.otf"),
+        QStringLiteral("/usr/share/fonts/opentype/bravura/Bravura.otf"),
+        QStringLiteral("/usr/local/share/fonts/Bravura.otf"),
+    };
+    for (const auto &path : fontPaths) {
+        if (QFile::exists(path))
+            return path;
+    }
+    return QString();
+}
+
+FTFont *CDraw::musicFont()
+{
+    // shared by all the scrolls, created on first use
+    static FTFont *const font = []() -> FTFont * {
+        const auto path = findMusicFontPath();
+        if (path.isEmpty()) {
+            ppLogWarn("Music font Bravura.otf was not found, drawing the notes by hand");
+            return nullptr;
+        }
+        // polygon glyphs are real geometry: they scale, scroll and get anti-aliased like the rest of the score
+        auto *const musicFont = new FTPolygonFont(path.toUtf8().data());
+        if (musicFont->Error()) {
+            ppLogWarn("Music font %s could not be loaded", qPrintable(path));
+            delete musicFont;
+            return nullptr;
+        }
+        musicFont->FaceSize(static_cast<unsigned int>(staffSpace() * 4.0f));
+        // the glyphs are compiled into the scrolls' display lists, which cannot be nested
+        musicFont->UseDisplayList(false);
+        return musicFont;
+    }();
+    return font;
+}
+
+void CDraw::drawGlyph(wchar_t glyph, float x, float y)
+{
+    const wchar_t text[2] = { glyph, 0 };
+    musicFont()->Render(text, 1, FTPoint(x, y));
+}
+#endif
+
+void CDraw::drawNoteHeadGlyph(float x, float y)
+{
+#ifndef NO_USE_FTGL
+    if (musicFont()) {
+        drawGlyph(Smufl::noteheadBlack, x - Smufl::noteheadWidth * staffSpace() / 2.0f, y);
+        return;
+    }
+#endif
+    glBegin(GL_POLYGON);
+        glVertex2f(-7.0f + x,  2.0f + y); // 1
+        glVertex2f(-5.0f + x,  4.0f + y); // 2
+        glVertex2f(-1.0f + x,  6.0f + y); // 3
+        glVertex2f( 4.0f + x,  6.0f + y); // 4
+        glVertex2f( 7.0f + x,  4.0f + y); // 5
+        glVertex2f( 7.0f + x,  1.0f + y); // 6
+        glVertex2f( 6.0f + x, -2.0f + y); // 7
+        glVertex2f( 4.0f + x, -4.0f + y); // 8
+        glVertex2f( 0.0f + x, -6.0f + y); // 9
+        glVertex2f(-4.0f + x, -6.0f + y); // 10
+        glVertex2f(-8.0f + x, -3.0f + y); // 11
+        glVertex2f(-8.0f + x, -0.0f + y); // 12
+    glEnd();
+}
+
+// Draws a note with a length from the music font: its head, stem, flags and dot.
+// Returns false when there is no music font.
+bool CDraw::drawNoteGlyphs(CSymbol* symbol, float x, float y)
+{
+#ifndef NO_USE_FTGL
+    if (!musicFont())
+        return false;
+
+    const auto sp = staffSpace();
+    const auto noteLength = symbol->getType();
+    const auto flags = flagCount(noteLength);
+
+    auto head = Smufl::noteheadBlack;
+    auto headWidth = Smufl::noteheadWidth;
+    if (noteLength == PB_SYMBOL_breve) {
+        head = Smufl::noteheadDoubleWhole;
+        headWidth = Smufl::noteheadDoubleWholeWidth;
+    } else if (noteLength >= PB_SYMBOL_semibreve) {
+        head = Smufl::noteheadWhole;
+        headWidth = Smufl::noteheadWholeWidth;
+    } else if (noteLength >= PB_SYMBOL_minim) {
+        head = Smufl::noteheadHalf;
+    }
+    const auto left = x - headWidth * sp / 2.0f;
+    const auto right = left + headWidth * sp;
+    drawGlyph(head, left, y);
+
+    auto dotX = right + 0.3f * sp;
+    if (noteLength < PB_SYMBOL_semibreve) {
+        // use the stem shared by the chord if drawSlot() worked one out
+        const auto hand = symbol->getHand() == PB_PART_left ? 1 : 0;
+        auto stem = m_stems[hand];
+        if (!stem.valid) {
+            stem.up = symbol->getStavePos().getStaveIndex() < 0;
+            stem.endY = y + (stem.up ? 1.0f : -1.0f) * Smufl::stemLength * sp;
+        }
+        const auto thickness = Smufl::stemThickness * sp;
+        if (stem.up) {
+            const auto stemLeft = right - thickness;
+            glRectf(stemLeft, y + Smufl::stemAttachY * sp, right, stem.endY);
+            if (flags) {
+                drawGlyph(Smufl::flagUp[flags - 1], stemLeft, stem.endY - Smufl::flagUpAnchorY[flags - 1] * sp);
+                // keep the dot clear of the flag hanging down beside it
+                dotX = std::max(dotX, stemLeft + (Smufl::flagUpWidth[flags - 1] + 0.2f) * sp);
+            }
+        } else {
+            glRectf(left, stem.endY, left + thickness, y - Smufl::stemAttachY * sp);
+            if (flags)
+                drawGlyph(Smufl::flagDown[flags - 1], left, stem.endY - Smufl::flagDownAnchorY[flags - 1] * sp);
+        }
+    }
+
+    const auto isDottedNote = (noteLength < PB_SYMBOL_breve) && ((noteLength - PB_SYMBOL_noteHead) % 2 == 0);
+    if (isDottedNote) {
+        // a note on a line has its dot in the space above
+        const auto onLine = symbol->getStavePos().getStaveIndex() % 2 == 0;
+        drawGlyph(Smufl::augmentationDot, dotX, y + (onLine ? sp / 2.0f : 0.0f));
+    }
+    return true;
+#else
+    Q_UNUSED(symbol)
+    Q_UNUSED(x)
+    Q_UNUSED(y)
+    return false;
+#endif
+}
 
 float CDraw::lyricWidth(const QString &text)
 {
@@ -387,7 +579,11 @@ void CDraw::drawStaveNoteName(CSymbol symbol, float x, float y)
 void CDraw::checkAccidental(CSymbol symbol, float x, float y)
 {
     int accidental;
-    const int xGap = 16;
+#ifndef NO_USE_FTGL
+    const float xGap = musicFont() ? 18.0f : 16.0f;
+#else
+    const float xGap = 16.0f;
+#endif
 
     accidental = symbol.getStavePos().getAccidental();
 
@@ -428,6 +624,11 @@ bool CDraw::drawNote(CSymbol* symbol, float x, float y, CSlot* slot, CColor colo
     }
     drawStaveExtentsion(*symbol, x, 16, playable);
     drColor(color);
+
+    if (drawNoteGlyphs(symbol, x, y)) {
+        checkAccidental(*symbol, x, y);
+        return playable;
+    }
 
     const auto noteLength = symbol->getType();
     auto solidNoteHead = false;
@@ -550,6 +751,14 @@ void CDraw::drawSymbol(CSymbol symbol, float x, float y, CSlot* slot)
     switch (symbol.getType())
     {
          case PB_SYMBOL_gClef: // The Treble Clef
+#ifndef NO_USE_FTGL
+            if (musicFont()) {
+                // the glyph's origin is on the G line, one position below the one given
+                drColor(color);
+                drawGlyph(Smufl::gClef, x - Smufl::gClefWidth * staffSpace() / 2.0f, y - CStavePos::verticalNoteSpacing());
+                break;
+            }
+#endif
             y += 4;
             drColor(color);
             glLineWidth (3.0f);
@@ -610,6 +819,13 @@ void CDraw::drawSymbol(CSymbol symbol, float x, float y, CSlot* slot)
 
        case PB_SYMBOL_fClef: // The Base Clef
             drColor(color);
+#ifndef NO_USE_FTGL
+            if (musicFont()) {
+                // the glyph's origin is on the F line, one position above the one given
+                drawGlyph(Smufl::fClef, x - Smufl::fClefWidth * staffSpace() / 2.0f, y + CStavePos::verticalNoteSpacing());
+                break;
+            }
+#endif
             glLineWidth (3.0f);
             glBegin(GL_LINE_STRIP);
                 glVertex2f( -15.370325f  + x,   -17.42068f  + y);  //  1
@@ -714,20 +930,7 @@ void CDraw::drawSymbol(CSymbol symbol, float x, float y, CSlot* slot)
             }
 
             drColor(color);
-            glBegin(GL_POLYGON);
-                glVertex2f(-7.0f + x,  2.0f + y); // 1
-                glVertex2f(-5.0f + x,  4.0f + y); // 2
-                glVertex2f(-1.0f + x,  6.0f + y); // 3
-                glVertex2f( 4.0f + x,  6.0f + y); // 4
-                glVertex2f( 7.0f + x,  4.0f + y); // 5
-                glVertex2f( 7.0f + x,  1.0f + y); // 6
-                glVertex2f( 6.0f + x, -2.0f + y); // 7
-                glVertex2f( 4.0f + x, -4.0f + y); // 8
-                glVertex2f( 0.0f + x, -6.0f + y); // 9
-                glVertex2f(-4.0f + x, -6.0f + y); // 10
-                glVertex2f(-8.0f + x, -3.0f + y); // 11
-                glVertex2f(-8.0f + x, -0.0f + y); // 12
-            glEnd();
+            drawNoteHeadGlyph(x, y);
 
             /*
             // shows the MIDI Duration (but not very useful)
@@ -758,6 +961,12 @@ void CDraw::drawSymbol(CSymbol symbol, float x, float y, CSlot* slot)
             break;
 
         case PB_SYMBOL_sharp:
+#ifndef NO_USE_FTGL
+            if (musicFont()) {
+                drawGlyph(Smufl::accidentalSharp, x - Smufl::sharpWidth * staffSpace() / 2.0f, y);
+                break;
+            }
+#endif
             glLineWidth (2.0f);
             glBegin(GL_LINES);
                 glVertex2f(-2.0f + x, -14.0f + y);
@@ -775,6 +984,12 @@ void CDraw::drawSymbol(CSymbol symbol, float x, float y, CSlot* slot)
             break;
 
          case PB_SYMBOL_flat:
+#ifndef NO_USE_FTGL
+            if (musicFont()) {
+                drawGlyph(Smufl::accidentalFlat, x - Smufl::flatWidth * staffSpace() / 2.0f, y);
+                break;
+            }
+#endif
             glLineWidth (2.0f);
             glBegin(GL_LINE_STRIP);
                 glVertex2f(-4.0f + x, 17.0f + y);  // 1
@@ -789,6 +1004,12 @@ void CDraw::drawSymbol(CSymbol symbol, float x, float y, CSlot* slot)
             break;
 
          case PB_SYMBOL_natural:
+#ifndef NO_USE_FTGL
+            if (musicFont()) {
+                drawGlyph(Smufl::accidentalNatural, x - Smufl::naturalWidth * staffSpace() / 2.0f, y);
+                break;
+            }
+#endif
             glLineWidth (2.0f);
             glBegin(GL_LINES);
                 glVertex2f(  3.0f + x,   -15.0f  + y);  //  1
@@ -889,25 +1110,63 @@ void CDraw::drawSymbol(CSymbol symbol, float x)
 
 void CDraw::drawSlot(CSlot* slot)
 {
-    CStavePos stavePos;
+    const auto clefRight = m_settings->value("SidePanel/clefRight").toInt();
+    const auto clefLeft = m_settings->value("SidePanel/clefLeft").toInt();
+    std::vector<std::pair<CSymbol, float>> symbols;
+    symbols.reserve(static_cast<std::size_t>(slot->length()));
     //int av8Left = slot->getAv8Left();
     for (int i=0; i < slot->length(); i++)
     {
+        CStavePos stavePos;
     	whichPart_t hand = slot->getSymbol(i).getHand();
     	int clef = PB_SYMBOL_gClef;
     	if (hand == PB_PART_right) {
-    		clef = m_settings->value("SidePanel/clefRight").toInt();
+    		clef = clefRight;
     	}
     	else if (hand == PB_PART_left) {
-    		clef = m_settings->value("SidePanel/clefLeft").toInt();
+    		clef = clefLeft;
     	}
     	CSymbol symbol = slot->getSymbol(i);
     	symbol.setClef(clef);
         stavePos.notePos(hand, symbol.getNote(), clef);
         //ppLogTrace ("compileSlot len %d id %2d next %2d time %2d type %2d note %2d", slot->length(), slot->m_displayListId,
         //slot->m_nextDisplayListId, slot->getDeltaTime(), slot->getSymbol(i).getType(), slot->getSymbol(i).getNote());
-        drawSymbol(symbol, 0.0, stavePos.getPosYRelative()); // we add this  back when drawing this symbol
+        symbols.emplace_back(symbol, stavePos.getPosYRelative());
     }
+
+    // Each hand's chord gets one stem: up when its notes sit mostly below the middle line,
+    // long enough to reach from the furthest note, and at least to the middle line.
+    float lowY[2] = {}, highY[2] = {};
+    int flags[2] = {};
+    bool hasStem[2] = {};
+    for (auto &[symbol, y] : symbols) {
+        const auto type = symbol.getType();
+        if (type <= PB_SYMBOL_noteHead || type >= PB_SYMBOL_semibreve)
+            continue;
+        if (symbol.getHand() != PB_PART_right && symbol.getHand() != PB_PART_left)
+            continue;
+        const auto hand = symbol.getHand() == PB_PART_left ? 1 : 0;
+        lowY[hand] = hasStem[hand] ? std::min(lowY[hand], y) : y;
+        highY[hand] = hasStem[hand] ? std::max(highY[hand], y) : y;
+        flags[hand] = std::max(flags[hand], flagCount(type));
+        hasStem[hand] = true;
+    }
+    for (auto hand = 0; hand != 2; ++hand) {
+        auto &stem = m_stems[hand];
+        stem.valid = hasStem[hand];
+        if (!stem.valid)
+            continue;
+        const auto middleY = CStavePos(hand == 0 ? PB_PART_right : PB_PART_left, 0).getPosYRelative();
+        // 16th and 32nd notes get longer stems to make room for their flags
+        const auto length = (3.5f + (flags[hand] == 3 ? 0.5f : flags[hand] == 2 ? 0.25f : 0.0f)) * staffSpace();
+        stem.up = lowY[hand] + highY[hand] < 2.0f * middleY;
+        stem.endY = stem.up ? std::max(highY[hand] + length, middleY) : std::min(lowY[hand] - length, middleY);
+    }
+
+    for (auto &[symbol, y] : symbols)
+        drawSymbol(symbol, 0.0, y); // we add this  back when drawing this symbol
+
+    m_stems[0].valid = m_stems[1].valid = false;
 }
 
 void CDraw::drawStaves(float startX, float endX)

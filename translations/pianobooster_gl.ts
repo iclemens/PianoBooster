@@ -12,37 +12,37 @@
 <context>
     <name>CDraw</name>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>C</source>
         <translation>C (Do)</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>D</source>
         <translation>D (Re)</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>E</source>
         <translation>E (Mi) </translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>F</source>
         <translation>F (Fa)</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>G</source>
         <translation>G (Sol)</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>A</source>
         <translation>A (La)</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="358"/>
+        <location filename="../src/Draw.cpp" line="550"/>
         <source>B</source>
         <translation>B (Sí)</translation>
     </message>
