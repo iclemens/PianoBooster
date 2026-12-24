@@ -208,18 +208,15 @@ if (WITH_VEROVIO)
     # (headers, pkg-config file) are kept out by EXCLUDE_FROM_ALL
     set(BUILD_AS_LIBRARY ON)
     set(NO_DARMS_SUPPORT ON)
+    # Verovio 6.5.0 with our fixes, from the pianobooster branch of github.com/iclemens/verovio;
     # set FETCHCONTENT_SOURCE_DIR_VEROVIO to build from a local checkout instead
     FetchContent_Declare(verovio
-        URL https://github.com/rism-digital/verovio/archive/refs/tags/version-6.5.0.tar.gz
-        URL_HASH SHA256=9a95980411f71cbf13e6a6f96bbd799768445819c4f17e33708158d16c19b52a
+        URL https://github.com/iclemens/verovio/archive/004b088ff1a6fb98448d9d6b150e070b4c9dc38c.tar.gz
+        URL_HASH SHA256=e4fd91ef919de1cea5b0a26eeb5dbe15d9cf277e8cc5ca81faf757897a74fa56
         DOWNLOAD_EXTRACT_TIMESTAMP TRUE
         SOURCE_SUBDIR cmake
         EXCLUDE_FROM_ALL)
     FetchContent_MakeAvailable(verovio)
-    if (UNIX AND NOT APPLE)
-        target_link_options(verovio PRIVATE "-Wl,--version-script=${CMAKE_CURRENT_SOURCE_DIR}/cmake/verovio.map")
-        set_property(TARGET verovio APPEND PROPERTY LINK_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/cmake/verovio.map")
-    endif ()
     # Verovio declares its include paths per directory, not on the target
     get_directory_property(VEROVIO_INCLUDE_DIRS DIRECTORY "${verovio_SOURCE_DIR}/cmake" INCLUDE_DIRECTORIES)
     # its fonts and glyph metrics, needed to lay out a score (also for generating MIDI)

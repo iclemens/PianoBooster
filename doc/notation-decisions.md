@@ -44,12 +44,15 @@ supersedes it.
    Files with non-free or unknown licences are for personal use and are not
    distributed with the program.
 
-10. **Build.** Verovio 6.5.0 is downloaded and built by CMake (FetchContent,
+10. **Build.** Verovio is downloaded and built by CMake (FetchContent,
     option `WITH_VEROVIO`, default on; `FETCHCONTENT_SOURCE_DIR_VEROVIO` for a
-    local checkout). It is a shared library that exports only Verovio's own API
-    (`src/cmake/verovio.map`), installed in `lib/pianobooster`, with its data in
-    the data dir under `verovio/`. Song files are recognised by extension:
+    local checkout). It is a shared library installed in `lib/pianobooster`,
+    with its data in the data dir under `verovio/`. Song files are recognised by extension:
     `.mid .midi .kar` and `.musicxml .mxl .xml .mei .krn .abc`. (2026-12-24)
+
+11. **Verovio fork.** We use our own fork, branch `pianobooster` of
+    github.com/iclemens/verovio (6.5.0 plus our fixes), pinned by commit in
+    `src/CMakeLists.txt`. Fixes are not sent upstream. (2026-12-24)
 
 ## Findings
 
@@ -63,19 +66,20 @@ supersedes it.
 - Verovio MIDI (6.5.0): type 1, 120 ticks per quarter, track 0 tempo only,
   then one track per staff. MusicXML gives channels 0 and 1; MEI and Humdrum
   give channel 0 for both staves (hence decision 6).
-- Repeats: Verovio's MIDI plays plain repeats (Minuet in G: 55 s of score,
-  111 s of MIDI), but Für Elise, whose repeats have first/second endings, comes
-  out at its written length. Not yet known whether that is the files or Verovio.
+- Repeats: Verovio's MIDI plays plain repeats. First/second endings were not
+  played in 6.5.0, for two reasons, both fixed in the fork: MuseScore writes
+  `<ending number="">`, which the MusicXML import could not order; and for MEI
+  without an `<expansion>` the generated one ignored `<ending>` elements.
+  Für Elise now plays 156 s instead of 126–130 s, in both formats.
 - Score import works by converting the score to a MIDI file in the cache
   directory (`~/.cache/.../scores/<sha1 of path>.mid`) and opening that with the
   existing MIDI code; tracks get their channel from decision 6.
 
 - Verovio bundles HarfBuzz. With all symbols exported, Qt's text layout
-  called Verovio's copy and PianoBooster crashed at start-up (hence the
-  version script in decision 10).
+  called Verovio's copy and PianoBooster crashed at start-up. The fork
+  compiles the bundled HarfBuzz, WOFF2 and Brotli with hidden visibility.
 
 ## Open questions
 
-- Why are repeats with first/second endings not expanded (see Findings)?
 - Is the timemap precise enough for PianoBooster's note following?
 - What to do with scores of more than two staves.
