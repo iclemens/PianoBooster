@@ -36,6 +36,7 @@
 #include <algorithm>
 #include <array>
 #include <cstdlib>
+#include <limits>
 #include <utility>
 #include <vector>
 
@@ -90,18 +91,6 @@ static float staffSpace()
     return CStavePos::verticalNoteSpacing() * 2.0f;
 }
 
-// the number of flags (or beams) a note of this length has
-static int flagCount(int noteLength)
-{
-    if (noteLength <= PB_SYMBOL_threesixtyforth)
-        return 3;
-    if (noteLength <= PB_SYMBOL_threethirtysecond)
-        return 2;
-    if (noteLength <= PB_SYMBOL_threesixteenth)
-        return 1;
-    return 0;
-}
-
 #ifndef NO_USE_FTGL
 namespace Smufl {
 // code points, see https://w3c.github.io/smufl/latest/
@@ -128,6 +117,8 @@ constexpr float stemLength = 3.5f;
 constexpr float flagUpAnchorY[3] = { -0.04f, -0.088f, 0.376f };  // stemUpNW
 constexpr float flagDownAnchorY[3] = { 0.132f, 0.128f, -0.448f }; // stemDownSW
 constexpr float flagUpWidth[3] = { 1.056f, 1.116f, 1.044f };
+constexpr float beamThickness = 0.5f;
+constexpr float beamSpacing = 0.25f;
 constexpr float gClefWidth = 2.684f;
 constexpr float fClefWidth = 2.736f;
 constexpr float sharpWidth = 0.996f;
@@ -215,7 +206,7 @@ bool CDraw::drawNoteGlyphs(CSymbol* symbol, float x, float y)
 
     const auto sp = staffSpace();
     const auto noteLength = symbol->getType();
-    const auto flags = flagCount(noteLength);
+    const auto flags = noteFlagCount(noteLength);
 
     auto head = Smufl::noteheadBlack;
     auto headWidth = Smufl::noteheadWidth;
@@ -245,14 +236,14 @@ bool CDraw::drawNoteGlyphs(CSymbol* symbol, float x, float y)
         if (stem.up) {
             const auto stemLeft = right - thickness;
             glRectf(stemLeft, y + Smufl::stemAttachY * sp, right, stem.endY);
-            if (flags) {
+            if (flags && !m_beamed[hand]) {
                 drawGlyph(Smufl::flagUp[flags - 1], stemLeft, stem.endY - Smufl::flagUpAnchorY[flags - 1] * sp);
                 // keep the dot clear of the flag hanging down beside it
                 dotX = std::max(dotX, stemLeft + (Smufl::flagUpWidth[flags - 1] + 0.2f) * sp);
             }
         } else {
             glRectf(left, stem.endY, left + thickness, y - Smufl::stemAttachY * sp);
-            if (flags)
+            if (flags && !m_beamed[hand])
                 drawGlyph(Smufl::flagDown[flags - 1], left, stem.endY - Smufl::flagDownAnchorY[flags - 1] * sp);
         }
     }
@@ -1148,7 +1139,7 @@ void CDraw::drawSlot(CSlot* slot)
         const auto hand = symbol.getHand() == PB_PART_left ? 1 : 0;
         lowY[hand] = hasStem[hand] ? std::min(lowY[hand], y) : y;
         highY[hand] = hasStem[hand] ? std::max(highY[hand], y) : y;
-        flags[hand] = std::max(flags[hand], flagCount(type));
+        flags[hand] = std::max(flags[hand], noteFlagCount(type));
         hasStem[hand] = true;
     }
     for (auto hand = 0; hand != 2; ++hand) {
@@ -1163,10 +1154,121 @@ void CDraw::drawSlot(CSlot* slot)
         stem.endY = stem.up ? std::max(highY[hand] + length, middleY) : std::min(lowY[hand] - length, middleY);
     }
 
+    // beamed notes take their stems from the beam instead
+#ifndef NO_USE_FTGL
+    const auto canBeam = m_beamTickScale > 0.0f && musicFont();
+#else
+    const auto canBeam = false;
+#endif
+    for (auto hand = 0; hand != 2; ++hand) {
+        m_beamed[hand] = canBeam && slot->beam(hand).count >= 2;
+        if (m_beamed[hand])
+            drawBeam(slot, hand, hand == 0 ? clefRight : clefLeft);
+    }
+
     for (auto &[symbol, y] : symbols)
         drawSymbol(symbol, 0.0, y); // we add this  back when drawing this symbol
 
     m_stems[0].valid = m_stems[1].valid = false;
+    m_beamed[0] = m_beamed[1] = false;
+}
+
+/*! Works out the beam of the group this slot's notes of one hand belong to, sets the stem
+ *  to end on it and draws the beam from this note to the next one. Every slot of the group
+ *  works out the same beam, as each is compiled into a display list of its own.
+ */
+void CDraw::drawBeam(CSlot* slot, int hand, int clef)
+{
+#ifndef NO_USE_FTGL
+    const auto &beam = slot->beam(hand);
+    const auto part = hand == 0 ? PB_PART_right : PB_PART_left;
+    const auto sp = staffSpace();
+    const auto n = beam.count;
+    const auto k = beam.index;
+
+    float low[CBeam::maxNotes], high[CBeam::maxNotes];
+    auto lowest = std::numeric_limits<float>::max(), highest = std::numeric_limits<float>::lowest();
+    auto maxBeams = 1;
+    for (auto i = 0; i != n; ++i) {
+        CStavePos pos;
+        pos.notePos(part, beam.lowNote[i], clef);
+        low[i] = pos.getPosYRelative();
+        pos.notePos(part, beam.highNote[i], clef);
+        high[i] = pos.getPosYRelative();
+        lowest = std::min(lowest, low[i]);
+        highest = std::max(highest, high[i]);
+        maxBeams = std::max(maxBeams, beam.beams[i]);
+    }
+    const auto middleY = CStavePos(part, 0).getPosYRelative();
+    const auto up = lowest + highest < 2.0f * middleY;
+    const auto dir = up ? 1.0f : -1.0f;
+    const auto outer = [&](int i) { return up ? high[i] : low[i]; };
+
+    // slant with the first and last notes, but only gently, and not at all when
+    // a note in between sticks out further
+    const auto span = static_cast<float>(beam.offset[n - 1]) * m_beamTickScale;
+    auto rise = std::clamp((outer(n - 1) - outer(0)) / 2.0f, -sp, sp);
+    for (auto i = 1; i < n - 1; ++i) {
+        if (dir * outer(i) > std::max(dir * outer(0), dir * outer(n - 1)))
+            rise = 0.0f;
+    }
+    const auto slope = span > 0.0f ? rise / span : 0.0f;
+    const auto xOf = [&](int i) { return static_cast<float>(beam.offset[i]) * m_beamTickScale; };
+
+    // then move it out until every stem is long enough and reaches the middle line
+    const auto minStem = (2.75f + 0.75f * static_cast<float>(maxBeams - 1)) * sp;
+    auto y0 = outer(0) + dir * Smufl::stemLength * sp;
+    for (auto i = 0; i != n; ++i) {
+        const auto lineY = y0 + slope * xOf(i);
+        const auto needed = up ? std::max(outer(i) + minStem, middleY) : std::min(outer(i) - minStem, middleY);
+        if (dir * (needed - lineY) > 0.0f)
+            y0 += needed - lineY;
+    }
+
+    const auto thisX = xOf(k);
+    const auto endY = y0 + slope * thisX;
+    m_stems[hand] = Stem{ true, up, endY };
+
+    // the beam runs from this stem to the next, in this slot's coordinates
+    const auto headHalf = Smufl::noteheadWidth * sp / 2.0f;
+    const auto thickness = Smufl::stemThickness * sp;
+    const auto stemLeft = up ? headHalf - thickness : -headHalf;
+    const auto beamAt = [&](float x) { return endY + slope * (x - stemLeft); };
+    const auto drawLevel = [&](int level, float x1, float x2) {
+        const auto shift = -dir * static_cast<float>(level) * (Smufl::beamThickness + Smufl::beamSpacing) * sp;
+        const auto inner = -dir * Smufl::beamThickness * sp;
+        glBegin(GL_QUADS);
+            glVertex2f(x1, beamAt(x1) + shift);
+            glVertex2f(x2, beamAt(x2) + shift);
+            glVertex2f(x2, beamAt(x2) + shift + inner);
+            glVertex2f(x1, beamAt(x1) + shift + inner);
+        glEnd();
+    };
+
+    auto color = Cfg::colorTheme().noteColor;
+    if (m_displayHand != part && m_displayHand != PB_PART_both)
+        color = Cfg::colorTheme().noteColorDim;
+    drColor(color);
+
+    const auto toNext = k + 1 < n ? std::min(beam.beams[k], beam.beams[k + 1]) : 0;
+    const auto fromPrevious = k > 0 ? std::min(beam.beams[k - 1], beam.beams[k]) : 0;
+    if (toNext) {
+        const auto nextStemRight = xOf(k + 1) - thisX + stemLeft + thickness;
+        for (auto level = 0; level != toNext; ++level)
+            drawLevel(level, stemLeft, nextStemRight);
+    }
+    // the beams only this note has are short stubs, pointing back unless it is the first
+    for (auto level = std::max(toNext, fromPrevious); level < beam.beams[k]; ++level) {
+        if (k > 0)
+            drawLevel(level, stemLeft + thickness - sp, stemLeft + thickness);
+        else
+            drawLevel(level, stemLeft, stemLeft + sp);
+    }
+#else
+    Q_UNUSED(slot)
+    Q_UNUSED(hand)
+    Q_UNUSED(clef)
+#endif
 }
 
 void CDraw::drawStaves(float startX, float endX)

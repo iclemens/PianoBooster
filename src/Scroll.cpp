@@ -47,6 +47,7 @@ void CScroll::compileSlot(CSlotDisplayList info)
     glTranslatef (static_cast<float>(info.getDeltaTime()) * m_noteSpacingFactor, 0.0f, 0.0f); /*  move position  */
 
     info.transpose(m_transpose);
+    m_beamTickScale = m_noteSpacingFactor;
     drawSlot(&info);
     /*
     int i;

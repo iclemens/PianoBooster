@@ -12,37 +12,37 @@
 <context>
     <name>CDraw</name>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>C</source>
         <translation>Do</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>D</source>
         <translation>Re</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>E</source>
         <translation>Mi</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>F</source>
         <translation>Fa</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>G</source>
         <translation>Sol</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>A</source>
         <translation>La</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>B</source>
         <translation>Si</translation>
     </message>
@@ -86,647 +86,647 @@
 <context>
     <name>CTrackList</name>
     <message>
-        <location filename="../src/TrackList.cpp" line="404"/>
+        <location filename="../src/TrackList.cpp" line="408"/>
         <source>(None)</source>
         <translation>(Cap)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="405"/>
+        <location filename="../src/TrackList.cpp" line="409"/>
         <source>Grand Piano</source>
         <translation>Piano de cua</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="406"/>
+        <location filename="../src/TrackList.cpp" line="410"/>
         <source>Bright Piano</source>
         <translation>Piano brillant</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="407"/>
+        <location filename="../src/TrackList.cpp" line="411"/>
         <source>Electric Grand</source>
         <translation>Piano de cua elèctric</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="408"/>
+        <location filename="../src/TrackList.cpp" line="412"/>
         <source>Honky-tonk Piano</source>
         <translation>Piano Honky-tonk</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="409"/>
+        <location filename="../src/TrackList.cpp" line="413"/>
         <source>Electric Piano 1</source>
         <translation>Piano elèctric 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="410"/>
+        <location filename="../src/TrackList.cpp" line="414"/>
         <source>Electric Piano 2</source>
         <translation>Piano elèctric 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="411"/>
+        <location filename="../src/TrackList.cpp" line="415"/>
         <source>Harpsichord</source>
         <translation>Clavicèmbal</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="412"/>
+        <location filename="../src/TrackList.cpp" line="416"/>
         <source>Clavi</source>
         <translation>Clave</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="413"/>
+        <location filename="../src/TrackList.cpp" line="417"/>
         <source>Celesta</source>
         <translation>Celesta</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="414"/>
+        <location filename="../src/TrackList.cpp" line="418"/>
         <source>Glockenspiel</source>
         <translation>Glockenspiel</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="415"/>
+        <location filename="../src/TrackList.cpp" line="419"/>
         <source>Music Box</source>
         <translation>Caixa de música</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="416"/>
+        <location filename="../src/TrackList.cpp" line="420"/>
         <source>Vibraphone</source>
         <translation>Vibràfon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="417"/>
+        <location filename="../src/TrackList.cpp" line="421"/>
         <source>Marimba</source>
         <translation>Marimba</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="418"/>
+        <location filename="../src/TrackList.cpp" line="422"/>
         <source>Xylophone</source>
         <translation>Xilòfon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="419"/>
+        <location filename="../src/TrackList.cpp" line="423"/>
         <source>Tubular Bells</source>
         <translation>Campanes tubulars</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="420"/>
+        <location filename="../src/TrackList.cpp" line="424"/>
         <source>Dulcimer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="421"/>
+        <location filename="../src/TrackList.cpp" line="425"/>
         <source>Drawbar Organ</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="422"/>
+        <location filename="../src/TrackList.cpp" line="426"/>
         <source>Percussive Organ</source>
         <translation>Orgue de percussió</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="423"/>
+        <location filename="../src/TrackList.cpp" line="427"/>
         <source>Rock Organ</source>
         <translation>Orgue de rock</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="424"/>
+        <location filename="../src/TrackList.cpp" line="428"/>
         <source>Church Organ</source>
         <translation>Orgue d&apos;església</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="425"/>
+        <location filename="../src/TrackList.cpp" line="429"/>
         <source>Reed Organ</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="426"/>
+        <location filename="../src/TrackList.cpp" line="430"/>
         <source>Accordion</source>
         <translation>Acordió</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="427"/>
+        <location filename="../src/TrackList.cpp" line="431"/>
         <source>Harmonica</source>
         <translation>Harmònica</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="428"/>
+        <location filename="../src/TrackList.cpp" line="432"/>
         <source>Tango Accordion</source>
         <translation>Acordió de tango</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="429"/>
+        <location filename="../src/TrackList.cpp" line="433"/>
         <source>Acoustic Guitar (nylon)</source>
         <translation>Guitarra acústica (niló)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="430"/>
+        <location filename="../src/TrackList.cpp" line="434"/>
         <source>Acoustic Guitar (steel)</source>
         <translation>Guitarra acústica (metall)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="431"/>
+        <location filename="../src/TrackList.cpp" line="435"/>
         <source>Electric Guitar (jazz)</source>
         <translation>Guitarra elèctrica (jazz)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="432"/>
+        <location filename="../src/TrackList.cpp" line="436"/>
         <source>Electric Guitar (clean)</source>
         <translation>Guitarra elèctrica (pura)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="433"/>
+        <location filename="../src/TrackList.cpp" line="437"/>
         <source>Electric Guitar (muted)</source>
         <translation>Guitarra elèctrica (silenciada)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="434"/>
+        <location filename="../src/TrackList.cpp" line="438"/>
         <source>Overdriven Guitar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="435"/>
+        <location filename="../src/TrackList.cpp" line="439"/>
         <source>Distortion Guitar</source>
         <translation>Guitarra amb distorsió</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="436"/>
+        <location filename="../src/TrackList.cpp" line="440"/>
         <source>Guitar harmonics</source>
         <translation>Harmònics de guitarra</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="437"/>
+        <location filename="../src/TrackList.cpp" line="441"/>
         <source>Acoustic Bass</source>
         <translation>Baix acústic</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="438"/>
+        <location filename="../src/TrackList.cpp" line="442"/>
         <source>Electric Bass (finger)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="439"/>
+        <location filename="../src/TrackList.cpp" line="443"/>
         <source>Electric Bass (pick)</source>
         <translation>Baix elèctric (pua)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="440"/>
+        <location filename="../src/TrackList.cpp" line="444"/>
         <source>Fretless Bass</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="441"/>
+        <location filename="../src/TrackList.cpp" line="445"/>
         <source>Slap Bass 1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="442"/>
+        <location filename="../src/TrackList.cpp" line="446"/>
         <source>Slap Bass 2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="443"/>
+        <location filename="../src/TrackList.cpp" line="447"/>
         <source>Synth Bass 1</source>
         <translation>Baix sintetitzat 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="444"/>
+        <location filename="../src/TrackList.cpp" line="448"/>
         <source>Synth Bass 2</source>
         <translation>Baix sintetitzat 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="445"/>
+        <location filename="../src/TrackList.cpp" line="449"/>
         <source>Violin</source>
         <translation>Violí</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="446"/>
+        <location filename="../src/TrackList.cpp" line="450"/>
         <source>Viola</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="447"/>
+        <location filename="../src/TrackList.cpp" line="451"/>
         <source>Cello</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="448"/>
+        <location filename="../src/TrackList.cpp" line="452"/>
         <source>Contrabass</source>
         <translation>Contrabaix</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="449"/>
+        <location filename="../src/TrackList.cpp" line="453"/>
         <source>Tremolo Strings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="450"/>
+        <location filename="../src/TrackList.cpp" line="454"/>
         <source>Pizzicato Strings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="451"/>
+        <location filename="../src/TrackList.cpp" line="455"/>
         <source>Orchestral Harp</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="452"/>
+        <location filename="../src/TrackList.cpp" line="456"/>
         <source>Timpani</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="453"/>
+        <location filename="../src/TrackList.cpp" line="457"/>
         <source>String Ensemble 1</source>
         <translation>Conjunt de corda 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="454"/>
+        <location filename="../src/TrackList.cpp" line="458"/>
         <source>String Ensemble 2</source>
         <translation>Conjunt de corda 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="455"/>
+        <location filename="../src/TrackList.cpp" line="459"/>
         <source>SynthStrings 1</source>
         <translation>Cordes sintetitzades 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="456"/>
+        <location filename="../src/TrackList.cpp" line="460"/>
         <source>SynthStrings 2</source>
         <translation>Cordes sintetitzades 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="457"/>
+        <location filename="../src/TrackList.cpp" line="461"/>
         <source>Choir Aahs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="458"/>
+        <location filename="../src/TrackList.cpp" line="462"/>
         <source>Voice Oohs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="459"/>
+        <location filename="../src/TrackList.cpp" line="463"/>
         <source>Synth Voice</source>
         <translation>Veu sintetitzada</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="460"/>
+        <location filename="../src/TrackList.cpp" line="464"/>
         <source>Orchestra Hit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="461"/>
+        <location filename="../src/TrackList.cpp" line="465"/>
         <source>Trumpet</source>
         <translation>Trompeta</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="462"/>
+        <location filename="../src/TrackList.cpp" line="466"/>
         <source>Trombone</source>
         <translation>Trombó</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="463"/>
+        <location filename="../src/TrackList.cpp" line="467"/>
         <source>Tuba</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="464"/>
+        <location filename="../src/TrackList.cpp" line="468"/>
         <source>Muted Trumpet</source>
         <translation>Trompeta amb sordina</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="465"/>
+        <location filename="../src/TrackList.cpp" line="469"/>
         <source>French Horn</source>
         <translation>Corn francès</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="466"/>
+        <location filename="../src/TrackList.cpp" line="470"/>
         <source>Brass Section</source>
         <translation>Secció de vents</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="467"/>
+        <location filename="../src/TrackList.cpp" line="471"/>
         <source>SynthBrass 1</source>
         <translation>Vents sintetitzats 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="468"/>
+        <location filename="../src/TrackList.cpp" line="472"/>
         <source>SynthBrass 2</source>
         <translation>Vents sintetitzats 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="469"/>
+        <location filename="../src/TrackList.cpp" line="473"/>
         <source>Soprano Sax</source>
         <translation>Saxo soprano</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="470"/>
+        <location filename="../src/TrackList.cpp" line="474"/>
         <source>Alto Sax</source>
         <translation>Saxo alt</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="471"/>
+        <location filename="../src/TrackList.cpp" line="475"/>
         <source>Tenor Sax</source>
         <translation>Saxo tenor</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="472"/>
+        <location filename="../src/TrackList.cpp" line="476"/>
         <source>Baritone Sax</source>
         <translation>Saxo baríton</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="473"/>
+        <location filename="../src/TrackList.cpp" line="477"/>
         <source>Oboe</source>
         <translation>Oboè</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="474"/>
+        <location filename="../src/TrackList.cpp" line="478"/>
         <source>English Horn</source>
         <translation>Corn anglès</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="475"/>
+        <location filename="../src/TrackList.cpp" line="479"/>
         <source>Bassoon</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="476"/>
+        <location filename="../src/TrackList.cpp" line="480"/>
         <source>Clarinet</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="477"/>
+        <location filename="../src/TrackList.cpp" line="481"/>
         <source>Piccolo</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="478"/>
+        <location filename="../src/TrackList.cpp" line="482"/>
         <source>Flute</source>
         <translation>Flauta</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="479"/>
+        <location filename="../src/TrackList.cpp" line="483"/>
         <source>Recorder</source>
         <translation>Enregistrador</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="480"/>
+        <location filename="../src/TrackList.cpp" line="484"/>
         <source>Pan Flute</source>
         <translation>Flauta de Pan</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="481"/>
+        <location filename="../src/TrackList.cpp" line="485"/>
         <source>Blown Bottle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="482"/>
+        <location filename="../src/TrackList.cpp" line="486"/>
         <source>Shakuhachi</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="483"/>
+        <location filename="../src/TrackList.cpp" line="487"/>
         <source>Whistle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="484"/>
+        <location filename="../src/TrackList.cpp" line="488"/>
         <source>Ocarina</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="485"/>
+        <location filename="../src/TrackList.cpp" line="489"/>
         <source>Lead 1 (square)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="486"/>
+        <location filename="../src/TrackList.cpp" line="490"/>
         <source>Lead 2 (sawtooth)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="487"/>
+        <location filename="../src/TrackList.cpp" line="491"/>
         <source>Lead 3 (calliope)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="488"/>
+        <location filename="../src/TrackList.cpp" line="492"/>
         <source>Lead 4 (chiff)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="489"/>
+        <location filename="../src/TrackList.cpp" line="493"/>
         <source>Lead 5 (charang)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="490"/>
+        <location filename="../src/TrackList.cpp" line="494"/>
         <source>Lead 6 (voice)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="491"/>
+        <location filename="../src/TrackList.cpp" line="495"/>
         <source>Lead 7 (fifths)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="492"/>
+        <location filename="../src/TrackList.cpp" line="496"/>
         <source>Lead 8 (bass + lead)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="493"/>
+        <location filename="../src/TrackList.cpp" line="497"/>
         <source>Pad 1 (new age)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="494"/>
+        <location filename="../src/TrackList.cpp" line="498"/>
         <source>Pad 2 (warm)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="495"/>
+        <location filename="../src/TrackList.cpp" line="499"/>
         <source>Pad 3 (polysynth)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="496"/>
+        <location filename="../src/TrackList.cpp" line="500"/>
         <source>Pad 4 (choir)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="497"/>
+        <location filename="../src/TrackList.cpp" line="501"/>
         <source>Pad 5 (bowed)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="498"/>
+        <location filename="../src/TrackList.cpp" line="502"/>
         <source>Pad 6 (metallic)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="499"/>
+        <location filename="../src/TrackList.cpp" line="503"/>
         <source>Pad 7 (halo)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="500"/>
+        <location filename="../src/TrackList.cpp" line="504"/>
         <source>Pad 8 (sweep)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="501"/>
+        <location filename="../src/TrackList.cpp" line="505"/>
         <source>FX 1 (rain)</source>
         <translation>FX 1 (pluja)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="502"/>
+        <location filename="../src/TrackList.cpp" line="506"/>
         <source>FX 2 (soundtrack)</source>
         <translation>FX 2 (banda sonora)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="503"/>
+        <location filename="../src/TrackList.cpp" line="507"/>
         <source>FX 3 (crystal)</source>
         <translation>FX 3 (vidre)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="504"/>
+        <location filename="../src/TrackList.cpp" line="508"/>
         <source>FX 4 (atmosphere)</source>
         <translation>FX 4 (atmòsfera)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="505"/>
+        <location filename="../src/TrackList.cpp" line="509"/>
         <source>FX 5 (brightness)</source>
         <translation>FX 5 (lluminositat)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="506"/>
+        <location filename="../src/TrackList.cpp" line="510"/>
         <source>FX 6 (goblins)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="507"/>
+        <location filename="../src/TrackList.cpp" line="511"/>
         <source>FX 7 (echoes)</source>
         <translation>FX 7 (ecos)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="508"/>
+        <location filename="../src/TrackList.cpp" line="512"/>
         <source>FX 8 (sci-fi)</source>
         <translation>FX 8 (ciència ficció)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="509"/>
+        <location filename="../src/TrackList.cpp" line="513"/>
         <source>Sitar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="510"/>
+        <location filename="../src/TrackList.cpp" line="514"/>
         <source>Banjo</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="511"/>
+        <location filename="../src/TrackList.cpp" line="515"/>
         <source>Shamisen</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="512"/>
+        <location filename="../src/TrackList.cpp" line="516"/>
         <source>Koto</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="513"/>
+        <location filename="../src/TrackList.cpp" line="517"/>
         <source>Kalimba</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="514"/>
+        <location filename="../src/TrackList.cpp" line="518"/>
         <source>Bag pipe</source>
         <translation>Gaita</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="515"/>
+        <location filename="../src/TrackList.cpp" line="519"/>
         <source>Fiddle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="516"/>
+        <location filename="../src/TrackList.cpp" line="520"/>
         <source>Shanai</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="517"/>
+        <location filename="../src/TrackList.cpp" line="521"/>
         <source>Tinkle Bell</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="518"/>
+        <location filename="../src/TrackList.cpp" line="522"/>
         <source>Agogo</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="519"/>
+        <location filename="../src/TrackList.cpp" line="523"/>
         <source>Steel Drums</source>
         <translation>Percussió de metall</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="520"/>
+        <location filename="../src/TrackList.cpp" line="524"/>
         <source>Woodblock</source>
         <translation>Bloc de fusta</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="521"/>
+        <location filename="../src/TrackList.cpp" line="525"/>
         <source>Taiko Drum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="522"/>
+        <location filename="../src/TrackList.cpp" line="526"/>
         <source>Melodic Tom</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="523"/>
+        <location filename="../src/TrackList.cpp" line="527"/>
         <source>Synth Drum</source>
         <translation>Percussió sintetitzada</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="524"/>
+        <location filename="../src/TrackList.cpp" line="528"/>
         <source>Reverse Cymbal</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="525"/>
+        <location filename="../src/TrackList.cpp" line="529"/>
         <source>Guitar Fret Noise</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="526"/>
+        <location filename="../src/TrackList.cpp" line="530"/>
         <source>Breath Noise</source>
         <translation>Soroll de respiració</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="527"/>
+        <location filename="../src/TrackList.cpp" line="531"/>
         <source>Seashore</source>
         <translation>Costa</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="528"/>
+        <location filename="../src/TrackList.cpp" line="532"/>
         <source>Bird Tweet</source>
         <translation>Cant d&apos;ocell</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="529"/>
+        <location filename="../src/TrackList.cpp" line="533"/>
         <source>Telephone Ring</source>
         <translation>Trucada de telèfon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="530"/>
+        <location filename="../src/TrackList.cpp" line="534"/>
         <source>Helicopter</source>
         <translation>Helicòpter</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="531"/>
+        <location filename="../src/TrackList.cpp" line="535"/>
         <source>Applause</source>
         <translation>Aplaudiments</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="532"/>
+        <location filename="../src/TrackList.cpp" line="536"/>
         <source>Gunshot</source>
         <translation>Dispar de pistola</translation>
     </message>
@@ -1519,18 +1519,18 @@
 <context>
     <name>QMessageBox</name>
     <message>
-        <location filename="../src/MidiFile.cpp" line="169"/>
-        <location filename="../src/MidiFile.cpp" line="176"/>
+        <location filename="../src/MidiFile.cpp" line="186"/>
+        <location filename="../src/MidiFile.cpp" line="193"/>
         <source>MIDI File Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/MidiFile.cpp" line="170"/>
+        <location filename="../src/MidiFile.cpp" line="187"/>
         <source>Cannot open &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/MidiFile.cpp" line="177"/>
+        <location filename="../src/MidiFile.cpp" line="194"/>
         <source>MIDI file &quot;%1&quot; is corrupted</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1546,22 +1546,22 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/TrackList.cpp" line="317"/>
+        <location filename="../src/TrackList.cpp" line="321"/>
         <source>L</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="319"/>
+        <location filename="../src/TrackList.cpp" line="323"/>
         <source>R</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="392"/>
+        <location filename="../src/TrackList.cpp" line="396"/>
         <source>Drums</source>
         <translation>Bateria</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="395"/>
+        <location filename="../src/TrackList.cpp" line="399"/>
         <source>Unknown</source>
         <translation>Desconegut</translation>
     </message>

@@ -28,6 +28,7 @@
 
 #include "Notation.h"
 
+#include <algorithm>
 #include <cmath>
 #include "Cfg.h"
 
@@ -214,38 +215,84 @@ void CNotation::setupNotationParamaters()
     cfg_param[NOTATE_breveBoundary]             = CMidiFile::ppqnAdjust(DEFAULT_PPQN*8 + 10);
 }
 
-void CNotation::calculateScoreNoteLength()
+/*! The time from the slot at this index in the queue to the next one with notes for the hand,
+ *  reading ahead for up to two bars of 4/4. Returns -1 when there is none.
+ */
+qint64 CNotation::timeToNextNote(int index, whichPart_t hand)
+{
+    const qint64 lookAhead = CMidiFile::getPulsesPerQuarterNote() * 8;
+    const auto time = m_slotQueue->indexPtr(index)->getAbsTime();
+    for (auto i = index + 1;; ++i) {
+        if (i == m_slotQueue->length()) {
+            if (m_slotQueue->indexPtr(i - 1)->getAbsTime() - time > lookAhead || m_slotQueue->space() <= 2)
+                return -1;
+            findNoteSlots();
+            if (i == m_slotQueue->length())
+                return -1; // nothing more to read yet
+        }
+        CSlot *const slot = m_slotQueue->indexPtr(i);
+        if (slot->getAbsTime() - time > lookAhead)
+            return -1;
+        for (auto j = 0; j < slot->length(); j++) {
+            if (slot->getSymbolType(j) >= PB_SYMBOL_noteHead && slot->getSymbol(j).getHand() == hand)
+                return slot->getAbsTime() - time;
+        }
+    }
+}
+
+/*! Works out the written length of the notes in the slot at this index in the queue.
+ *  Files from notation software have the written lengths already. Otherwise notes are
+ *  often played shorter than written (staccato, karaoke melodies), so a note is measured
+ *  up to the next one in the same hand, unless the gap is long and the note short, which
+ *  most likely is a rest, or the note is held on under the next ones. Then the nearest
+ *  written length is picked.
+ */
+void CNotation::calculateScoreNoteLength(int index)
 {
     if (!Cfg::experimentalNoteLength)
         return;
 
-    CSlot* slot = m_slotQueue->indexPtr(0);
+    // Triplets cannot be shown, so a triplet quaver is drawn as a quaver rather than
+    // as the nearest exact value, a dotted semiquaver.
+    struct Length { double beats; musicalSymbol_t symbol; };
+    static constexpr Length lengths[] = {
+        { 0.125, PB_SYMBOL_demisemiquaver }, { 0.1875, PB_SYMBOL_threesixtyforth },
+        { 0.25, PB_SYMBOL_semiquaver }, { 0.375, PB_SYMBOL_threethirtysecond },
+        { 0.5, PB_SYMBOL_quaver }, { 0.75, PB_SYMBOL_threesixteenth },
+        { 1.0, PB_SYMBOL_crotchet }, { 1.5, PB_SYMBOL_threeeighth },
+        { 2.0, PB_SYMBOL_minim }, { 3.0, PB_SYMBOL_threequater },
+        { 4.0, PB_SYMBOL_semibreve }, { 8.0, PB_SYMBOL_breve },
+        // triplets
+        { 1.0 / 6.0, PB_SYMBOL_semiquaver }, { 1.0 / 3.0, PB_SYMBOL_quaver },
+        { 2.0 / 3.0, PB_SYMBOL_crotchet }, { 4.0 / 3.0, PB_SYMBOL_minim },
+    };
+    const qint64 beat = CMidiFile::getPulsesPerQuarterNote();
+    qint64 gaps[2] = { 0, 0 }; // worked out on first use, for the right and left hand
+
+    CSlot *const slot = m_slotQueue->indexPtr(index);
     for (int i = 0; i < slot->length(); i++)
     {
         CSymbol* symbol = slot->getSymbolPtr(i);
 
-        if (symbol-> getType() != PB_SYMBOL_noteHead)
-            break;
+        if (symbol->getType() != PB_SYMBOL_noteHead)
+            break; // done already, or not a note (they come first)
 
-        // Pick the written length nearest to how long the note lasts (CMidiTrack::setNotatedDurations()
-        // measures that up to the next chord). Triplets cannot be shown, so a triplet quaver is drawn
-        // as a quaver rather than as the nearest exact value, a dotted semiquaver.
-        struct Length { double beats; musicalSymbol_t symbol; };
-        static constexpr Length lengths[] = {
-            { 0.125, PB_SYMBOL_demisemiquaver }, { 0.1875, PB_SYMBOL_threesixtyforth },
-            { 0.25, PB_SYMBOL_semiquaver }, { 0.375, PB_SYMBOL_threethirtysecond },
-            { 0.5, PB_SYMBOL_quaver }, { 0.75, PB_SYMBOL_threesixteenth },
-            { 1.0, PB_SYMBOL_crotchet }, { 1.5, PB_SYMBOL_threeeighth },
-            { 2.0, PB_SYMBOL_minim }, { 3.0, PB_SYMBOL_threequater },
-            { 4.0, PB_SYMBOL_semibreve }, { 8.0, PB_SYMBOL_breve },
-            // triplets
-            { 1.0 / 6.0, PB_SYMBOL_semiquaver }, { 1.0 / 3.0, PB_SYMBOL_quaver },
-            { 2.0 / 3.0, PB_SYMBOL_crotchet }, { 4.0 / 3.0, PB_SYMBOL_minim },
-        };
-        const auto midiDuration = symbol->getMidiDuration();
-        if (midiDuration <= 0)
+        auto duration = static_cast<qint64>(symbol->getMidiDuration());
+        const auto hand = symbol->getHand() == PB_PART_left ? 1 : 0;
+        if (!gaps[hand])
+            gaps[hand] = timeToNextNote(index, symbol->getHand());
+        if (const auto gap = gaps[hand]; gap > 0 && !symbol->hasExactDuration()) {
+            if (duration * 2 > gap * 3)
+                ; // held on while the next notes start: another voice
+            else if (gap <= beat || duration * 2 >= gap)
+                duration = gap;
+            else
+                duration = std::min(gap, std::max(duration, beat));
+        }
+        if (duration <= 0)
             continue;
-        const auto beats = static_cast<double>(midiDuration) / CMidiFile::getPulsesPerQuarterNote();
+
+        const auto beats = static_cast<double>(duration) / static_cast<double>(beat);
         auto best = lengths[0];
         for (const auto &length : lengths) {
             if (std::abs(std::log(beats / length.beats)) < std::abs(std::log(beats / best.beats)))
@@ -269,12 +316,12 @@ void CNotation::findNoteSlots()
             if (m_currentSlot.length() > 0) {
                 // the cord separator arrives very late so we are behind the times
                 m_currentSlot.analyse();
-                m_slotQueue->push(m_currentSlot);
+                pushSlot(m_currentSlot);
                 m_currentSlot.clear();
             }
             if (midi.type() == MIDI_PB_EOF) {
                 slot.setSymbol(0, CSymbol( PB_SYMBOL_theEndMarker, PB_PART_both, 0 ));
-                m_slotQueue->push(slot);
+                pushSlot(slot);
             }
             break;
         } else if (midi.type() == MIDI_PB_timeSignature) {
@@ -293,7 +340,7 @@ void CNotation::findNoteSlots()
             // otherwise it starts a slot of its own; notes at the same time join it
             if (m_currentSlot.length() > 0) {
                 m_currentSlot.analyse();
-                m_slotQueue->push(m_currentSlot);
+                pushSlot(m_currentSlot);
                 m_currentSlot.clear();
             }
             m_currentSlot.addSymbol(lyric);
@@ -308,6 +355,7 @@ void CNotation::findNoteSlots()
             auto symbol = CSymbol(symbolType, hand, midi.note());
             symbol.setColor(noteColor);
             symbol.setMidiDuration(midi.getDuration());
+            symbol.setExactDuration(CMidiFile::hasExactDurations(midi.channel()));
 
             // check if this note has occurred in this bar before
             symbol.setAccidentalModifer(detectSuppressedNatural(midi.note()));
@@ -324,6 +372,101 @@ void CNotation::findNoteSlots()
     }
 }
 
+void CNotation::pushSlot(CSlot &slot)
+{
+    m_slotTime += slot.getDeltaTime();
+    slot.setAbsTime(m_slotTime);
+    m_slotQueue->push(slot);
+}
+
+/*! Joins the quavers (and shorter notes) of each hand within a beat into beamed groups,
+ *  or within a dotted crotchet in compound time such as 6/8. The bar is not known here,
+ *  so beats are counted from the start of the song.
+ */
+void CNotation::findBeams()
+{
+    if (m_slotQueue->length() == 0 || m_slotQueue->indexPtr(0)->getAbsTime() < m_beamedUntil)
+        return;
+
+    int top, bottom;
+    m_bar.getTimeSig(&top, &bottom);
+    const qint64 ppqn = CMidiFile::getPulsesPerQuarterNote();
+    auto group = bottom > 0 ? ppqn * 4 / bottom : ppqn;
+    if (bottom == 8 && top % 3 == 0)
+        group *= 3;
+    const auto groupStart = m_slotQueue->indexPtr(0)->getAbsTime() / group * group;
+    const auto groupEnd = groupStart + group;
+    m_beamedUntil = groupEnd;
+
+    // read ahead until the whole group is in the queue
+    while (m_slotQueue->indexPtr(m_slotQueue->length() - 1)->getAbsTime() < groupEnd
+           && m_slotQueue->space() > 2) {
+        const auto queued = m_slotQueue->length();
+        findNoteSlots();
+        if (m_slotQueue->length() == queued)
+            break;
+    }
+
+    for (auto hand = 0; hand != 2; ++hand) {
+        const auto part = hand == 0 ? PB_PART_right : PB_PART_left;
+        CSlot *groupSlots[CBeam::maxNotes] = {};
+        CBeam beam;
+        qint64 runEnd = 0;
+        const auto finishGroup = [&] {
+            if (beam.count >= 2) {
+                for (auto i = 0; i != beam.count; ++i) {
+                    beam.index = i;
+                    groupSlots[i]->beam(hand) = beam;
+                }
+            }
+            beam = CBeam();
+        };
+        for (int i = 0, len = m_slotQueue->length(); i != len; ++i) {
+            CSlot *const slot = m_slotQueue->indexPtr(i);
+            const auto time = slot->getAbsTime();
+            if (time >= groupEnd)
+                break;
+            calculateScoreNoteLength(i);
+
+            // the shortest note of this hand decides whether the chord is beamed
+            auto shortest = 0, low = 0, high = 0;
+            for (int j = 0; j < slot->length(); j++) {
+                CSymbol *const symbol = slot->getSymbolPtr(j);
+                if (symbol->getType() <= PB_SYMBOL_noteHead || symbol->getHand() != part)
+                    continue;
+                if (!shortest) {
+                    shortest = symbol->getType();
+                    low = high = symbol->getNote();
+                } else {
+                    shortest = std::min(shortest, static_cast<int>(symbol->getType()));
+                    low = std::min(low, symbol->getNote());
+                    high = std::max(high, symbol->getNote());
+                }
+            }
+            if (!shortest)
+                continue;
+            const auto beams = noteFlagCount(shortest);
+            // a longer note, or a gap that must be a rest, ends the group
+            if (!beams || (beam.count && time > runEnd + ppqn / 16)) {
+                finishGroup();
+                if (!beams)
+                    continue;
+            }
+            if (beam.count == CBeam::maxNotes)
+                finishGroup();
+            const auto first = beam.count ? groupSlots[0]->getAbsTime() : time;
+            groupSlots[beam.count] = slot;
+            beam.offset[beam.count] = time - first;
+            beam.lowNote[beam.count] = low;
+            beam.highNote[beam.count] = high;
+            beam.beams[beam.count] = beams;
+            ++beam.count;
+            runEnd = time + static_cast<qint64>(noteLengthInBeats(shortest) * static_cast<double>(ppqn));
+        }
+        finishGroup();
+    }
+}
+
 CSlot CNotation::nextNoteSlot()
 {
     // only if the slot queue is empty should we try to find some more
@@ -332,7 +475,9 @@ CSlot CNotation::nextNoteSlot()
 
     if (m_slotQueue->length() > 0)
     {
-        calculateScoreNoteLength();
+        calculateScoreNoteLength(0);
+        if (Cfg::experimentalNoteLength)
+            findBeams();
         return m_slotQueue->pop();
     }
     else
@@ -385,6 +530,8 @@ void CNotation::reset()
     const int cfg_earlBarLead = CMidiFile::ppqnAdjust(8);
 
     m_currentDeltaTime = 0;
+    m_slotTime = 0;
+    m_beamedUntil = -1;
     m_midiInputQueue->clear();
     m_slotQueue->clear();
     for (auto &slot : m_mergeSlots)

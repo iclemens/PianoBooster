@@ -78,7 +78,16 @@ public:
     // The cleaned up syllable to show for the given index; empty means show nothing.
     static QString lyric(int index);
 
+    // Whether a channel's notes last as long as written, as in files exported from notation
+    // software, rather than as played, so that a gap after a note is a rest. The tracks count
+    // the notes that look like written lengths while the file is read.
+    static void countNoteDurations(int channel, int lastingNotes, int notes);
+    static bool hasExactDurations(int channel);
+
 private:
+    static int m_lastingNoteCount[MAX_MIDI_CHANNELS];
+    static int m_noteCount[MAX_MIDI_CHANNELS];
+
     struct LyricEntry {
         QString text;       // decoded text with karaoke markers still in place
         QString display;    // what to draw (filled in by finalizeLyrics)

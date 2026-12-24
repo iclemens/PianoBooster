@@ -12,37 +12,37 @@
 <context>
     <name>CDraw</name>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>C</source>
         <translation>До</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>D</source>
         <translation>Ре</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>E</source>
         <translation>Мі</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>F</source>
         <translation>Фа</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>G</source>
         <translation>Соль</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>A</source>
         <translation>Ля</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>B</source>
         <translation>Сі-бемоль</translation>
     </message>
@@ -86,647 +86,647 @@
 <context>
     <name>CTrackList</name>
     <message>
-        <location filename="../src/TrackList.cpp" line="404"/>
+        <location filename="../src/TrackList.cpp" line="408"/>
         <source>(None)</source>
         <translation>(Немає)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="405"/>
+        <location filename="../src/TrackList.cpp" line="409"/>
         <source>Grand Piano</source>
         <translation>Рояль</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="406"/>
+        <location filename="../src/TrackList.cpp" line="410"/>
         <source>Bright Piano</source>
         <translation>Світле фортепіано</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="407"/>
+        <location filename="../src/TrackList.cpp" line="411"/>
         <source>Electric Grand</source>
         <translation>Електророяль</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="408"/>
+        <location filename="../src/TrackList.cpp" line="412"/>
         <source>Honky-tonk Piano</source>
         <translation>Розладнане фортепіано</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="409"/>
+        <location filename="../src/TrackList.cpp" line="413"/>
         <source>Electric Piano 1</source>
         <translation>Електропіаніно 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="410"/>
+        <location filename="../src/TrackList.cpp" line="414"/>
         <source>Electric Piano 2</source>
         <translation>Електропіаніно 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="411"/>
+        <location filename="../src/TrackList.cpp" line="415"/>
         <source>Harpsichord</source>
         <translation>Клавікорд</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="412"/>
+        <location filename="../src/TrackList.cpp" line="416"/>
         <source>Clavi</source>
         <translation>Клавінет</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="413"/>
+        <location filename="../src/TrackList.cpp" line="417"/>
         <source>Celesta</source>
         <translation>Челеста</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="414"/>
+        <location filename="../src/TrackList.cpp" line="418"/>
         <source>Glockenspiel</source>
         <translation>Дзвіночки</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="415"/>
+        <location filename="../src/TrackList.cpp" line="419"/>
         <source>Music Box</source>
         <translation>Музична скринька</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="416"/>
+        <location filename="../src/TrackList.cpp" line="420"/>
         <source>Vibraphone</source>
         <translation>Вібрафон</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="417"/>
+        <location filename="../src/TrackList.cpp" line="421"/>
         <source>Marimba</source>
         <translation>Маримба</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="418"/>
+        <location filename="../src/TrackList.cpp" line="422"/>
         <source>Xylophone</source>
         <translation>Ксилофон</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="419"/>
+        <location filename="../src/TrackList.cpp" line="423"/>
         <source>Tubular Bells</source>
         <translation>Дзвони</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="420"/>
+        <location filename="../src/TrackList.cpp" line="424"/>
         <source>Dulcimer</source>
         <translation>Цимбали</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="421"/>
+        <location filename="../src/TrackList.cpp" line="425"/>
         <source>Drawbar Organ</source>
         <translation>Орган</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="422"/>
+        <location filename="../src/TrackList.cpp" line="426"/>
         <source>Percussive Organ</source>
         <translation>Ударний орган</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="423"/>
+        <location filename="../src/TrackList.cpp" line="427"/>
         <source>Rock Organ</source>
         <translation>Рок орган</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="424"/>
+        <location filename="../src/TrackList.cpp" line="428"/>
         <source>Church Organ</source>
         <translation>Церковний орган</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="425"/>
+        <location filename="../src/TrackList.cpp" line="429"/>
         <source>Reed Organ</source>
         <translation>Язичковий орган</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="426"/>
+        <location filename="../src/TrackList.cpp" line="430"/>
         <source>Accordion</source>
         <translation>Акордеон</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="427"/>
+        <location filename="../src/TrackList.cpp" line="431"/>
         <source>Harmonica</source>
         <translation>Гармоніка</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="428"/>
+        <location filename="../src/TrackList.cpp" line="432"/>
         <source>Tango Accordion</source>
         <translation>Танго-акордеон</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="429"/>
+        <location filename="../src/TrackList.cpp" line="433"/>
         <source>Acoustic Guitar (nylon)</source>
         <translation>Акустична гітара (нейлонові струни)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="430"/>
+        <location filename="../src/TrackList.cpp" line="434"/>
         <source>Acoustic Guitar (steel)</source>
         <translation>Акустична гітара (сталеві струни)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="431"/>
+        <location filename="../src/TrackList.cpp" line="435"/>
         <source>Electric Guitar (jazz)</source>
         <translation>Джазова електрогітара</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="432"/>
+        <location filename="../src/TrackList.cpp" line="436"/>
         <source>Electric Guitar (clean)</source>
         <translation>Електрогітара (звичайна)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="433"/>
+        <location filename="../src/TrackList.cpp" line="437"/>
         <source>Electric Guitar (muted)</source>
         <translation>Електрогітара (приглушена)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="434"/>
+        <location filename="../src/TrackList.cpp" line="438"/>
         <source>Overdriven Guitar</source>
         <translation>Перемодульована гітара</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="435"/>
+        <location filename="../src/TrackList.cpp" line="439"/>
         <source>Distortion Guitar</source>
         <translation>Розладнана гітара</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="436"/>
+        <location filename="../src/TrackList.cpp" line="440"/>
         <source>Guitar harmonics</source>
         <translation>Гітарні гармоніки</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="437"/>
+        <location filename="../src/TrackList.cpp" line="441"/>
         <source>Acoustic Bass</source>
         <translation>Акустична бас-гітара</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="438"/>
+        <location filename="../src/TrackList.cpp" line="442"/>
         <source>Electric Bass (finger)</source>
         <translation>Бас-гітара (щипком)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="439"/>
+        <location filename="../src/TrackList.cpp" line="443"/>
         <source>Electric Bass (pick)</source>
         <translation>Бас-гітара (медіатором)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="440"/>
+        <location filename="../src/TrackList.cpp" line="444"/>
         <source>Fretless Bass</source>
         <translation>Безладова бас-гітара</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="441"/>
+        <location filename="../src/TrackList.cpp" line="445"/>
         <source>Slap Bass 1</source>
         <translation>Слеп 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="442"/>
+        <location filename="../src/TrackList.cpp" line="446"/>
         <source>Slap Bass 2</source>
         <translation>Слеп 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="443"/>
+        <location filename="../src/TrackList.cpp" line="447"/>
         <source>Synth Bass 1</source>
         <translation>Синтезаторний бас 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="444"/>
+        <location filename="../src/TrackList.cpp" line="448"/>
         <source>Synth Bass 2</source>
         <translation>Синтезаторний бас 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="445"/>
+        <location filename="../src/TrackList.cpp" line="449"/>
         <source>Violin</source>
         <translation>Скрипка</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="446"/>
+        <location filename="../src/TrackList.cpp" line="450"/>
         <source>Viola</source>
         <translation>Віола</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="447"/>
+        <location filename="../src/TrackList.cpp" line="451"/>
         <source>Cello</source>
         <translation>Віолончель</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="448"/>
+        <location filename="../src/TrackList.cpp" line="452"/>
         <source>Contrabass</source>
         <translation>Контрабас</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="449"/>
+        <location filename="../src/TrackList.cpp" line="453"/>
         <source>Tremolo Strings</source>
         <translation>Тремулюючі струни</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="450"/>
+        <location filename="../src/TrackList.cpp" line="454"/>
         <source>Pizzicato Strings</source>
         <translation>Струнні піцикато</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="451"/>
+        <location filename="../src/TrackList.cpp" line="455"/>
         <source>Orchestral Harp</source>
         <translation>Оркестрова арфа</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="452"/>
+        <location filename="../src/TrackList.cpp" line="456"/>
         <source>Timpani</source>
         <translation>Литаври</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="453"/>
+        <location filename="../src/TrackList.cpp" line="457"/>
         <source>String Ensemble 1</source>
         <translation>Струнний ансамбль 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="454"/>
+        <location filename="../src/TrackList.cpp" line="458"/>
         <source>String Ensemble 2</source>
         <translation>Струнний ансамбль 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="455"/>
+        <location filename="../src/TrackList.cpp" line="459"/>
         <source>SynthStrings 1</source>
         <translation>Синтезаторні струнні 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="456"/>
+        <location filename="../src/TrackList.cpp" line="460"/>
         <source>SynthStrings 2</source>
         <translation>Синтезаторні струнні 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="457"/>
+        <location filename="../src/TrackList.cpp" line="461"/>
         <source>Choir Aahs</source>
         <translation>Хоровий спів</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="458"/>
+        <location filename="../src/TrackList.cpp" line="462"/>
         <source>Voice Oohs</source>
         <translation>Вигук о</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="459"/>
+        <location filename="../src/TrackList.cpp" line="463"/>
         <source>Synth Voice</source>
         <translation>Синтезований голос</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="460"/>
+        <location filename="../src/TrackList.cpp" line="464"/>
         <source>Orchestra Hit</source>
         <translation>Оркестровий акцент</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="461"/>
+        <location filename="../src/TrackList.cpp" line="465"/>
         <source>Trumpet</source>
         <translation>Труба</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="462"/>
+        <location filename="../src/TrackList.cpp" line="466"/>
         <source>Trombone</source>
         <translation>Тромбон</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="463"/>
+        <location filename="../src/TrackList.cpp" line="467"/>
         <source>Tuba</source>
         <translation>Туба</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="464"/>
+        <location filename="../src/TrackList.cpp" line="468"/>
         <source>Muted Trumpet</source>
         <translation>Засурдинена труба</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="465"/>
+        <location filename="../src/TrackList.cpp" line="469"/>
         <source>French Horn</source>
         <translation>Французький ріжок</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="466"/>
+        <location filename="../src/TrackList.cpp" line="470"/>
         <source>Brass Section</source>
         <translation>Духові інструменти</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="467"/>
+        <location filename="../src/TrackList.cpp" line="471"/>
         <source>SynthBrass 1</source>
         <translation>Синтезаторні мідні 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="468"/>
+        <location filename="../src/TrackList.cpp" line="472"/>
         <source>SynthBrass 2</source>
         <translation>Синтезаторні мідні 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="469"/>
+        <location filename="../src/TrackList.cpp" line="473"/>
         <source>Soprano Sax</source>
         <translation>Сопрановий саксофон</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="470"/>
+        <location filename="../src/TrackList.cpp" line="474"/>
         <source>Alto Sax</source>
         <translation>Альтовий саксофон</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="471"/>
+        <location filename="../src/TrackList.cpp" line="475"/>
         <source>Tenor Sax</source>
         <translation>Теноровий саксофон</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="472"/>
+        <location filename="../src/TrackList.cpp" line="476"/>
         <source>Baritone Sax</source>
         <translation>Баритоновий саксофон</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="473"/>
+        <location filename="../src/TrackList.cpp" line="477"/>
         <source>Oboe</source>
         <translation>Гобой</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="474"/>
+        <location filename="../src/TrackList.cpp" line="478"/>
         <source>English Horn</source>
         <translation>Англійський ріжок</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="475"/>
+        <location filename="../src/TrackList.cpp" line="479"/>
         <source>Bassoon</source>
         <translation>Фаґот</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="476"/>
+        <location filename="../src/TrackList.cpp" line="480"/>
         <source>Clarinet</source>
         <translation>Кларнет</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="477"/>
+        <location filename="../src/TrackList.cpp" line="481"/>
         <source>Piccolo</source>
         <translation>Піколо</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="478"/>
+        <location filename="../src/TrackList.cpp" line="482"/>
         <source>Flute</source>
         <translation>Флейта</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="479"/>
+        <location filename="../src/TrackList.cpp" line="483"/>
         <source>Recorder</source>
         <translation>Поздовжня флейта</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="480"/>
+        <location filename="../src/TrackList.cpp" line="484"/>
         <source>Pan Flute</source>
         <translation>Флейта Пана</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="481"/>
+        <location filename="../src/TrackList.cpp" line="485"/>
         <source>Blown Bottle</source>
         <translation>Дмухання в пляшку</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="482"/>
+        <location filename="../src/TrackList.cpp" line="486"/>
         <source>Shakuhachi</source>
         <translation>Шакухачі</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="483"/>
+        <location filename="../src/TrackList.cpp" line="487"/>
         <source>Whistle</source>
         <translation>Свист</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="484"/>
+        <location filename="../src/TrackList.cpp" line="488"/>
         <source>Ocarina</source>
         <translation>Окарина</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="485"/>
+        <location filename="../src/TrackList.cpp" line="489"/>
         <source>Lead 1 (square)</source>
         <translation>Соло-гітара 1 (прямокутна хвиля)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="486"/>
+        <location filename="../src/TrackList.cpp" line="490"/>
         <source>Lead 2 (sawtooth)</source>
         <translation>Соло-гітара 2 (пилкоподібна хвиля)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="487"/>
+        <location filename="../src/TrackList.cpp" line="491"/>
         <source>Lead 3 (calliope)</source>
         <translation>Calliope-гітара</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="488"/>
+        <location filename="../src/TrackList.cpp" line="492"/>
         <source>Lead 4 (chiff)</source>
         <translation>Chiff-гітара</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="489"/>
+        <location filename="../src/TrackList.cpp" line="493"/>
         <source>Lead 5 (charang)</source>
         <translation>Charang-гітара</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="490"/>
+        <location filename="../src/TrackList.cpp" line="494"/>
         <source>Lead 6 (voice)</source>
         <translation>Соло-гітара (голосовий тембр)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="491"/>
+        <location filename="../src/TrackList.cpp" line="495"/>
         <source>Lead 7 (fifths)</source>
         <translation>Соло-гітара 7</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="492"/>
+        <location filename="../src/TrackList.cpp" line="496"/>
         <source>Lead 8 (bass + lead)</source>
         <translation>Соло- і бас-гітара 8</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="493"/>
+        <location filename="../src/TrackList.cpp" line="497"/>
         <source>Pad 1 (new age)</source>
         <translation>Синтезатор 1 (нью ейдж)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="494"/>
+        <location filename="../src/TrackList.cpp" line="498"/>
         <source>Pad 2 (warm)</source>
         <translation>Синтезатор 2 (теплий)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="495"/>
+        <location filename="../src/TrackList.cpp" line="499"/>
         <source>Pad 3 (polysynth)</source>
         <translation>Синтезатор 3 (полісинтезатор)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="496"/>
+        <location filename="../src/TrackList.cpp" line="500"/>
         <source>Pad 4 (choir)</source>
         <translation>Синтезатор 4 (хоровий)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="497"/>
+        <location filename="../src/TrackList.cpp" line="501"/>
         <source>Pad 5 (bowed)</source>
         <translation>Синтезатор 5 (смичковий)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="498"/>
+        <location filename="../src/TrackList.cpp" line="502"/>
         <source>Pad 6 (metallic)</source>
         <translation>Синтезатор 6 (метал)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="499"/>
+        <location filename="../src/TrackList.cpp" line="503"/>
         <source>Pad 7 (halo)</source>
         <translation>Синтезатор 7 (ореол)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="500"/>
+        <location filename="../src/TrackList.cpp" line="504"/>
         <source>Pad 8 (sweep)</source>
         <translation>Синтезатор 8 (гойдання)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="501"/>
+        <location filename="../src/TrackList.cpp" line="505"/>
         <source>FX 1 (rain)</source>
         <translation>Спецефект 1 (дощ)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="502"/>
+        <location filename="../src/TrackList.cpp" line="506"/>
         <source>FX 2 (soundtrack)</source>
         <translation>Спецефект 2 (саундтрек)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="503"/>
+        <location filename="../src/TrackList.cpp" line="507"/>
         <source>FX 3 (crystal)</source>
         <translation>Спецефект 3 (кришталь)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="504"/>
+        <location filename="../src/TrackList.cpp" line="508"/>
         <source>FX 4 (atmosphere)</source>
         <translation>Спецефект 4 (атмосфера)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="505"/>
+        <location filename="../src/TrackList.cpp" line="509"/>
         <source>FX 5 (brightness)</source>
         <translation>Спецефект 5 (яскравість)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="506"/>
+        <location filename="../src/TrackList.cpp" line="510"/>
         <source>FX 6 (goblins)</source>
         <translation>Спецефект 6 (гобліни)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="507"/>
+        <location filename="../src/TrackList.cpp" line="511"/>
         <source>FX 7 (echoes)</source>
         <translation>Спецефект 7 (відлуння)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="508"/>
+        <location filename="../src/TrackList.cpp" line="512"/>
         <source>FX 8 (sci-fi)</source>
         <translation>Спецефект 8 (наукова фантастика)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="509"/>
+        <location filename="../src/TrackList.cpp" line="513"/>
         <source>Sitar</source>
         <translation>Ситар</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="510"/>
+        <location filename="../src/TrackList.cpp" line="514"/>
         <source>Banjo</source>
         <translation>Банджо</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="511"/>
+        <location filename="../src/TrackList.cpp" line="515"/>
         <source>Shamisen</source>
         <translation>Сямісен</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="512"/>
+        <location filename="../src/TrackList.cpp" line="516"/>
         <source>Koto</source>
         <translation>Кото</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="513"/>
+        <location filename="../src/TrackList.cpp" line="517"/>
         <source>Kalimba</source>
         <translation>Калімба</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="514"/>
+        <location filename="../src/TrackList.cpp" line="518"/>
         <source>Bag pipe</source>
         <translation>Волинка</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="515"/>
+        <location filename="../src/TrackList.cpp" line="519"/>
         <source>Fiddle</source>
         <translation>Вулична скрипка</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="516"/>
+        <location filename="../src/TrackList.cpp" line="520"/>
         <source>Shanai</source>
         <translation>Санаї</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="517"/>
+        <location filename="../src/TrackList.cpp" line="521"/>
         <source>Tinkle Bell</source>
         <translation>Дзвіночок</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="518"/>
+        <location filename="../src/TrackList.cpp" line="522"/>
         <source>Agogo</source>
         <translation>Аґоґо</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="519"/>
+        <location filename="../src/TrackList.cpp" line="523"/>
         <source>Steel Drums</source>
         <translation>Сталеві ударні</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="520"/>
+        <location filename="../src/TrackList.cpp" line="524"/>
         <source>Woodblock</source>
         <translation>Коробочка (гольцтон)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="521"/>
+        <location filename="../src/TrackList.cpp" line="525"/>
         <source>Taiko Drum</source>
         <translation>Барабан Таїко</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="522"/>
+        <location filename="../src/TrackList.cpp" line="526"/>
         <source>Melodic Tom</source>
         <translation>Мелодійний томтом</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="523"/>
+        <location filename="../src/TrackList.cpp" line="527"/>
         <source>Synth Drum</source>
         <translation>Синтезаторний барабан</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="524"/>
+        <location filename="../src/TrackList.cpp" line="528"/>
         <source>Reverse Cymbal</source>
         <translation>Реверсивна тарілка (запис у зворотньому напрямку)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="525"/>
+        <location filename="../src/TrackList.cpp" line="529"/>
         <source>Guitar Fret Noise</source>
         <translation>Шум гітарних ладів</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="526"/>
+        <location filename="../src/TrackList.cpp" line="530"/>
         <source>Breath Noise</source>
         <translation>Подих</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="527"/>
+        <location filename="../src/TrackList.cpp" line="531"/>
         <source>Seashore</source>
         <translation>Морський берег</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="528"/>
+        <location filename="../src/TrackList.cpp" line="532"/>
         <source>Bird Tweet</source>
         <translation>Цвірінькання</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="529"/>
+        <location filename="../src/TrackList.cpp" line="533"/>
         <source>Telephone Ring</source>
         <translation>Телефонний дзвінок</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="530"/>
+        <location filename="../src/TrackList.cpp" line="534"/>
         <source>Helicopter</source>
         <translation>Гвинтокрил</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="531"/>
+        <location filename="../src/TrackList.cpp" line="535"/>
         <source>Applause</source>
         <translation>Аплодисменти</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="532"/>
+        <location filename="../src/TrackList.cpp" line="536"/>
         <source>Gunshot</source>
         <translation>Постріл</translation>
     </message>
@@ -1531,18 +1531,18 @@
 <context>
     <name>QMessageBox</name>
     <message>
-        <location filename="../src/MidiFile.cpp" line="169"/>
-        <location filename="../src/MidiFile.cpp" line="176"/>
+        <location filename="../src/MidiFile.cpp" line="186"/>
+        <location filename="../src/MidiFile.cpp" line="193"/>
         <source>MIDI File Error</source>
         <translation>Помилка у роботі з файлами MIDI</translation>
     </message>
     <message>
-        <location filename="../src/MidiFile.cpp" line="170"/>
+        <location filename="../src/MidiFile.cpp" line="187"/>
         <source>Cannot open &quot;%1&quot;</source>
         <translation>Не вдалося відкрити «%1»</translation>
     </message>
     <message>
-        <location filename="../src/MidiFile.cpp" line="177"/>
+        <location filename="../src/MidiFile.cpp" line="194"/>
         <source>MIDI file &quot;%1&quot; is corrupted</source>
         <translation>Файл MIDI «%1» пошкоджено</translation>
     </message>
@@ -1558,22 +1558,22 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/TrackList.cpp" line="317"/>
+        <location filename="../src/TrackList.cpp" line="321"/>
         <source>L</source>
         <translation>Л</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="319"/>
+        <location filename="../src/TrackList.cpp" line="323"/>
         <source>R</source>
         <translation>П</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="392"/>
+        <location filename="../src/TrackList.cpp" line="396"/>
         <source>Drums</source>
         <translation>Ударні</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="395"/>
+        <location filename="../src/TrackList.cpp" line="399"/>
         <source>Unknown</source>
         <translation>Невідомий</translation>
     </message>

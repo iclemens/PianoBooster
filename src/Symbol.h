@@ -65,6 +65,26 @@ typedef enum
 
 } musicalSymbol_t;
 
+// the number of flags (or beams) a note of this length has
+inline int noteFlagCount(int noteLength)
+{
+    if (noteLength <= PB_SYMBOL_noteHead || noteLength >= PB_SYMBOL_crotchet)
+        return 0;
+    if (noteLength <= PB_SYMBOL_threesixtyforth)
+        return 3;
+    if (noteLength <= PB_SYMBOL_threethirtysecond)
+        return 2;
+    return 1;
+}
+
+// how many crotchets a note of this length lasts
+inline double noteLengthInBeats(int noteLength)
+{
+    static constexpr double beats[] = { 0.125, 0.1875, 0.25, 0.375, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0, 8.0 };
+    const auto index = noteLength - PB_SYMBOL_noteHead - 1;
+    return index >= 0 && index < 12 ? beats[index] : 1.0;
+}
+
 typedef enum {
     PB_ACCIDENTAL_MODIFER_noChange,
     PB_ACCIDENTAL_MODIFER_suppress,
@@ -134,6 +154,10 @@ public:
     //@brief set the midi note duration
     void setMidiDuration(int midiDuration) {m_midiDuration = midiDuration;}
 
+    // the duration is as written (see CMidiFile::hasExactDurations()), not as played
+    bool hasExactDuration() const {return m_exactDuration;}
+    void setExactDuration(bool exact) {m_exactDuration = exact;}
+
     ////////////////////////////////////////////////////////////////////////////////
     //@brief set the note score length
     //@param lengthModifer 0 for normal, 1 for doted rhythm etc
@@ -200,6 +224,7 @@ private:
         m_accidentalModifer = PB_ACCIDENTAL_MODIFER_noChange;
         m_lyricIndex = -1;
         m_lyricRow = 0;
+        m_exactDuration = false;
     }
 
     static constexpr int lyricSortNote = 128; // above every MIDI note
@@ -209,6 +234,7 @@ private:
     int m_midiNote;
     accidentalModifer_t m_accidentalModifer; // Used to suppress the second sharp in the same bar
     int m_midiDuration;
+    bool m_exactDuration;
     whichPart_t m_hand;
 
     CColor m_color;

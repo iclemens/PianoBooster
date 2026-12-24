@@ -31,7 +31,6 @@
 #include "Util.h"
 #include "StavePosition.h"
 
-#include <algorithm>
 #include <limits>
 #include <vector>
 
@@ -525,40 +524,41 @@ void CMidiTrack::decodeTrack()
             break;
     }
     m_filePos = m_file.tellg();
-    setNotatedDurations();
+    countNoteDurations();
 }
 
-// The score draws each note with a length taken from its duration. Notes are often
-// played shorter than written (staccato, karaoke melodies), which made a crotchet look
-// like a demisemiquaver. Instead measure from each chord to the start of the next one
-// in the same channel and hand (split at middle C, as CNote::findHand does), and only
-// fall back to the sounding length when there is a long gap, which is most likely a rest.
-void CMidiTrack::setNotatedDurations()
+// Counts, for CMidiFile::hasExactDurations(), how many of the notes followed by another one
+// within a beat in the same channel look like written lengths.
+void CMidiTrack::countNoteDurations()
 {
-    struct Onset { CMidiEvent *event; int time; };
-    std::vector<Onset> onsets[MAX_MIDI_CHANNELS][2];
+    struct Onset { int time; int duration; };
+    std::vector<Onset> onsets[MAX_MIDI_CHANNELS];
     auto time = 0;
     for (int i = 0, len = m_trackEventQueue->length(); i != len; ++i) {
-        CMidiEvent *const event = m_trackEventQueue->indexPtr(i);
+        const CMidiEvent *const event = m_trackEventQueue->indexPtr(i);
         time += event->deltaTime();
         if (event->type() == MIDI_NOTE_ON && event->channel() >= 0 && event->channel() < MAX_MIDI_CHANNELS)
-            onsets[event->channel()][event->note() >= MIDDLE_C ? 1 : 0].push_back(Onset{ event, time });
+            onsets[event->channel()].push_back(Onset{ time, event->getDuration() });
     }
-    const auto beat = CMidiFile::ppqnAdjust(DEFAULT_PPQN);
-    for (auto &channel : onsets) {
-        for (auto &hand : channel) {
-            for (std::size_t i = 0, next = 0; i < hand.size(); ++i) {
-                while (next < hand.size() && hand[next].time <= hand[i].time)
-                    ++next;
-                if (next == hand.size())
-                    break; // the last chord keeps the length it sounds for
-                const auto gap = hand[next].time - hand[i].time;
-                const auto sounding = hand[i].event->getDuration();
-                if (gap <= beat || sounding * 2 >= gap)
-                    hand[i].event->setDuration(gap);
-                else
-                    hand[i].event->setDuration(std::min(gap, std::max(sounding, beat)));
-            }
+    const auto beat = CMidiFile::getPulsesPerQuarterNote();
+    for (auto channel = 0; channel != MAX_MIDI_CHANNELS; ++channel) {
+        const auto &notes = onsets[channel];
+        auto lasting = 0, counted = 0;
+        for (std::size_t i = 0, next = 0; i < notes.size(); ++i) {
+            while (next < notes.size() && notes[next].time <= notes[i].time)
+                ++next;
+            if (next == notes.size())
+                break;
+            const auto gap = notes[next].time - notes[i].time;
+            // a note without a note off still has its start time as its duration
+            if (gap > beat || notes[i].duration > beat * 16)
+                continue;
+            ++counted;
+            // as written: it lasts until the next note, or stops a semiquaver rest or more before it
+            // (notes played staccato, as in karaoke files, stop a little early)
+            if (notes[i].duration * 20 >= gap * 19 || (gap - notes[i].duration) * 5 >= beat)
+                ++lasting;
         }
+        CMidiFile::countNoteDurations(channel, lasting, counted);
     }
 }

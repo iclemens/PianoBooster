@@ -129,6 +129,7 @@ private:
     static void drawGlyph(wchar_t glyph, float x, float y);
 #endif
     bool drawNoteGlyphs(CSymbol* symbol, float x, float y);
+    void drawBeam(CSlot* slot, int hand, int clef);
     void drawNoteHeadGlyph(float x, float y);
     bool drawNote(CSymbol* symbol, float x, float y, CSlot* slot, CColor color, bool playable);
 
@@ -144,6 +145,12 @@ private:
         float endY = 0.0f;
     };
     Stem m_stems[2];
+    bool m_beamed[2] = {};      // the hand's notes in the slot being drawn are beamed, so get no flags
+    float m_beamSlope[2] = {};  // the beam's rise per unit of x
+
+protected:
+    float m_beamTickScale = 0.0f; // x per tick, set by CScroll; 0 when beams cannot be drawn
+private:
 
     CScrollProperties *m_scrollProperties;
     CScrollProperties m_scrollPropertiesHorizontal;

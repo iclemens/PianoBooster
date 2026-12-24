@@ -25,6 +25,23 @@
 #include "MidiFile.h"
 
 int CMidiFile::m_ppqn = DEFAULT_PPQN;
+int CMidiFile::m_lastingNoteCount[MAX_MIDI_CHANNELS];
+int CMidiFile::m_noteCount[MAX_MIDI_CHANNELS];
+
+void CMidiFile::countNoteDurations(int channel, int lastingNotes, int notes)
+{
+    if (channel < 0 || channel >= MAX_MIDI_CHANNELS)
+        return;
+    m_lastingNoteCount[channel] += lastingNotes;
+    m_noteCount[channel] += notes;
+}
+
+bool CMidiFile::hasExactDurations(int channel)
+{
+    if (channel < 0 || channel >= MAX_MIDI_CHANNELS || m_noteCount[channel] < 8)
+        return false;
+    return m_lastingNoteCount[channel] * 10 >= m_noteCount[channel] * 9;
+}
 std::vector<CMidiFile::LyricEntry> CMidiFile::m_lyrics;
 
 int CMidiFile::addLyric(const std::string &rawText, int track, int absoluteTime, bool isLyricEvent)
@@ -186,6 +203,8 @@ void CMidiFile::rewind()
     midiError(SMF_NO_ERROR);
     m_ppqn = DEFAULT_PPQN;
     clearLyrics();
+    for (auto channel = 0; channel != MAX_MIDI_CHANNELS; ++channel)
+        m_lastingNoteCount[channel] = m_noteCount[channel] = 0;
 
     m_file.seekg (0, std::ios::beg);
 

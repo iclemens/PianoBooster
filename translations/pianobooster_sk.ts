@@ -12,37 +12,37 @@
 <context>
     <name>CDraw</name>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>C</source>
         <translation>C</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>D</source>
         <translation>D</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>E</source>
         <translation>E</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>F</source>
         <translation>F</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>G</source>
         <translation>G</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>A</source>
         <translation>A</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="550"/>
+        <location filename="../src/Draw.cpp" line="541"/>
         <source>B</source>
         <translation>H</translation>
     </message>
@@ -86,647 +86,647 @@
 <context>
     <name>CTrackList</name>
     <message>
-        <location filename="../src/TrackList.cpp" line="404"/>
+        <location filename="../src/TrackList.cpp" line="408"/>
         <source>(None)</source>
         <translation>(Žiaden)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="405"/>
+        <location filename="../src/TrackList.cpp" line="409"/>
         <source>Grand Piano</source>
         <translation>Koncertné krídlo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="406"/>
+        <location filename="../src/TrackList.cpp" line="410"/>
         <source>Bright Piano</source>
         <translation>Zvučný klavír</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="407"/>
+        <location filename="../src/TrackList.cpp" line="411"/>
         <source>Electric Grand</source>
         <translation>Elektrické koncertné krídlo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="408"/>
+        <location filename="../src/TrackList.cpp" line="412"/>
         <source>Honky-tonk Piano</source>
         <translation>Honky-tonk Piano</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="409"/>
+        <location filename="../src/TrackList.cpp" line="413"/>
         <source>Electric Piano 1</source>
         <translation>Elektrický klavír 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="410"/>
+        <location filename="../src/TrackList.cpp" line="414"/>
         <source>Electric Piano 2</source>
         <translation>Elektrický klavír 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="411"/>
+        <location filename="../src/TrackList.cpp" line="415"/>
         <source>Harpsichord</source>
         <translation>Čembalo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="412"/>
+        <location filename="../src/TrackList.cpp" line="416"/>
         <source>Clavi</source>
         <translation>Clavichord</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="413"/>
+        <location filename="../src/TrackList.cpp" line="417"/>
         <source>Celesta</source>
         <translation>Celesta</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="414"/>
+        <location filename="../src/TrackList.cpp" line="418"/>
         <source>Glockenspiel</source>
         <translation>Zvonkohra</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="415"/>
+        <location filename="../src/TrackList.cpp" line="419"/>
         <source>Music Box</source>
         <translation>Hracia skrinka</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="416"/>
+        <location filename="../src/TrackList.cpp" line="420"/>
         <source>Vibraphone</source>
         <translation>Vibrafón</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="417"/>
+        <location filename="../src/TrackList.cpp" line="421"/>
         <source>Marimba</source>
         <translation>Marimba</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="418"/>
+        <location filename="../src/TrackList.cpp" line="422"/>
         <source>Xylophone</source>
         <translation>Xylofón</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="419"/>
+        <location filename="../src/TrackList.cpp" line="423"/>
         <source>Tubular Bells</source>
         <translation>Trubicové zvonky</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="420"/>
+        <location filename="../src/TrackList.cpp" line="424"/>
         <source>Dulcimer</source>
         <translation>Dulcimer</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="421"/>
+        <location filename="../src/TrackList.cpp" line="425"/>
         <source>Drawbar Organ</source>
         <translation>Naťahovací organ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="422"/>
+        <location filename="../src/TrackList.cpp" line="426"/>
         <source>Percussive Organ</source>
         <translation>Perkusívny organ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="423"/>
+        <location filename="../src/TrackList.cpp" line="427"/>
         <source>Rock Organ</source>
         <translation>Rockový organ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="424"/>
+        <location filename="../src/TrackList.cpp" line="428"/>
         <source>Church Organ</source>
         <translation>Kostolný organ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="425"/>
+        <location filename="../src/TrackList.cpp" line="429"/>
         <source>Reed Organ</source>
         <translation>Píšťalový organ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="426"/>
+        <location filename="../src/TrackList.cpp" line="430"/>
         <source>Accordion</source>
         <translation>Akordeón</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="427"/>
+        <location filename="../src/TrackList.cpp" line="431"/>
         <source>Harmonica</source>
         <translation>Harmonika</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="428"/>
+        <location filename="../src/TrackList.cpp" line="432"/>
         <source>Tango Accordion</source>
         <translation>Tango harmonika (akordeón)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="429"/>
+        <location filename="../src/TrackList.cpp" line="433"/>
         <source>Acoustic Guitar (nylon)</source>
         <translation>Akustická gitara (nylonové struny)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="430"/>
+        <location filename="../src/TrackList.cpp" line="434"/>
         <source>Acoustic Guitar (steel)</source>
         <translation>Akustická gitara (kovové struny)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="431"/>
+        <location filename="../src/TrackList.cpp" line="435"/>
         <source>Electric Guitar (jazz)</source>
         <translation>Elektrická gitara (džezová)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="432"/>
+        <location filename="../src/TrackList.cpp" line="436"/>
         <source>Electric Guitar (clean)</source>
         <translation>Elektrická gitara (pravá)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="433"/>
+        <location filename="../src/TrackList.cpp" line="437"/>
         <source>Electric Guitar (muted)</source>
         <translation>Elektrická gitara (tlmená)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="434"/>
+        <location filename="../src/TrackList.cpp" line="438"/>
         <source>Overdriven Guitar</source>
         <translation>Prebudená elektrická gitara</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="435"/>
+        <location filename="../src/TrackList.cpp" line="439"/>
         <source>Distortion Guitar</source>
         <translation>Skreslená elektrická gitara</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="436"/>
+        <location filename="../src/TrackList.cpp" line="440"/>
         <source>Guitar harmonics</source>
         <translation>Kontrabas (prsty - pizzicato)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="437"/>
+        <location filename="../src/TrackList.cpp" line="441"/>
         <source>Acoustic Bass</source>
         <translation>Akustická basgitara</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="438"/>
+        <location filename="../src/TrackList.cpp" line="442"/>
         <source>Electric Bass (finger)</source>
         <translation>Elektrická basgitara (prsty)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="439"/>
+        <location filename="../src/TrackList.cpp" line="443"/>
         <source>Electric Bass (pick)</source>
         <translation>Elektrická basgitara (brnkátko)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="440"/>
+        <location filename="../src/TrackList.cpp" line="444"/>
         <source>Fretless Bass</source>
         <translation>Bezpražcová basgitara</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="441"/>
+        <location filename="../src/TrackList.cpp" line="445"/>
         <source>Slap Bass 1</source>
         <translation>Slap basgitara 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="442"/>
+        <location filename="../src/TrackList.cpp" line="446"/>
         <source>Slap Bass 2</source>
         <translation>Slap basgitara 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="443"/>
+        <location filename="../src/TrackList.cpp" line="447"/>
         <source>Synth Bass 1</source>
         <translation>Syntetizátorová basgitara 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="444"/>
+        <location filename="../src/TrackList.cpp" line="448"/>
         <source>Synth Bass 2</source>
         <translation>Syntetizátorová basgitara 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="445"/>
+        <location filename="../src/TrackList.cpp" line="449"/>
         <source>Violin</source>
         <translation>Husle</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="446"/>
+        <location filename="../src/TrackList.cpp" line="450"/>
         <source>Viola</source>
         <translation>Altové husle</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="447"/>
+        <location filename="../src/TrackList.cpp" line="451"/>
         <source>Cello</source>
         <translation>Violončelo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="448"/>
+        <location filename="../src/TrackList.cpp" line="452"/>
         <source>Contrabass</source>
         <translation>Kontrabas</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="449"/>
+        <location filename="../src/TrackList.cpp" line="453"/>
         <source>Tremolo Strings</source>
         <translation>Tremolo sláčiky</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="450"/>
+        <location filename="../src/TrackList.cpp" line="454"/>
         <source>Pizzicato Strings</source>
         <translation>Pizzicato sláčiky</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="451"/>
+        <location filename="../src/TrackList.cpp" line="455"/>
         <source>Orchestral Harp</source>
         <translation>Orchestrálna harfa</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="452"/>
+        <location filename="../src/TrackList.cpp" line="456"/>
         <source>Timpani</source>
         <translation>Tympany</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="453"/>
+        <location filename="../src/TrackList.cpp" line="457"/>
         <source>String Ensemble 1</source>
         <translation>Sláčikový zbor rýchly 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="454"/>
+        <location filename="../src/TrackList.cpp" line="458"/>
         <source>String Ensemble 2</source>
         <translation>Sláčikový zbor pomalý 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="455"/>
+        <location filename="../src/TrackList.cpp" line="459"/>
         <source>SynthStrings 1</source>
         <translation>Syntetické sláčíky 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="456"/>
+        <location filename="../src/TrackList.cpp" line="460"/>
         <source>SynthStrings 2</source>
         <translation>Syntetické sláčíky 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="457"/>
+        <location filename="../src/TrackList.cpp" line="461"/>
         <source>Choir Aahs</source>
         <translation>Chór Ááá</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="458"/>
+        <location filename="../src/TrackList.cpp" line="462"/>
         <source>Voice Oohs</source>
         <translation>Hlas Oohs</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="459"/>
+        <location filename="../src/TrackList.cpp" line="463"/>
         <source>Synth Voice</source>
         <translation>Syntetický hlas</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="460"/>
+        <location filename="../src/TrackList.cpp" line="464"/>
         <source>Orchestra Hit</source>
         <translation>Orchestrálny akcent</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="461"/>
+        <location filename="../src/TrackList.cpp" line="465"/>
         <source>Trumpet</source>
         <translation>Trúbka</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="462"/>
+        <location filename="../src/TrackList.cpp" line="466"/>
         <source>Trombone</source>
         <translation>Pozauna</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="463"/>
+        <location filename="../src/TrackList.cpp" line="467"/>
         <source>Tuba</source>
         <translation>Tuba</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="464"/>
+        <location filename="../src/TrackList.cpp" line="468"/>
         <source>Muted Trumpet</source>
         <translation>Trúbka s dusítkom</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="465"/>
+        <location filename="../src/TrackList.cpp" line="469"/>
         <source>French Horn</source>
         <translation>Lesný roh</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="466"/>
+        <location filename="../src/TrackList.cpp" line="470"/>
         <source>Brass Section</source>
         <translation>Sláčiková sekcia</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="467"/>
+        <location filename="../src/TrackList.cpp" line="471"/>
         <source>SynthBrass 1</source>
         <translation>Syntetická dychová kapela 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="468"/>
+        <location filename="../src/TrackList.cpp" line="472"/>
         <source>SynthBrass 2</source>
         <translation>Syntetická dychová kapela 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="469"/>
+        <location filename="../src/TrackList.cpp" line="473"/>
         <source>Soprano Sax</source>
         <translation>Sopránový saxofón</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="470"/>
+        <location filename="../src/TrackList.cpp" line="474"/>
         <source>Alto Sax</source>
         <translation>Altový saxofón</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="471"/>
+        <location filename="../src/TrackList.cpp" line="475"/>
         <source>Tenor Sax</source>
         <translation>Tenorový saxofón</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="472"/>
+        <location filename="../src/TrackList.cpp" line="476"/>
         <source>Baritone Sax</source>
         <translation>Baritónový saxofón</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="473"/>
+        <location filename="../src/TrackList.cpp" line="477"/>
         <source>Oboe</source>
         <translation>Hoboj</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="474"/>
+        <location filename="../src/TrackList.cpp" line="478"/>
         <source>English Horn</source>
         <translation>Anglický roh</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="475"/>
+        <location filename="../src/TrackList.cpp" line="479"/>
         <source>Bassoon</source>
         <translation>Fagot</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="476"/>
+        <location filename="../src/TrackList.cpp" line="480"/>
         <source>Clarinet</source>
         <translation>Klarinet</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="477"/>
+        <location filename="../src/TrackList.cpp" line="481"/>
         <source>Piccolo</source>
         <translation>Pikola</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="478"/>
+        <location filename="../src/TrackList.cpp" line="482"/>
         <source>Flute</source>
         <translation>Flauta</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="479"/>
+        <location filename="../src/TrackList.cpp" line="483"/>
         <source>Recorder</source>
         <translation>Zobcová flauta</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="480"/>
+        <location filename="../src/TrackList.cpp" line="484"/>
         <source>Pan Flute</source>
         <translation>Panova flauta</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="481"/>
+        <location filename="../src/TrackList.cpp" line="485"/>
         <source>Blown Bottle</source>
         <translation>Fúkanie cez fľašu</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="482"/>
+        <location filename="../src/TrackList.cpp" line="486"/>
         <source>Shakuhachi</source>
         <translation>Šakuhači</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="483"/>
+        <location filename="../src/TrackList.cpp" line="487"/>
         <source>Whistle</source>
         <translation>Hvizd</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="484"/>
+        <location filename="../src/TrackList.cpp" line="488"/>
         <source>Ocarina</source>
         <translation>Okarína</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="485"/>
+        <location filename="../src/TrackList.cpp" line="489"/>
         <source>Lead 1 (square)</source>
         <translation>Syntetické sólo 1 (obdĺžnik)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="486"/>
+        <location filename="../src/TrackList.cpp" line="490"/>
         <source>Lead 2 (sawtooth)</source>
         <translation>Syntetické sólo 2 (píla)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="487"/>
+        <location filename="../src/TrackList.cpp" line="491"/>
         <source>Lead 3 (calliope)</source>
         <translation>Syntetické sólo 3 (calliope - parný organ)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="488"/>
+        <location filename="../src/TrackList.cpp" line="492"/>
         <source>Lead 4 (chiff)</source>
         <translation>Syntetické sólo 4 (chiff, so vzduchom)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="489"/>
+        <location filename="../src/TrackList.cpp" line="493"/>
         <source>Lead 5 (charang)</source>
         <translation>Syntetické solo 5 (charang)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="490"/>
+        <location filename="../src/TrackList.cpp" line="494"/>
         <source>Lead 6 (voice)</source>
         <translation>Syntatické sólo 6 (hlas)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="491"/>
+        <location filename="../src/TrackList.cpp" line="495"/>
         <source>Lead 7 (fifths)</source>
         <translation>Syntetické sólo 7 (píla s kvintou)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="492"/>
+        <location filename="../src/TrackList.cpp" line="496"/>
         <source>Lead 8 (bass + lead)</source>
         <translation>Syntetické sólo 8 (bas + sólo)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="493"/>
+        <location filename="../src/TrackList.cpp" line="497"/>
         <source>Pad 1 (new age)</source>
         <translation>Plocha 1 (fantázia)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="494"/>
+        <location filename="../src/TrackList.cpp" line="498"/>
         <source>Pad 2 (warm)</source>
         <translation>Plocha 2 (teplá)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="495"/>
+        <location filename="../src/TrackList.cpp" line="499"/>
         <source>Pad 3 (polysynth)</source>
         <translation>Plocha 3 (polyfónny syntetizér)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="496"/>
+        <location filename="../src/TrackList.cpp" line="500"/>
         <source>Pad 4 (choir)</source>
         <translation>Plocha 2 (zborový zvuk)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="497"/>
+        <location filename="../src/TrackList.cpp" line="501"/>
         <source>Pad 5 (bowed)</source>
         <translation>Plocha 5 (sklenená harmonika)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="498"/>
+        <location filename="../src/TrackList.cpp" line="502"/>
         <source>Pad 6 (metallic)</source>
         <translation>Plocha 6 (kovová)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="499"/>
+        <location filename="../src/TrackList.cpp" line="503"/>
         <source>Pad 7 (halo)</source>
         <translation>Plocha 7 (svetelný kruh)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="500"/>
+        <location filename="../src/TrackList.cpp" line="504"/>
         <source>Pad 8 (sweep)</source>
         <translation>Plocha 8 (sweep)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="501"/>
+        <location filename="../src/TrackList.cpp" line="505"/>
         <source>FX 1 (rain)</source>
         <translation>FX 1 (ľadový dážď)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="502"/>
+        <location filename="../src/TrackList.cpp" line="506"/>
         <source>FX 2 (soundtrack)</source>
         <translation>FX 2 (zvuková stopa)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="503"/>
+        <location filename="../src/TrackList.cpp" line="507"/>
         <source>FX 3 (crystal)</source>
         <translation>FX 3 (kryštál)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="504"/>
+        <location filename="../src/TrackList.cpp" line="508"/>
         <source>FX 4 (atmosphere)</source>
         <translation>FX 4 (atmosféra)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="505"/>
+        <location filename="../src/TrackList.cpp" line="509"/>
         <source>FX 5 (brightness)</source>
         <translation>FX 5 (jas)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="506"/>
+        <location filename="../src/TrackList.cpp" line="510"/>
         <source>FX 6 (goblins)</source>
         <translation>FX 6 (škriatkovia)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="507"/>
+        <location filename="../src/TrackList.cpp" line="511"/>
         <source>FX 7 (echoes)</source>
         <translation>FX 7 (ozveny)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="508"/>
+        <location filename="../src/TrackList.cpp" line="512"/>
         <source>FX 8 (sci-fi)</source>
         <translation>FX 8 (sci-fi)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="509"/>
+        <location filename="../src/TrackList.cpp" line="513"/>
         <source>Sitar</source>
         <translation>Sitár</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="510"/>
+        <location filename="../src/TrackList.cpp" line="514"/>
         <source>Banjo</source>
         <translation>Bendžo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="511"/>
+        <location filename="../src/TrackList.cpp" line="515"/>
         <source>Shamisen</source>
         <translation>Šamisen</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="512"/>
+        <location filename="../src/TrackList.cpp" line="516"/>
         <source>Koto</source>
         <translation>Koto</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="513"/>
+        <location filename="../src/TrackList.cpp" line="517"/>
         <source>Kalimba</source>
         <translation>Kalimba</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="514"/>
+        <location filename="../src/TrackList.cpp" line="518"/>
         <source>Bag pipe</source>
         <translation>Gajdy</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="515"/>
+        <location filename="../src/TrackList.cpp" line="519"/>
         <source>Fiddle</source>
         <translation>Husle (folklórne)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="516"/>
+        <location filename="../src/TrackList.cpp" line="520"/>
         <source>Shanai</source>
         <translation>Šenai</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="517"/>
+        <location filename="../src/TrackList.cpp" line="521"/>
         <source>Tinkle Bell</source>
         <translation>Roľničky</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="518"/>
+        <location filename="../src/TrackList.cpp" line="522"/>
         <source>Agogo</source>
         <translation>Agogo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="519"/>
+        <location filename="../src/TrackList.cpp" line="523"/>
         <source>Steel Drums</source>
         <translation>Oceľové bubny</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="520"/>
+        <location filename="../src/TrackList.cpp" line="524"/>
         <source>Woodblock</source>
         <translation>Drevený blok</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="521"/>
+        <location filename="../src/TrackList.cpp" line="525"/>
         <source>Taiko Drum</source>
         <translation>Bubon taiko</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="522"/>
+        <location filename="../src/TrackList.cpp" line="526"/>
         <source>Melodic Tom</source>
         <translation>Melodický bubon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="523"/>
+        <location filename="../src/TrackList.cpp" line="527"/>
         <source>Synth Drum</source>
         <translation>Syntetický bubon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="524"/>
+        <location filename="../src/TrackList.cpp" line="528"/>
         <source>Reverse Cymbal</source>
         <translation>Zvuk činelu pospiatky</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="525"/>
+        <location filename="../src/TrackList.cpp" line="529"/>
         <source>Guitar Fret Noise</source>
         <translation>Zvuk gitarového pražca</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="526"/>
+        <location filename="../src/TrackList.cpp" line="530"/>
         <source>Breath Noise</source>
         <translation>Dych</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="527"/>
+        <location filename="../src/TrackList.cpp" line="531"/>
         <source>Seashore</source>
         <translation>Morské pobrežie</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="528"/>
+        <location filename="../src/TrackList.cpp" line="532"/>
         <source>Bird Tweet</source>
         <translation>Vtáčí spev</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="529"/>
+        <location filename="../src/TrackList.cpp" line="533"/>
         <source>Telephone Ring</source>
         <translation>Zvonenie telefónu</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="530"/>
+        <location filename="../src/TrackList.cpp" line="534"/>
         <source>Helicopter</source>
         <translation>Helikoptéra</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="531"/>
+        <location filename="../src/TrackList.cpp" line="535"/>
         <source>Applause</source>
         <translation>Potlesk</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="532"/>
+        <location filename="../src/TrackList.cpp" line="536"/>
         <source>Gunshot</source>
         <translation>Výstrel</translation>
     </message>
@@ -1531,18 +1531,18 @@
 <context>
     <name>QMessageBox</name>
     <message>
-        <location filename="../src/MidiFile.cpp" line="169"/>
-        <location filename="../src/MidiFile.cpp" line="176"/>
+        <location filename="../src/MidiFile.cpp" line="186"/>
+        <location filename="../src/MidiFile.cpp" line="193"/>
         <source>MIDI File Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/MidiFile.cpp" line="170"/>
+        <location filename="../src/MidiFile.cpp" line="187"/>
         <source>Cannot open &quot;%1&quot;</source>
         <translation>Nepodarilo sa otvoriť &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../src/MidiFile.cpp" line="177"/>
+        <location filename="../src/MidiFile.cpp" line="194"/>
         <source>MIDI file &quot;%1&quot; is corrupted</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1558,22 +1558,22 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/TrackList.cpp" line="317"/>
+        <location filename="../src/TrackList.cpp" line="321"/>
         <source>L</source>
         <translation>Ľ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="319"/>
+        <location filename="../src/TrackList.cpp" line="323"/>
         <source>R</source>
         <translation>P</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="392"/>
+        <location filename="../src/TrackList.cpp" line="396"/>
         <source>Drums</source>
         <translation>Bubny</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="395"/>
+        <location filename="../src/TrackList.cpp" line="399"/>
         <source>Unknown</source>
         <translation>Neznáme</translation>
     </message>

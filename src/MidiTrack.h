@@ -142,7 +142,7 @@ private:
     void readKeySignatureEvent();
 
     void decodeSystemMessage( byte_t status, byte_t data1 );
-    void setNotatedDurations();
+    void countNoteDurations();
     void noteOffEvent(CMidiEvent &event,  int deltaTime, int channel, int pitch, int velocity);
 
     void createNoteEventPtr(int channel)

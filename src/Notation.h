@@ -39,6 +39,19 @@
 
 #define MAX_SYMBOLS    20  // The maximum number of symbols that can be stored in one slot
 
+// The beamed group one hand's notes in a slot belong to, worked out by CNotation::findBeams().
+// Every slot of the group has a copy, so each can draw its stem and its part of the beam.
+struct CBeam
+{
+    static constexpr int maxNotes = 8;
+    int count = 0;                // the notes (chords) in the group, 0 when not beamed
+    int index = 0;                // which of them is in this slot
+    qint64 offset[maxNotes] = {}; // ticks after the first one
+    int lowNote[maxNotes] = {};   // the lowest and highest MIDI note of each chord
+    int highNote[maxNotes] = {};
+    int beams[maxNotes] = {};     // 1 for quavers, 2 for semiquavers, 3 for demisemiquavers
+};
+
 class CSlot
 {
 public:
@@ -53,7 +66,15 @@ public:
         m_av8Left = 0;
         m_av8Right = 0;
         m_maxLeftEdge = 0;
+        m_absTime = 0;
+        m_beams[0] = m_beams[1] = CBeam();
     }
+
+    // the time of the slot since the start of the song, in ticks
+    qint64 getAbsTime() const {return m_absTime;}
+    void setAbsTime(qint64 time) {m_absTime = time;}
+    // index 0 is the right hand, 1 the left hand
+    CBeam &beam(int hand) {return m_beams[hand];}
 
     CSymbol getSymbol(int index) {return m_symbols[index];}
     CSymbol* getSymbolPtr(int index) {return &m_symbols[index];}
@@ -83,6 +104,12 @@ public:
         for (int i = 0; i < m_length; i++)
         {
             m_symbols[i].transpose(amount);
+        }
+        for (auto &beam : m_beams) {
+            for (int i = 0; i < beam.count; i++) {
+                beam.lowNote[i] += amount;
+                beam.highNote[i] += amount;
+            }
         }
     }
 
@@ -125,6 +152,8 @@ private:
     int m_av8Left;
     int m_av8Right;
     qint64 m_maxLeftEdge; // the furthest the note will appear on the left hand edge (used when removing the note)
+    qint64 m_absTime;
+    CBeam m_beams[2];
 };
 
 // remembers the state of a running accidental
@@ -210,7 +239,12 @@ private:
     accidentalModifer_t detectSuppressedNatural(int note);
     void setupNotationParamaters();
 
-    void calculateScoreNoteLength();
+    void calculateScoreNoteLength(int index);
+    qint64 timeToNextNote(int index, whichPart_t hand);
+    void pushSlot(CSlot &slot);
+    void findBeams();
+    qint64 m_slotTime = 0;     // the time of the last slot pushed onto m_slotQueue
+    qint64 m_beamedUntil = -1; // findBeams() has done the slots before this time
 
     CQueue<CSlot>* m_slotQueue;             // Queue of symbol slots that have not been read yet
     CQueue<CMidiEvent>* m_midiInputQueue;   // A Queue of midi events
