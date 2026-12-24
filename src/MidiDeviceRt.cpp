@@ -136,11 +136,15 @@ bool CMidiDeviceRt::openMidiPort(midiType_t type, const QString &portName)
 void CMidiDeviceRt::closeMidiPort(midiType_t type, int index)
 {
     Q_UNUSED(index)
-    m_validConnection = false;
-    if (type == MIDI_INPUT)
+    // m_validConnection guards MIDI input (see checkMidiInput()), so only closing
+    // the input port may clear it. Otherwise selecting a non-RtMidi output such as
+    // the internal FluidSynth closes the RtMidi output and silently disables input.
+    if (type == MIDI_INPUT) {
+        m_validConnection = false;
         m_midiin->closePort();
-    else
+    } else {
         m_midiout->closePort();
+    }
 }
 
 //! add a midi event to be played immediately
