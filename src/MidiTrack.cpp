@@ -31,7 +31,9 @@
 #include "Util.h"
 #include "StavePosition.h"
 
+#include <algorithm>
 #include <limits>
+#include <vector>
 
 #define OPTION_DEBUG_TRACK     1
 #if OPTION_DEBUG_TRACK
@@ -523,4 +525,40 @@ void CMidiTrack::decodeTrack()
             break;
     }
     m_filePos = m_file.tellg();
+    setNotatedDurations();
+}
+
+// The score draws each note with a length taken from its duration. Notes are often
+// played shorter than written (staccato, karaoke melodies), which made a crotchet look
+// like a demisemiquaver. Instead measure from each chord to the start of the next one
+// in the same channel and hand (split at middle C, as CNote::findHand does), and only
+// fall back to the sounding length when there is a long gap, which is most likely a rest.
+void CMidiTrack::setNotatedDurations()
+{
+    struct Onset { CMidiEvent *event; int time; };
+    std::vector<Onset> onsets[MAX_MIDI_CHANNELS][2];
+    auto time = 0;
+    for (int i = 0, len = m_trackEventQueue->length(); i != len; ++i) {
+        CMidiEvent *const event = m_trackEventQueue->indexPtr(i);
+        time += event->deltaTime();
+        if (event->type() == MIDI_NOTE_ON && event->channel() >= 0 && event->channel() < MAX_MIDI_CHANNELS)
+            onsets[event->channel()][event->note() >= MIDDLE_C ? 1 : 0].push_back(Onset{ event, time });
+    }
+    const auto beat = CMidiFile::ppqnAdjust(DEFAULT_PPQN);
+    for (auto &channel : onsets) {
+        for (auto &hand : channel) {
+            for (std::size_t i = 0, next = 0; i < hand.size(); ++i) {
+                while (next < hand.size() && hand[next].time <= hand[i].time)
+                    ++next;
+                if (next == hand.size())
+                    break; // the last chord keeps the length it sounds for
+                const auto gap = hand[next].time - hand[i].time;
+                const auto sounding = hand[i].event->getDuration();
+                if (gap <= beat || sounding * 2 >= gap)
+                    hand[i].event->setDuration(gap);
+                else
+                    hand[i].event->setDuration(std::min(gap, std::max(sounding, beat)));
+            }
+        }
+    }
 }

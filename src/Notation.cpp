@@ -27,6 +27,8 @@
 /*********************************************************************************/
 
 #include "Notation.h"
+
+#include <cmath>
 #include "Cfg.h"
 
 #define OPTION_DEBUG_NOTATION     0
@@ -225,19 +227,31 @@ void CNotation::calculateScoreNoteLength()
         if (symbol-> getType() != PB_SYMBOL_noteHead)
             break;
 
-        // you may get better results assuming all the notes are legato
-        // ie assume that this note ends at the exact time the following note starts.
-        auto midiDuration = symbol->getMidiDuration();
-        auto param = static_cast<int>(NOTATE_demisemiquaverBoundary);
-        auto noteLength = static_cast<int>(PB_SYMBOL_noteHead) + 1;
-        for (; param != NOTATE_MAX_PARAMS; ++param, ++noteLength) {
-            if (midiDuration < cfg_param[param]) {
-                break;
-            }
+        // Pick the written length nearest to how long the note lasts (CMidiTrack::setNotatedDurations()
+        // measures that up to the next chord). Triplets cannot be shown, so a triplet quaver is drawn
+        // as a quaver rather than as the nearest exact value, a dotted semiquaver.
+        struct Length { double beats; musicalSymbol_t symbol; };
+        static constexpr Length lengths[] = {
+            { 0.125, PB_SYMBOL_demisemiquaver }, { 0.1875, PB_SYMBOL_threesixtyforth },
+            { 0.25, PB_SYMBOL_semiquaver }, { 0.375, PB_SYMBOL_threethirtysecond },
+            { 0.5, PB_SYMBOL_quaver }, { 0.75, PB_SYMBOL_threesixteenth },
+            { 1.0, PB_SYMBOL_crotchet }, { 1.5, PB_SYMBOL_threeeighth },
+            { 2.0, PB_SYMBOL_minim }, { 3.0, PB_SYMBOL_threequater },
+            { 4.0, PB_SYMBOL_semibreve }, { 8.0, PB_SYMBOL_breve },
+            // triplets
+            { 1.0 / 6.0, PB_SYMBOL_semiquaver }, { 1.0 / 3.0, PB_SYMBOL_quaver },
+            { 2.0 / 3.0, PB_SYMBOL_crotchet }, { 4.0 / 3.0, PB_SYMBOL_minim },
+        };
+        const auto midiDuration = symbol->getMidiDuration();
+        if (midiDuration <= 0)
+            continue;
+        const auto beats = static_cast<double>(midiDuration) / CMidiFile::getPulsesPerQuarterNote();
+        auto best = lengths[0];
+        for (const auto &length : lengths) {
+            if (std::abs(std::log(beats / length.beats)) < std::abs(std::log(beats / best.beats)))
+                best = length;
         }
-        if (param != NOTATE_MAX_PARAMS) {
-            symbol->setNoteLength(static_cast<musicalSymbol_t>(noteLength));
-        }
+        symbol->setNoteLength(best.symbol);
     }
 }
 
