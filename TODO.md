@@ -34,10 +34,9 @@ Piano Booster To Do tasks (in no particular order)
 - Add note beams.
 - Show a graph of how your playing has improved over time.
 
-# NO PLANS FOR
+# GOALS
 
 - Proper beautiful music notation complete with slurs, triplets, correct note spacing etc.
-    (Please use the printed musical score for this instead).
 
 # NON SOFTWARE TASKS
 
