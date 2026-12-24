@@ -23,6 +23,7 @@ option(NATIVE_WAYLAND_EGL_SUPPORT "specifies whether to enable native Wayland-EG
 
 set(SRC_FILES
     MidiFile.cpp
+    ScoreFile.cpp
     MidiTrack.cpp
     Song.cpp
     Conductor.cpp
@@ -33,6 +34,7 @@ set(SRC_FILES
     MidiDeviceRt.cpp)
 set(HEADER_FILES
     MidiFile.h
+    ScoreFile.h
     MidiTrack.h
     Song.h
     Conductor.h
@@ -195,6 +197,36 @@ else (USE_FTGL)
     add_compile_options("-DNO_USE_FTGL")
 endif (USE_FTGL)
 
+# find Verovio, which opens MusicXML, MEI and Humdrum scores (see doc/notation-decisions.md)
+option(WITH_VEROVIO "Open MusicXML, MEI and Humdrum scores with the bundled Verovio library" ON)
+if (WITH_VEROVIO)
+    if (CMAKE_VERSION VERSION_LESS 3.28)
+        message(FATAL_ERROR "Building with Verovio needs CMake 3.28 or newer (or set WITH_VEROVIO=OFF)")
+    endif ()
+    include(FetchContent)
+    # Verovio's CMake project builds a shared library in this mode; its own install rules
+    # (headers, pkg-config file) are kept out by EXCLUDE_FROM_ALL
+    set(BUILD_AS_LIBRARY ON)
+    set(NO_DARMS_SUPPORT ON)
+    # set FETCHCONTENT_SOURCE_DIR_VEROVIO to build from a local checkout instead
+    FetchContent_Declare(verovio
+        URL https://github.com/rism-digital/verovio/archive/refs/tags/version-6.5.0.tar.gz
+        URL_HASH SHA256=9a95980411f71cbf13e6a6f96bbd799768445819c4f17e33708158d16c19b52a
+        DOWNLOAD_EXTRACT_TIMESTAMP TRUE
+        SOURCE_SUBDIR cmake
+        EXCLUDE_FROM_ALL)
+    FetchContent_MakeAvailable(verovio)
+    if (UNIX AND NOT APPLE)
+        target_link_options(verovio PRIVATE "-Wl,--version-script=${CMAKE_CURRENT_SOURCE_DIR}/cmake/verovio.map")
+        set_property(TARGET verovio APPEND PROPERTY LINK_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/cmake/verovio.map")
+    endif ()
+    # Verovio declares its include paths per directory, not on the target
+    get_directory_property(VEROVIO_INCLUDE_DIRS DIRECTORY "${verovio_SOURCE_DIR}/cmake" INCLUDE_DIRECTORIES)
+    # its fonts and glyph metrics, needed to lay out a score (also for generating MIDI)
+    file(COPY "${verovio_SOURCE_DIR}/data/" DESTINATION "${CMAKE_CURRENT_BINARY_DIR}/verovio")
+    add_compile_options("-DWITH_VEROVIO")
+endif ()
+
 # configure translations
 if (NO_LANGS)
     add_compile_options("-DNO_LANGS")
@@ -330,6 +362,25 @@ target_include_directories("${META_TARGET_NAME}" PRIVATE ${CMAKE_CURRENT_BINARY_
 target_link_directories("${META_TARGET_NAME}" PRIVATE ${FTGL_LIBRARY_DIRS} ${JACK_LIBRARY_DIRS} ${FLUIDSYNTH_LIBRARY_DIRS})
 target_link_libraries("${META_TARGET_NAME}" PRIVATE ${OPENGL_LIBRARIES} ${FTGL_LIBRARY} ${RTMIDI_LIBRARIES} ${JACK_LIBRARY}
                                                     ${FLUIDSYNTH_LIBRARY} ${RTMIDI_LIBRARY})
+if (WITH_VEROVIO)
+    # Verovio's headers need C++20
+    set_target_properties("${META_TARGET_NAME}" PROPERTIES CXX_STANDARD 20)
+    target_include_directories("${META_TARGET_NAME}" PRIVATE ${VEROVIO_INCLUDE_DIRS})
+    target_link_libraries("${META_TARGET_NAME}" PRIVATE verovio)
+    if (UNIX AND NOT APPLE)
+        include(GNUInstallDirs)
+        install(TARGETS verovio LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}/pianobooster)
+        set_target_properties("${META_TARGET_NAME}" PROPERTIES
+            INSTALL_RPATH "\$ORIGIN/../${CMAKE_INSTALL_LIBDIR}/pianobooster")
+    elseif (WIN32)
+        install(TARGETS verovio RUNTIME DESTINATION .)
+    endif ()
+    install(DIRECTORY "${verovio_SOURCE_DIR}/data/" DESTINATION ${DATA_DIR}/verovio)
+    if (NOT NO_LICENSE)
+        install(FILES "${verovio_SOURCE_DIR}/COPYING.LESSER" DESTINATION share/licenses/pianobooster/
+                RENAME Verovio-LGPL-3.0.txt)
+    endif ()
+endif ()
 
 # install various additional files
 if (NOT APPLE)

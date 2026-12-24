@@ -44,6 +44,7 @@
 #include <QTextStream>
 #include <QFile>
 #include "Settings.h"
+#include "ScoreFile.h"
 #include "GuiTopBar.h"
 #include "GuiSidePanel.h"
 #include "QtWindow.h"
@@ -358,9 +359,7 @@ QStringList CSettings::getSongList()
     QStringList songNames;
     for (int i = 0; i < fileNames.size(); i++)
     {
-        if ( fileNames.at(i).endsWith(".mid", Qt::CaseInsensitive ) ||
-             fileNames.at(i).endsWith(".midi", Qt::CaseInsensitive ) ||
-             fileNames.at(i).endsWith(".kar", Qt::CaseInsensitive ) )
+        if ( ScoreFile::isSongFile(fileNames.at(i)) )
         {
             songNames  +=  fileNames.at(i);
         }

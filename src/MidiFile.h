@@ -103,6 +103,7 @@ private:
     CMidiEvent fetchMidiEventFromStream(int streamIdx);
     void midiError(midiErrors_t error) {m_midiError = error;}
     std::fstream m_file;
+    bool m_isScore = false; // the file is a score converted to MIDI
     static int m_ppqn;
     midiErrors_t m_midiError;
     CMidiTrack* m_tracks[MAX_TRACKS];

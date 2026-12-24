@@ -68,17 +68,17 @@
 <context>
     <name>CSettings</name>
     <message>
-        <location filename="../src/Settings.cpp" line="395"/>
+        <location filename="../src/Settings.cpp" line="394"/>
         <source>space</source>
         <translation>mellemrum</translation>
     </message>
     <message>
-        <location filename="../src/Settings.cpp" line="527"/>
+        <location filename="../src/Settings.cpp" line="526"/>
         <source>ERROR NO SOUND: To fix this use menu Setup/MIDI Setup ...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Settings.cpp" line="529"/>
+        <location filename="../src/Settings.cpp" line="528"/>
         <source>ERROR NO MIDI FILE: To fix this use menu File/Open ...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1526,18 +1526,28 @@
 <context>
     <name>QMessageBox</name>
     <message>
-        <location filename="../src/MidiFile.cpp" line="186"/>
         <location filename="../src/MidiFile.cpp" line="193"/>
-        <source>MIDI File Error</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/MidiFile.cpp" line="187"/>
-        <source>Cannot open &quot;%1&quot;</source>
+        <source>Score File Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/MidiFile.cpp" line="194"/>
+        <source>Cannot open the score &quot;%1&quot;: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/MidiFile.cpp" line="205"/>
+        <location filename="../src/MidiFile.cpp" line="212"/>
+        <source>MIDI File Error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/MidiFile.cpp" line="206"/>
+        <source>Cannot open &quot;%1&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/MidiFile.cpp" line="213"/>
         <source>MIDI file &quot;%1&quot; is corrupted</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1568,42 +1578,42 @@
 <context>
     <name>QtWindow</name>
     <message>
-        <location filename="../src/QtWindow.cpp" line="75"/>
+        <location filename="../src/QtWindow.cpp" line="76"/>
         <source>Piano Booster</source>
         <translation>Piano Booster</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="248"/>
+        <location filename="../src/QtWindow.cpp" line="249"/>
         <source>Cannot open &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="355"/>
+        <location filename="../src/QtWindow.cpp" line="359"/>
         <source>&amp;Open...</source>
         <translation>Å&amp;bn...</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="356"/>
+        <location filename="../src/QtWindow.cpp" line="360"/>
         <source>Ctrl+O</source>
         <translation>Ctrl+O</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="357"/>
+        <location filename="../src/QtWindow.cpp" line="361"/>
         <source>Open an existing file</source>
         <translation>Åbn en eksisterende fil</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="360"/>
+        <location filename="../src/QtWindow.cpp" line="364"/>
         <source>E&amp;xit</source>
         <translation>&amp;Afslut</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="361"/>
+        <location filename="../src/QtWindow.cpp" line="365"/>
         <source>Ctrl+Q</source>
         <translation>Ctrl+Q</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="362"/>
+        <location filename="../src/QtWindow.cpp" line="366"/>
         <source>Exit the application</source>
         <translation>Afslut programmet</translation>
     </message>
@@ -1616,72 +1626,72 @@
         <translation type="vanished">Vis programmets om-boks</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="371"/>
+        <location filename="../src/QtWindow.cpp" line="375"/>
         <source>&amp;PC Shortcut Keys</source>
         <translation>&amp;Pc-genvejstaster</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="372"/>
+        <location filename="../src/QtWindow.cpp" line="376"/>
         <source>The PC Keyboard shortcut keys</source>
         <translation>Pc-tastaturets genvejstaster</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="376"/>
+        <location filename="../src/QtWindow.cpp" line="380"/>
         <source>Ctrl+S</source>
         <translation>Ctrl+S</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="380"/>
+        <location filename="../src/QtWindow.cpp" line="384"/>
         <source>Piano &amp;Keyboard Setting ...</source>
         <translation>Piano&amp;tastaturindstilling ...</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="381"/>
+        <location filename="../src/QtWindow.cpp" line="385"/>
         <source>Ctrl+K</source>
         <translation>Ctrl+K</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="382"/>
+        <location filename="../src/QtWindow.cpp" line="386"/>
         <source>Change the piano keyboard settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="385"/>
+        <location filename="../src/QtWindow.cpp" line="389"/>
         <source>&amp;Fullscreen</source>
         <translation>&amp;Fuldskærm</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="386"/>
+        <location filename="../src/QtWindow.cpp" line="390"/>
         <source>Fullscreen mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="387"/>
+        <location filename="../src/QtWindow.cpp" line="391"/>
         <source>F11</source>
         <translation>F11</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="391"/>
+        <location filename="../src/QtWindow.cpp" line="395"/>
         <source>&amp;Show the Side Panel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="392"/>
+        <location filename="../src/QtWindow.cpp" line="396"/>
         <source>Show the Left Side Panel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="393"/>
+        <location filename="../src/QtWindow.cpp" line="397"/>
         <source>F12</source>
         <translation>F12</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="398"/>
+        <location filename="../src/QtWindow.cpp" line="402"/>
         <source>Show Piano &amp;Keyboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="399"/>
+        <location filename="../src/QtWindow.cpp" line="403"/>
         <source>Show Piano Keyboard Widget</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1698,281 +1708,281 @@
         <translation type="vanished">Ctrl+P</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="412"/>
+        <location filename="../src/QtWindow.cpp" line="416"/>
         <source>Song &amp;Details ...</source>
         <translation>&amp;Sangdetaljer ...</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="413"/>
+        <location filename="../src/QtWindow.cpp" line="417"/>
         <source>Song Settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="414"/>
+        <location filename="../src/QtWindow.cpp" line="418"/>
         <source>Ctrl+D</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="419"/>
+        <location filename="../src/QtWindow.cpp" line="423"/>
         <source>Shift+F1</source>
         <translation>Skift+F1</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="424"/>
+        <location filename="../src/QtWindow.cpp" line="428"/>
         <source>Alt+F1</source>
         <translation>Alt+F1</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="450"/>
+        <location filename="../src/QtWindow.cpp" line="454"/>
         <source>&amp;File</source>
         <translation>&amp;Fil</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="477"/>
+        <location filename="../src/QtWindow.cpp" line="481"/>
         <source>&amp;View</source>
         <translation>&amp;Vis</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="484"/>
+        <location filename="../src/QtWindow.cpp" line="488"/>
         <source>&amp;Song</source>
         <translation>&amp;Sang</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="488"/>
+        <location filename="../src/QtWindow.cpp" line="492"/>
         <source>Set&amp;up</source>
         <translation>&amp;Opsætning</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="496"/>
         <location filename="../src/QtWindow.cpp" line="500"/>
+        <location filename="../src/QtWindow.cpp" line="504"/>
         <source>&amp;Help</source>
         <translation>&amp;Hjælp</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="501"/>
-        <location filename="../src/QtWindow.cpp" line="629"/>
+        <location filename="../src/QtWindow.cpp" line="505"/>
+        <location filename="../src/QtWindow.cpp" line="633"/>
         <source>Piano Booster Help</source>
         <translation>Hjælp til Piano Booster</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="506"/>
+        <location filename="../src/QtWindow.cpp" line="510"/>
         <source>&amp;Website</source>
         <translation>&amp;Hjemmeside</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="507"/>
+        <location filename="../src/QtWindow.cpp" line="511"/>
         <source>Piano Booster Website</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="580"/>
+        <location filename="../src/QtWindow.cpp" line="584"/>
         <source>&amp;%1 %2</source>
         <translation>&amp;%1 %2</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="631"/>
+        <location filename="../src/QtWindow.cpp" line="635"/>
         <source>&lt;h3&gt;Getting Started&lt;/h3&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="632"/>
+        <location filename="../src/QtWindow.cpp" line="636"/>
         <source>&lt;p&gt;You need a &lt;b&gt;MIDI Piano Keyboard &lt;/b&gt; and a &lt;b&gt;MIDI interface&lt;/b&gt; for the PC. If you don&apos;t have a MIDI keyboard you can still try out PianoBooster using the PC keyboard, &apos;X&apos; is middle C.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="640"/>
+        <location filename="../src/QtWindow.cpp" line="644"/>
         <source>&lt;p&gt;PianoBooster works best with MIDI files that have separate left and right piano parts using MIDI channels 3 and 4.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="642"/>
+        <location filename="../src/QtWindow.cpp" line="646"/>
         <source>&lt;h3&gt;Setting Up&lt;/h3&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="247"/>
-        <location filename="../src/QtWindow.cpp" line="255"/>
-        <location filename="../src/QtWindow.cpp" line="279"/>
+        <location filename="../src/QtWindow.cpp" line="248"/>
+        <location filename="../src/QtWindow.cpp" line="254"/>
+        <location filename="../src/QtWindow.cpp" line="283"/>
         <source>PianoBooster MIDI File Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="128"/>
+        <location filename="../src/QtWindow.cpp" line="129"/>
         <source>Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="256"/>
+        <location filename="../src/QtWindow.cpp" line="255"/>
         <source>&quot;%1&quot; is not a MIDI File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="280"/>
+        <location filename="../src/QtWindow.cpp" line="284"/>
         <source>&quot;%1&quot; is not a valid MIDI file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="365"/>
+        <location filename="../src/QtWindow.cpp" line="369"/>
         <source>&amp;About Piano Booster</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="366"/>
+        <location filename="../src/QtWindow.cpp" line="370"/>
         <source>Show the application&apos;s about box</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="368"/>
+        <location filename="../src/QtWindow.cpp" line="372"/>
         <source>About Qt</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="375"/>
+        <location filename="../src/QtWindow.cpp" line="379"/>
         <source>&amp;MIDI Setup ...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="377"/>
+        <location filename="../src/QtWindow.cpp" line="381"/>
         <source>Setup the MIDI input and output</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="407"/>
+        <location filename="../src/QtWindow.cpp" line="411"/>
         <source>&amp;UI settings ...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="408"/>
+        <location filename="../src/QtWindow.cpp" line="412"/>
         <source>UI-related settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="409"/>
+        <location filename="../src/QtWindow.cpp" line="413"/>
         <source>Ctrl+U</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="460"/>
+        <location filename="../src/QtWindow.cpp" line="464"/>
         <source>Color theme</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="463"/>
+        <location filename="../src/QtWindow.cpp" line="467"/>
         <source>Default</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="464"/>
+        <location filename="../src/QtWindow.cpp" line="468"/>
         <source>Light</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="548"/>
+        <location filename="../src/QtWindow.cpp" line="552"/>
         <source>UI settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="636"/>
+        <location filename="../src/QtWindow.cpp" line="640"/>
         <source>&lt;p&gt;PianoBooster now includes a built-in sound generator called FluidSynth which requires a General MIDI (GM) SoundFont. Use the ‘Setup/MIDI Setup’ menu option and then the load button on the FluidSynth tab to install the SoundFont.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="643"/>
+        <location filename="../src/QtWindow.cpp" line="647"/>
         <source>&lt;p&gt;First use the &lt;i&gt;Setup/MIDI Setup&lt;/i&gt; menu and in the dialog box select the MIDI input and MIDI output interfaces that match your hardware. </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="645"/>
+        <location filename="../src/QtWindow.cpp" line="649"/>
         <source>Next use &lt;i&gt;File/Open&lt;/i&gt; to open the MIDI file &quot;.mid&quot; or a karaoke &quot;.kar&quot; file. Now select whether you want to just &lt;i&gt;listen&lt;/i&gt; to the music or &lt;i&gt;play along&lt;/i&gt; on the piano keyboard by setting the &lt;i&gt;skill&lt;/i&gt; level on the side panel. Finally when you are ready click the &lt;i&gt;play icon&lt;/i&gt; (or press the &lt;i&gt;space bar&lt;/i&gt;) to roll the music.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="649"/>
+        <location filename="../src/QtWindow.cpp" line="653"/>
         <source>&lt;h3&gt;Hints on Playing the Piano&lt;/h3&gt;&lt;p&gt;For hints on how to play the piano see: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="651"/>
+        <location filename="../src/QtWindow.cpp" line="655"/>
         <source>Piano Hints</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="652"/>
+        <location filename="../src/QtWindow.cpp" line="656"/>
         <source>&lt;h3&gt;More Information&lt;/h3&gt;&lt;p&gt;For more help please visit the PianoBooster </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="654"/>
+        <location filename="../src/QtWindow.cpp" line="658"/>
         <source>website</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="655"/>
+        <location filename="../src/QtWindow.cpp" line="659"/>
         <source>the PianoBooster</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="655"/>
+        <location filename="../src/QtWindow.cpp" line="659"/>
         <source>FAQ</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="656"/>
+        <location filename="../src/QtWindow.cpp" line="660"/>
         <source>and the</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="656"/>
+        <location filename="../src/QtWindow.cpp" line="660"/>
         <source>user forum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="668"/>
+        <location filename="../src/QtWindow.cpp" line="672"/>
         <source>About Piano Booster</source>
         <translation>Om Piano Booster</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="671"/>
+        <location filename="../src/QtWindow.cpp" line="675"/>
         <source>&lt;b&gt;PianoBooster - Version %1&lt;/b&gt; &lt;br&gt;&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="672"/>
+        <location filename="../src/QtWindow.cpp" line="676"/>
         <source>&lt;b&gt;Boost&lt;/b&gt; your &lt;b&gt;Piano&lt;/b&gt; playing skills!&lt;br&gt;&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="674"/>
+        <location filename="../src/QtWindow.cpp" line="678"/>
         <source>Copyright(c) L. J. Barman, 2008-2020; All rights reserved.&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="675"/>
+        <location filename="../src/QtWindow.cpp" line="679"/>
         <source>Copyright(c) Fabien Givors, 2018-2019; All rights reserved.&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="676"/>
+        <location filename="../src/QtWindow.cpp" line="680"/>
         <source>Copyright(c) Marius Kittler, 2021-2026; All rights reserved.&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="678"/>
+        <location filename="../src/QtWindow.cpp" line="682"/>
         <source>This program is made available under the terms of the GNU General Public License version 3 as published by the Free Software Foundation.&lt;br&gt;&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="683"/>
+        <location filename="../src/QtWindow.cpp" line="687"/>
         <source>This program also contains RtMIDI: realtime MIDI i/o C++ classes&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="684"/>
+        <location filename="../src/QtWindow.cpp" line="688"/>
         <source>Copyright (c) 2003-2023 Gary P. Scavone</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="687"/>
+        <location filename="../src/QtWindow.cpp" line="691"/>
         <source>Fallback icons from &lt;a href=&quot;https://invent.kde.org/frameworks/breeze-icons&quot;&gt;KDE/Breeze&lt;/a&gt; project (copyright © 2014 Uri Herrera &lt;uri_herrera@nitrux.in&gt; and others, see the according %1)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1981,83 +1991,93 @@
         <translation type="vanished">mellemrum</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="707"/>
+        <location filename="../src/QtWindow.cpp" line="711"/>
         <source>PC Keyboard ShortCuts</source>
         <translation>PC-tastaturgenveje</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="709"/>
+        <location filename="../src/QtWindow.cpp" line="713"/>
         <source>&lt;h2&gt;&lt;center&gt;Keyboard shortcuts&lt;/center&gt;&lt;/h2&gt;&lt;p&gt;The following PC keyboard shortcuts have been defined.&lt;/p&gt;&lt;center&gt;&lt;table  border=&apos;1&apos; cellspacing=&apos;0&apos; cellpadding=&apos;4&apos; &gt;</source>
         <translation>&lt;h2&gt;&lt;center&gt;Tastaturgenveje&lt;/center&gt;&lt;/h2&gt;&lt;p&gt;De følgende pc-tastaturgenveje er blevet defineret.&lt;/p&gt;&lt;center&gt;&lt;table  border=&apos;1&apos; cellspacing=&apos;0&apos; cellpadding=&apos;4&apos; &gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="715"/>
+        <location filename="../src/QtWindow.cpp" line="719"/>
         <source>&lt;tr&gt;&lt;th&gt;Action&lt;/th&gt;&lt;th&gt;Key&lt;/th&gt;&lt;/tr&gt;</source>
         <translation>&lt;tr&gt;&lt;th&gt;Handling&lt;/th&gt;&lt;th&gt;Tast&lt;/th&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="721"/>
+        <location filename="../src/QtWindow.cpp" line="725"/>
         <source>Choose the right hand</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="722"/>
+        <location filename="../src/QtWindow.cpp" line="726"/>
         <source>Choose both hands</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="723"/>
+        <location filename="../src/QtWindow.cpp" line="727"/>
         <source>Choose the left Hand</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="724"/>
+        <location filename="../src/QtWindow.cpp" line="728"/>
         <source>Play from start toggle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="725"/>
+        <location filename="../src/QtWindow.cpp" line="729"/>
         <source>Play Pause Toggle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="726"/>
-        <location filename="../src/QtWindow.cpp" line="727"/>
+        <location filename="../src/QtWindow.cpp" line="730"/>
+        <location filename="../src/QtWindow.cpp" line="731"/>
         <source>Increase the speed by 5%</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="728"/>
+        <location filename="../src/QtWindow.cpp" line="732"/>
         <source>Change to the Next Song</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="729"/>
+        <location filename="../src/QtWindow.cpp" line="733"/>
         <source>Change to the Previous Song</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="730"/>
+        <location filename="../src/QtWindow.cpp" line="734"/>
         <source>Change to the Next Book</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="731"/>
+        <location filename="../src/QtWindow.cpp" line="735"/>
         <source>Change to the Previous Book</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="733"/>
+        <location filename="../src/QtWindow.cpp" line="737"/>
         <source>&lt;tr&gt;&lt;td&gt;Fake Piano keys&lt;/td&gt;&lt;td&gt;X is middle C&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt; &lt;/center&gt;&lt;br&gt;</source>
         <translation>&lt;tr&gt;&lt;td&gt;Falske klavertangenter&lt;/td&gt;&lt;td&gt;X er midte C&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt; &lt;/center&gt;&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="749"/>
+        <location filename="../src/QtWindow.cpp" line="756"/>
+        <source>Songs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="757"/>
+        <source>Scores</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="759"/>
         <source>Open MIDI File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="750"/>
+        <location filename="../src/QtWindow.cpp" line="753"/>
         <source>MIDI Files</source>
         <translation type="unfinished"></translation>
     </message>

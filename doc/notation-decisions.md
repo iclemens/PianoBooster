@@ -44,6 +44,13 @@ supersedes it.
    Files with non-free or unknown licences are for personal use and are not
    distributed with the program.
 
+10. **Build.** Verovio 6.5.0 is downloaded and built by CMake (FetchContent,
+    option `WITH_VEROVIO`, default on; `FETCHCONTENT_SOURCE_DIR_VEROVIO` for a
+    local checkout). It is a shared library that exports only Verovio's own API
+    (`src/cmake/verovio.map`), installed in `lib/pianobooster`, with its data in
+    the data dir under `verovio/`. Song files are recognised by extension:
+    `.mid .midi .kar` and `.musicxml .mxl .xml .mei .krn .abc`. (2026-12-24)
+
 ## Findings
 
 - MIDI-to-MusicXML conversion (MuseScore import) is near-perfect for MIDI
@@ -56,9 +63,19 @@ supersedes it.
 - Verovio MIDI (6.5.0): type 1, 120 ticks per quarter, track 0 tempo only,
   then one track per staff. MusicXML gives channels 0 and 1; MEI and Humdrum
   give channel 0 for both staves (hence decision 6).
+- Repeats: Verovio's MIDI plays plain repeats (Minuet in G: 55 s of score,
+  111 s of MIDI), but Für Elise, whose repeats have first/second endings, comes
+  out at its written length. Not yet known whether that is the files or Verovio.
+- Score import works by converting the score to a MIDI file in the cache
+  directory (`~/.cache/.../scores/<sha1 of path>.mid`) and opening that with the
+  existing MIDI code; tracks get their channel from decision 6.
+
+- Verovio bundles HarfBuzz. With all symbols exported, Qt's text layout
+  called Verovio's copy and PianoBooster crashed at start-up (hence the
+  version script in decision 10).
 
 ## Open questions
 
-- Does Verovio's MIDI play repeats and first/second endings in score order?
+- Why are repeats with first/second endings not expanded (see Findings)?
 - Is the timemap precise enough for PianoBooster's note following?
 - What to do with scores of more than two staves.

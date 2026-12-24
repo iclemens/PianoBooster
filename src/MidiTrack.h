@@ -54,6 +54,10 @@ class CMidiTrack
 public:
     CMidiTrack(std::fstream& file, int no);
 
+    // Put all channel messages of this track on one channel, whatever the file says
+    // (MIDI made from a score can put both staves on the same channel). -1 keeps them.
+    void setChannelOverride(int channel) { m_channelOverride = channel; }
+
     ~CMidiTrack()
     {
         delete m_trackEventQueue;
@@ -157,6 +161,7 @@ private:
 
     std::fstream& m_file;
     int m_trackNumber;
+    int m_channelOverride = -1;
 
     std::streampos m_filePos;
     dword_t m_trackLength;

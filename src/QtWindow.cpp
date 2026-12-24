@@ -26,6 +26,7 @@
 
 #include "GlView.h"
 #include "QtWindow.h"
+#include "ScoreFile.h"
 #include "resources/config.h"
 
 #include <qtutilities/settingsdialog/optioncategory.h>
@@ -248,13 +249,16 @@ void QtWindow::decodeMidiFileArg(const QString &arg)
                  tr("Cannot open \"%1\"").arg(QString(fileInfo.absoluteFilePath())));
         exit(1);
     }
-        else if ( !(fileInfo.fileName().endsWith(".mid", Qt::CaseInsensitive ) ||
-             fileInfo.fileName().endsWith(".midi", Qt::CaseInsensitive ) ||
-             fileInfo.fileName().endsWith(".kar", Qt::CaseInsensitive )) )
+        else if ( !ScoreFile::isSongFile(fileInfo.fileName()) )
     {
         QMessageBox::warning(nullptr, tr("PianoBooster MIDI File Error"),
                  tr("\"%1\" is not a MIDI File").arg(QString(fileInfo.fileName())));
         exit(1);
+    }
+    else if (ScoreFile::isScoreFile(fileInfo.fileName()))
+    {
+        // a score is checked when it is converted (see CMidiFile::openMidiFile)
+        m_settings->setValue("CurrentSong", fileInfo.absoluteFilePath());
     }
     else
     {
@@ -746,8 +750,13 @@ void QtWindow::open()
 
     const auto currentSong = QFileInfo(m_settings->getCurrentSongLongFileName());
     const auto dir = currentSong.isFile() ? currentSong.path() : QDir::homePath();
-    const auto fileName = QFileDialog::getOpenFileName(this,tr("Open MIDI File"),
-                            dir, tr("MIDI Files") + " (*.mid *.MID *.midi *.MIDI *.kar *.KAR)");
+    auto filters = tr("MIDI Files") + " (*.mid *.MID *.midi *.MIDI *.kar *.KAR)";
+    if (ScoreFile::isSupported()) {
+        const auto scorePatterns = ScoreFile::nameFilters().join(QChar(' '));
+        filters = tr("Songs") + " (*.mid *.MID *.midi *.MIDI *.kar *.KAR " + scorePatterns + ");;"
+                + filters + ";;" + tr("Scores") + " (" + scorePatterns + ")";
+    }
+    const auto fileName = QFileDialog::getOpenFileName(this,tr("Open MIDI File"), dir, filters);
     if (!fileName.isEmpty()) {
         m_settings->openSongFile(fileName);
         setCurrentFile(fileName);

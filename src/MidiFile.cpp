@@ -23,6 +23,7 @@
 #include <algorithm>
 
 #include "MidiFile.h"
+#include "ScoreFile.h"
 
 int CMidiFile::m_ppqn = DEFAULT_PPQN;
 int CMidiFile::m_lastingNoteCount[MAX_MIDI_CHANNELS];
@@ -180,7 +181,25 @@ void CMidiFile::openMidiFile(const std::string &filename)
         m_file.close();
     m_file.clear();  // clear any errors
 
-    m_file.open(filename.c_str(), std::ios_base::in | std::ios_base::binary);
+    // a score is converted to MIDI first; its staves become the hands (see ScoreFile.h)
+    auto midiFileName = filename;
+    m_isScore = ScoreFile::isScoreFile(QString::fromStdString(filename));
+    if (m_isScore)
+    {
+        QString errorMessage;
+        const auto converted = ScoreFile::convertToMidi(QString::fromStdString(filename), errorMessage);
+        if (converted.isEmpty())
+        {
+            QMessageBox::warning(nullptr, QMessageBox::tr("Score File Error"),
+                     QMessageBox::tr("Cannot open the score \"%1\": %2")
+                         .arg(QString::fromStdString(filename), errorMessage));
+            midiError(SMF_CANNOT_OPEN_FILE);
+            return;
+        }
+        midiFileName = converted.toStdString();
+    }
+
+    m_file.open(midiFileName.c_str(), std::ios_base::in | std::ios_base::binary);
     if (m_file.fail() == true)
     {
         QMessageBox::warning(nullptr, QMessageBox::tr("MIDI File Error"),
@@ -231,6 +250,8 @@ void CMidiFile::rewind()
     for (auto trk = 0; trk < ntrks; ++trk)
     {
         m_tracks[trk] = new CMidiTrack(m_file, trk);
+        if (m_isScore)
+            m_tracks[trk]->setChannelOverride(ScoreFile::trackChannel(trk));
         trackLength = m_tracks[trk]->getTrackLength();
         m_tracks[trk]->decodeTrack();
         if (m_tracks[trk]->failed())

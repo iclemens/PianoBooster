@@ -1,0 +1,12 @@
+/* Exports only Verovio's own API from libverovio.so. Verovio bundles HarfBuzz and other
+   libraries; exported, their symbols would replace the system copies Qt uses (crashes). */
+{
+  global:
+    extern "C++" {
+      vrv::*;
+    };
+    vrvToolkit_*;
+    enableLog*;
+  local:
+    *;
+};

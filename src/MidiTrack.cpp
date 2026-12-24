@@ -432,7 +432,7 @@ void CMidiTrack::decodeMidiEvent()
         }
     }
 
-    channel = status & 0x0f;
+    channel = m_channelOverride >= 0 ? m_channelOverride : status & 0x0f;
 
     switch ( status & 0xf0 )
     {
