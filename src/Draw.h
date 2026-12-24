@@ -99,6 +99,9 @@ public:
         m_forceCompileRedraw = 1;
     }
     static whichPart_t getDisplayHand()    {return m_displayHand;}
+    // draws the time signature of a stave from the music font, starting at x;
+    // returns false when there is no music font
+    static bool drawTimeSignature(int top, int bottom, float x, whichPart_t hand);
     static void drColor(CColor color) { glColor3f(color.red, color.green, color.blue);}
     static void forceCompileRedraw(int value = 1) {    m_forceCompileRedraw = value; }
 

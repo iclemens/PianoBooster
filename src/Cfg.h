@@ -30,6 +30,7 @@
 #define __CFG_H__
 
 #include <algorithm>
+#include <cstdlib>
 
 #define OPTION_BENCHMARK_TEST     0
 #if OPTION_BENCHMARK_TEST
@@ -129,9 +130,14 @@ public:
     static float staveEndX()           {return m_staveEndX;}
     static float playZoneX()           {return scrollStartX() + ( staveEndX() - scrollStartX())* 0.4f;}
     static float clefX()               {return staveStartX() + 20;}
-    static float timeSignatureX()       {return clefX() + 25;}
-    static float keySignatureX()       {return timeSignatureX() + 25;}
-    static float scrollStartX()        {return keySignatureX() + 64;}
+    // clef, key signature, then the time signature after the last sharp or flat
+    static float keySignatureX()       {return clefX() + 34;}
+    static float keySignatureGapX()    {return 11;}
+    static float timeSignatureX(int keySignature) {
+        const auto accidentals = static_cast<float>(std::abs(keySignature));
+        return accidentals > 0 ? keySignatureX() + keySignatureGapX() * accidentals - 1 : keySignatureX() - 8;
+    }
+    static float scrollStartX()        {return keySignatureX() + 110;} // room for 7 sharps and the time signature
     static float pianoX()              {return 25;}
 
     static float staveThickness()      {return 1;}

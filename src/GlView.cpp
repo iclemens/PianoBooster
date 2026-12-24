@@ -176,9 +176,15 @@ void CGLView::drawTimeSignature()
     sprintf(bufferTop, "%d", topNumber);
     sprintf(bufferBottom, "%d", bottomNumber);
 
-    x = Cfg::timeSignatureX();
+    auto key = CStavePos::getKeySignature();
+    x = Cfg::timeSignatureX(key == NOT_USED ? 0 : key);
 
     CDraw::drColor ((CDraw::getDisplayHand() != PB_PART_left) ? Cfg::colorTheme().noteColor : Cfg::colorTheme().noteColorDim);
+    if (CDraw::drawTimeSignature(topNumber, bottomNumber, x, PB_PART_right)) {
+        CDraw::drColor ((CDraw::getDisplayHand() != PB_PART_right) ? Cfg::colorTheme().noteColor : Cfg::colorTheme().noteColorDim);
+        CDraw::drawTimeSignature(topNumber, bottomNumber, x, PB_PART_left);
+        return;
+    }
 
     y = CStavePos(PB_PART_right,  0).getPosY() + 5;
     renderText(x,y, 0, bufferTop, m_timeSigFont);

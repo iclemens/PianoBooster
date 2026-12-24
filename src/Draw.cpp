@@ -37,6 +37,7 @@
 #include <array>
 #include <cstdlib>
 #include <limits>
+#include <string>
 #include <utility>
 #include <vector>
 
@@ -171,6 +172,38 @@ void CDraw::drawGlyph(wchar_t glyph, float x, float y)
     musicFont()->Render(text, 1, FTPoint(x, y));
 }
 #endif
+
+bool CDraw::drawTimeSignature(int top, int bottom, float x, whichPart_t hand)
+{
+#ifndef NO_USE_FTGL
+    if (!musicFont())
+        return false;
+    // timeSig0 to timeSig9; each digit is two staff spaces high, centred on its baseline,
+    // so the numbers fill the upper and the lower half of the stave
+    const auto digits = [](int number) {
+        std::wstring text;
+        for (const auto c : std::to_wstring(number))
+            text += static_cast<wchar_t>(0xE080 + (c - L'0'));
+        return text;
+    };
+    const auto upper = digits(top), lower = digits(bottom);
+    const auto upperWidth = musicFont()->Advance(upper.c_str());
+    const auto lowerWidth = musicFont()->Advance(lower.c_str());
+    const auto width = std::max(upperWidth, lowerWidth);
+    const auto middleY = CStavePos(hand, 0).getPosY();
+    const auto sp = staffSpace();
+    x += 0.3f * sp; // clear of the dots of the bass clef
+    musicFont()->Render(upper.c_str(), -1, FTPoint(x + (width - upperWidth) / 2.0f, middleY + sp));
+    musicFont()->Render(lower.c_str(), -1, FTPoint(x + (width - lowerWidth) / 2.0f, middleY - sp));
+    return true;
+#else
+    Q_UNUSED(top)
+    Q_UNUSED(bottom)
+    Q_UNUSED(x)
+    Q_UNUSED(hand)
+    return false;
+#endif
+}
 
 void CDraw::drawNoteHeadGlyph(float x, float y)
 {
@@ -1328,7 +1361,7 @@ void CDraw::drawKeySignature(int key)
     static constexpr int sharpLookUpLeft[]  = { 2,-1, 3, 0,-3, 1,-2};
     static constexpr int flatLookUpRight[]  = { 0, 3,-1, 2,-2, 1,-3};
     static constexpr int flatLookUpLeft[]   = {-2, 1,-3, 0,-4,-1,-5};
-    static constexpr float gapX = 11.0f;
+    const float gapX = Cfg::keySignatureGapX();
     const auto &colorTheme = Cfg::colorTheme();
     CStavePos pos;
 

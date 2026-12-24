@@ -12,37 +12,37 @@
 <context>
     <name>CDraw</name>
     <message>
-        <location filename="../src/Draw.cpp" line="541"/>
+        <location filename="../src/Draw.cpp" line="574"/>
         <source>C</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="541"/>
+        <location filename="../src/Draw.cpp" line="574"/>
         <source>D</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="541"/>
+        <location filename="../src/Draw.cpp" line="574"/>
         <source>E</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="541"/>
+        <location filename="../src/Draw.cpp" line="574"/>
         <source>F</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="541"/>
+        <location filename="../src/Draw.cpp" line="574"/>
         <source>G</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="541"/>
+        <location filename="../src/Draw.cpp" line="574"/>
         <source>A</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="541"/>
+        <location filename="../src/Draw.cpp" line="574"/>
         <source>B</source>
         <translation type="unfinished"></translation>
     </message>
@@ -50,17 +50,17 @@
 <context>
     <name>CGLView</name>
     <message>
-        <location filename="../src/GlView.cpp" line="259"/>
+        <location filename="../src/GlView.cpp" line="265"/>
         <source>Accuracy:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GlView.cpp" line="271"/>
+        <location filename="../src/GlView.cpp" line="277"/>
         <source>Song:</source>
         <translation>Sang:</translation>
     </message>
     <message>
-        <location filename="../src/GlView.cpp" line="291"/>
+        <location filename="../src/GlView.cpp" line="297"/>
         <source>Bar:</source>
         <translation type="unfinished"></translation>
     </message>
