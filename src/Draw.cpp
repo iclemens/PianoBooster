@@ -570,18 +570,16 @@ void CDraw::drawStaveNoteName(CSymbol symbol, float x, float y)
 void CDraw::checkAccidental(CSymbol symbol, float x, float y)
 {
     int accidental;
-#ifndef NO_USE_FTGL
-    const float xGap = musicFont() ? 18.0f : 16.0f;
-#else
     const float xGap = 16.0f;
-#endif
 
     accidental = symbol.getStavePos().getAccidental();
 
-    if (symbol.getAccidentalModifer() == PB_ACCIDENTAL_MODIFER_suppress)
+    if (symbol.isSpelt())
+        accidental = symbol.getShownAccidental(); // CNotation::spellNotes() has worked it out
+    else if (symbol.getAccidentalModifer() == PB_ACCIDENTAL_MODIFER_suppress)
         accidental = 0; // Suppress the accidental if it is the same bar
 
-    if (symbol.getAccidentalModifer() == PB_ACCIDENTAL_MODIFER_force)
+    if (!symbol.isSpelt() && symbol.getAccidentalModifer() == PB_ACCIDENTAL_MODIFER_force)
     {
         // Force the display of an accidental including naturals if it is the same bar
         accidental = CStavePos::midiNote2Name(symbol.getNote()).accidental;
@@ -589,6 +587,32 @@ void CDraw::checkAccidental(CSymbol symbol, float x, float y)
             accidental = 2;
     }
 
+#ifndef NO_USE_FTGL
+    if (accidental != 0 && musicFont())
+    {
+        // Notes are spaced by time, so in quick passages there is little room in front of
+        // them: draw the accidental a little smaller and close to the note head, as
+        // engravers do in tight spots, rather than on top of the note before.
+        static constexpr float scale = 0.8f;
+        const auto sp = staffSpace();
+        auto glyph = Smufl::accidentalNatural;
+        auto width = Smufl::naturalWidth;
+        if (accidental == 1) {
+            glyph = Smufl::accidentalSharp;
+            width = Smufl::sharpWidth;
+        } else if (accidental == -1) {
+            glyph = Smufl::accidentalFlat;
+            width = Smufl::flatWidth;
+        }
+        const auto right = x - Smufl::noteheadWidth * sp / 2.0f - 0.12f * sp;
+        glPushMatrix();
+        glTranslatef(right - width * scale * sp, y, 0.0f);
+        glScalef(scale, scale, 1.0f);
+        drawGlyph(glyph, 0.0f, 0.0f);
+        glPopMatrix();
+        return;
+    }
+#endif
     if (accidental != 0)
     {
         //drColor (Cfg::colorTheme().lineColor);
@@ -1119,7 +1143,7 @@ void CDraw::drawSlot(CSlot* slot)
     	}
     	CSymbol symbol = slot->getSymbol(i);
     	symbol.setClef(clef);
-        stavePos.notePos(hand, symbol.getNote(), clef);
+        stavePos.notePos(hand, symbol.getNote(), clef, symbol.getSpelling());
         //ppLogTrace ("compileSlot len %d id %2d next %2d time %2d type %2d note %2d", slot->length(), slot->m_displayListId,
         //slot->m_nextDisplayListId, slot->getDeltaTime(), slot->getSymbol(i).getType(), slot->getSymbol(i).getNote());
         symbols.emplace_back(symbol, stavePos.getPosYRelative());

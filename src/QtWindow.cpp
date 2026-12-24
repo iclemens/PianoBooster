@@ -29,6 +29,7 @@
 #include "resources/config.h"
 
 #include <qtutilities/settingsdialog/optioncategory.h>
+#include <algorithm>
 #include <qtutilities/settingsdialog/optioncategorymodel.h>
 #include <qtutilities/settingsdialog/qtsettings.h>
 #include <qtutilities/settingsdialog/settingsdialog.h>
@@ -157,6 +158,7 @@ QtWindow::QtWindow(CSettings *settings, QtUtilities::QtSettings *qtSettings, QWi
 
     Cfg::experimentalNoteLength = m_settings->value("Score/ShowNoteLength", Cfg::experimentalNoteLength).toBool();
     Cfg::experimentalLyrics = m_settings->value("Score/ShowLyrics", Cfg::experimentalLyrics).toBool();
+    Cfg::noteSpacing = std::clamp(m_settings->value("Score/NoteSpacing", qRound(Cfg::noteSpacing * 100.0f)).toInt(), 50, 400) / 100.0f;
     m_song->cfg_timingMarkersFlag = m_settings->value("Score/TimingMarkers", m_song->cfg_timingMarkersFlag ).toBool();
     m_song->cfg_stopPointMode = static_cast<stopPointMode_t> (m_settings->value("Score/StopPointMode", m_song->cfg_stopPointMode ).toInt());
     m_song->cfg_rhythmTapping = static_cast<rhythmTapping_t> (m_settings->value("Score/RtyhemTappingMode", m_song->cfg_rhythmTapping ).toInt());

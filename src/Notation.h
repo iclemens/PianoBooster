@@ -241,6 +241,10 @@ private:
 
     void calculateScoreNoteLength(int index);
     qint64 timeToNextNote(int index, whichPart_t hand);
+    CSlot *nextSlotWithNotes(int index, whichPart_t hand);
+    void spellNotes(int index);
+    qint64 m_spellBar = -1;          // the bar m_barAlteration is for
+    int m_barAlteration[2][MAX_MIDI_NOTES]; // per hand and white key: the accidental in force, or keyAlteration
     void pushSlot(CSlot &slot);
     void findBeams();
     qint64 m_slotTime = 0;     // the time of the last slot pushed onto m_slotQueue

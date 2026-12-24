@@ -37,7 +37,7 @@ float CStavePos::m_staveCentralOffset = (staveHeight() * 3)/2;
 
 ////////////////////////////////////////////////////////////////////////////////
 //! @brief Calculates the position of a note on the stave
-void CStavePos::notePos(whichPart_t hand, int midiNote, int clef) // in fact clef is of type musicalSymbol_t but causes circular reference
+void CStavePos::notePos(whichPart_t hand, int midiNote, int clef, int spelling) // in fact clef is of type musicalSymbol_t but causes circular reference
 {
     const int notesInAnOctive = 7; // Don't count middle C twice
     const int semitonesInAnOctive = 12;
@@ -47,6 +47,15 @@ void CStavePos::notePos(whichPart_t hand, int midiNote, int clef) // in fact cle
     const staveLookup_t* lookUpItem;
 
     lookUpItem = &m_staveLookUpTable[index];
+
+    // a black key spelt from its neighbour: the white keys never cross an octave here
+    static const bool blackKey[] = { false, true, false, true, false, false, true, false, true, false, true, false };
+    staveLookup_t spelt;
+    if (spelling != 0 && blackKey[index]) {
+        spelt.pianoNote = getstaveLookupTable(0)[index - spelling].pianoNote;
+        spelt.accidental = spelling;
+        lookUpItem = &spelt;
+    }
 
     if (clef == -1) {
         if (m_hand == PB_PART_right)

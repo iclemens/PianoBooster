@@ -37,6 +37,7 @@ int Cfg::m_appHeight;
 bool Cfg::experimentalTempo = false;
 bool Cfg::experimentalNoteLength = false;
 bool Cfg::experimentalLyrics = false;
+float Cfg::noteSpacing = 1.7f;
 bool Cfg::useLogFile = false;
 bool Cfg::midiInputDump = false;
 int Cfg::keyboardLightsChan = -1;

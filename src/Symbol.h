@@ -106,6 +106,7 @@ public:
         m_midiNote = midiNote;
         m_hand = hand;
         m_midiDuration = 0;
+        m_clef = clef;
         m_stavePos.notePos(hand, midiNote, clef);
     }
 
@@ -185,9 +186,28 @@ public:
         if (m_symbolType >= PB_SYMBOL_noteHead)
         {
             m_midiNote += amount;
-            m_stavePos.notePos(m_hand, m_midiNote); // The save position has now moved
+            if (amount != 0) {
+                // the spelling was worked out for the note as it was
+                m_spelling = 0;
+                m_spelt = false;
+            }
+            m_stavePos.notePos(m_hand, m_midiNote, -1, m_spelling); // The save position has now moved
         }
     }
+
+    // How the note is spelt and which accidental it shows, worked out by CNotation::spellNotes()
+    // from the notes around it and the bar so far. Not set, the key decides both.
+    // spelling: see CStavePos::notePos(); accidental: 0 none, 1 sharp, -1 flat, 2 natural
+    void setSpelling(int spelling, int accidental)
+    {
+        m_spelling = spelling;
+        m_shownAccidental = accidental;
+        m_spelt = true;
+        m_stavePos.notePos(m_hand, m_midiNote, m_clef, m_spelling);
+    }
+    bool isSpelt() const {return m_spelt;}
+    int getSpelling() const {return m_spelling;}
+    int getShownAccidental() const {return m_shownAccidental;}
 
     void setIndex(int index, int total)
     {
@@ -209,7 +229,8 @@ public:
 
     void setClef(int clef = -1)
     {
-    	m_stavePos.notePos(m_hand, m_midiNote, clef);
+        m_clef = clef;
+    	m_stavePos.notePos(m_hand, m_midiNote, clef, m_spelling);
     }
 
 private:
@@ -225,6 +246,10 @@ private:
         m_lyricIndex = -1;
         m_lyricRow = 0;
         m_exactDuration = false;
+        m_spelling = 0;
+        m_shownAccidental = 0;
+        m_spelt = false;
+        m_clef = -1;
     }
 
     static constexpr int lyricSortNote = 128; // above every MIDI note
@@ -235,6 +260,10 @@ private:
     accidentalModifer_t m_accidentalModifer; // Used to suppress the second sharp in the same bar
     int m_midiDuration;
     bool m_exactDuration;
+    int m_spelling;
+    int m_shownAccidental;
+    bool m_spelt;
+    int m_clef;
     whichPart_t m_hand;
 
     CColor m_color;

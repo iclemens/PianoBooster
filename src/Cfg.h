@@ -176,6 +176,9 @@ public:
     static bool experimentalTempo;
     static bool experimentalNoteLength;
     static bool experimentalLyrics;
+    // how far apart the notes are drawn, as a factor of PianoBooster's original spacing; more
+    // leaves room for accidentals and beams but scrolls faster (see HORIZONTAL_SPACING_FACTOR)
+    static float noteSpacing;
     static int experimentalSwapInterval;
     static int tickRate;
     static bool useLogFile;

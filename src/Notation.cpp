@@ -215,28 +215,116 @@ void CNotation::setupNotationParamaters()
     cfg_param[NOTATE_breveBoundary]             = CMidiFile::ppqnAdjust(DEFAULT_PPQN*8 + 10);
 }
 
-/*! The time from the slot at this index in the queue to the next one with notes for the hand,
- *  reading ahead for up to two bars of 4/4. Returns -1 when there is none.
+/*! The next slot after the one at this index in the queue with notes for the hand, reading
+ *  ahead for up to two bars of 4/4. Returns nullptr when there is none.
  */
-qint64 CNotation::timeToNextNote(int index, whichPart_t hand)
+CSlot *CNotation::nextSlotWithNotes(int index, whichPart_t hand)
 {
     const qint64 lookAhead = CMidiFile::getPulsesPerQuarterNote() * 8;
     const auto time = m_slotQueue->indexPtr(index)->getAbsTime();
     for (auto i = index + 1;; ++i) {
         if (i == m_slotQueue->length()) {
             if (m_slotQueue->indexPtr(i - 1)->getAbsTime() - time > lookAhead || m_slotQueue->space() <= 2)
-                return -1;
+                return nullptr;
             findNoteSlots();
             if (i == m_slotQueue->length())
-                return -1; // nothing more to read yet
+                return nullptr; // nothing more to read yet
         }
         CSlot *const slot = m_slotQueue->indexPtr(i);
         if (slot->getAbsTime() - time > lookAhead)
-            return -1;
+            return nullptr;
         for (auto j = 0; j < slot->length(); j++) {
             if (slot->getSymbolType(j) >= PB_SYMBOL_noteHead && slot->getSymbol(j).getHand() == hand)
-                return slot->getAbsTime() - time;
+                return slot;
         }
+    }
+}
+
+// The time from the slot at this index in the queue to the next one with notes for the hand, or -1.
+qint64 CNotation::timeToNextNote(int index, whichPart_t hand)
+{
+    const CSlot *const next = nextSlotWithNotes(index, hand);
+    return next ? next->getAbsTime() - m_slotQueue->indexPtr(index)->getAbsTime() : -1;
+}
+
+/*! Spells the notes of the slot at this index in the queue and works out their accidentals,
+ *  as a score would: a black key leading a semitone up to the next note of the hand is the
+ *  sharp of the note below (D# E), one leading down the flat of the note above (Eb D), and
+ *  otherwise the key decides. An accidental is shown when it differs from the one in force
+ *  on that line of the stave in the bar so far, starting with the key signature's.
+ *  Bars are counted from the start of the song, like the bar lines.
+ */
+void CNotation::spellNotes(int index)
+{
+    static constexpr int keyAlteration = 99;
+    static constexpr bool blackKey[] = { false, true, false, true, false, false, true, false, true, false, true, false };
+    // the white keys (C = 1 .. B = 7) a key signature alters, in order
+    static constexpr int sharpOrder[] = { 4, 1, 5, 2, 6, 3, 7 };
+    static constexpr int flatOrder[] = { 7, 3, 6, 2, 5, 1, 4 };
+    static constexpr int whiteKeyLetter[] = { 1, 0, 2, 0, 3, 4, 0, 5, 0, 6, 0, 7 };
+
+    CSlot *const slot = m_slotQueue->indexPtr(index);
+    int top, bottom;
+    m_bar.getTimeSig(&top, &bottom);
+    const qint64 ppqn = CMidiFile::getPulsesPerQuarterNote();
+    const qint64 barLength = (bottom > 0 ? ppqn * 4 / bottom : ppqn) * (top > 0 ? top : 4);
+    const auto bar = slot->getAbsTime() / barLength;
+    if (bar != m_spellBar) {
+        m_spellBar = bar;
+        for (auto &hand : m_barAlteration)
+            std::fill(std::begin(hand), std::end(hand), keyAlteration);
+    }
+    auto key = CStavePos::getKeySignature();
+    if (key == NOT_USED)
+        key = 0;
+    key = std::clamp(key, -7, 7);
+
+    for (int i = 0; i < slot->length(); i++) {
+        CSymbol *const symbol = slot->getSymbolPtr(i);
+        if (symbol->getType() < PB_SYMBOL_noteHead)
+            continue;
+        const auto part = symbol->getHand();
+        if (part != PB_PART_right && part != PB_PART_left)
+            continue;
+        const auto hand = part == PB_PART_left ? 1 : 0;
+        const auto note = symbol->getNote();
+        const auto pitchClass = note % MIDI_OCTAVE;
+
+        auto spelling = 0;
+        if (blackKey[pitchClass]) {
+            if (CSlot *const next = nextSlotWithNotes(index, part)) {
+                for (auto j = 0; j < next->length() && !spelling; j++) {
+                    if (next->getSymbolType(j) < PB_SYMBOL_noteHead || next->getSymbol(j).getHand() != part)
+                        continue;
+                    if (next->getSymbol(j).getNote() == note + 1)
+                        spelling = 1;
+                    else if (next->getSymbol(j).getNote() == note - 1)
+                        spelling = -1;
+                }
+            }
+        }
+        // the white key the note is written on, and by how much it is altered
+        auto alteration = spelling;
+        if (!spelling && blackKey[pitchClass])
+            alteration = CStavePos::midiNote2Name(note).accidental == 1 ? 1 : -1;
+        const auto whiteKey = note - alteration;
+        if (whiteKey < 0 || whiteKey >= MAX_MIDI_NOTES)
+            continue;
+        const auto letter = whiteKeyLetter[whiteKey % MIDI_OCTAVE];
+
+        auto inForce = m_barAlteration[hand][whiteKey];
+        if (inForce == keyAlteration) {
+            inForce = 0;
+            for (auto k = 0; k < std::abs(key); ++k) {
+                if ((key > 0 ? sharpOrder[k] : flatOrder[k]) == letter)
+                    inForce = key > 0 ? 1 : -1;
+            }
+        }
+        auto shown = 0;
+        if (alteration != inForce)
+            shown = alteration == 0 ? 2 : alteration;
+        m_barAlteration[hand][whiteKey] = alteration;
+        symbol->setSpelling(spelling ? spelling : (blackKey[pitchClass] ? alteration : 0), shown);
     }
 }
 
@@ -478,6 +566,7 @@ CSlot CNotation::nextNoteSlot()
         calculateScoreNoteLength(0);
         if (Cfg::experimentalNoteLength)
             findBeams();
+        spellNotes(0);
         return m_slotQueue->pop();
     }
     else
@@ -532,6 +621,7 @@ void CNotation::reset()
     m_currentDeltaTime = 0;
     m_slotTime = 0;
     m_beamedUntil = -1;
+    m_spellBar = -1;
     m_midiInputQueue->clear();
     m_slotQueue->clear();
     for (auto &slot : m_mergeSlots)

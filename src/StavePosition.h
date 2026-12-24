@@ -83,7 +83,8 @@ public:
             m_offsetY -= staveCentralOffset();
     }
 
-    void notePos(whichPart_t hand, int midiNote, int clef = -1); // in fact clef is of type musicalSymbol_t but causes circular reference
+    // spelling: 0 as in the key, 1 a black key as the sharp of the note below, -1 as the flat of the one above
+    void notePos(whichPart_t hand, int midiNote, int clef = -1, int spelling = 0); // in fact clef is of type musicalSymbol_t but causes circular reference
 
     ////////////////////////////////////////////////////////////////////////////////
     //! @brief Sets which stave the note will appear on
