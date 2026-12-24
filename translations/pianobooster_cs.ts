@@ -12,37 +12,37 @@
 <context>
     <name>CDraw</name>
     <message>
-        <location filename="../src/Draw.cpp" line="307"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>C</source>
         <translation>C</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="308"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>D</source>
         <translation>D</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="309"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>E</source>
         <translation>E</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="310"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>F</source>
         <translation>F</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="311"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>G</source>
         <translation>G</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="312"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>A</source>
         <translation>A</translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="313"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>B</source>
         <translation>H</translation>
     </message>
@@ -50,17 +50,17 @@
 <context>
     <name>CGLView</name>
     <message>
-        <location filename="../src/GlView.cpp" line="229"/>
+        <location filename="../src/GlView.cpp" line="259"/>
         <source>Accuracy:</source>
         <translation>Přesnost:</translation>
     </message>
     <message>
-        <location filename="../src/GlView.cpp" line="241"/>
+        <location filename="../src/GlView.cpp" line="271"/>
         <source>Song:</source>
         <translation>Píseň:</translation>
     </message>
     <message>
-        <location filename="../src/GlView.cpp" line="264"/>
+        <location filename="../src/GlView.cpp" line="291"/>
         <source>Bar:</source>
         <translation>Takt:</translation>
     </message>
@@ -68,17 +68,17 @@
 <context>
     <name>CSettings</name>
     <message>
-        <location filename="../src/Settings.cpp" line="391"/>
+        <location filename="../src/Settings.cpp" line="395"/>
         <source>space</source>
         <translation>mezerník</translation>
     </message>
     <message>
-        <location filename="../src/Settings.cpp" line="532"/>
+        <location filename="../src/Settings.cpp" line="527"/>
         <source>ERROR NO SOUND: To fix this use menu Setup/MIDI Setup ...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Settings.cpp" line="534"/>
+        <location filename="../src/Settings.cpp" line="529"/>
         <source>ERROR NO MIDI FILE: To fix this use menu File/Open ...</source>
         <translation>CHYBA, ŽÁDNÝ SOUBOR MIDI: Pro opravení použijte nabídku Soubor/Otevřít...</translation>
     </message>
@@ -86,647 +86,647 @@
 <context>
     <name>CTrackList</name>
     <message>
-        <location filename="../src/TrackList.cpp" line="406"/>
+        <location filename="../src/TrackList.cpp" line="404"/>
         <source>(None)</source>
         <translation>(Žádný)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="407"/>
+        <location filename="../src/TrackList.cpp" line="405"/>
         <source>Grand Piano</source>
         <translation>Koncertní křídlo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="408"/>
+        <location filename="../src/TrackList.cpp" line="406"/>
         <source>Bright Piano</source>
         <translation>Zvučný klavír</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="409"/>
+        <location filename="../src/TrackList.cpp" line="407"/>
         <source>Electric Grand</source>
         <translation>Elektrické koncertní křídlo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="410"/>
+        <location filename="../src/TrackList.cpp" line="408"/>
         <source>Honky-tonk Piano</source>
         <translation>Honky-tonk piano</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="411"/>
+        <location filename="../src/TrackList.cpp" line="409"/>
         <source>Electric Piano 1</source>
         <translation>Elektrický klavír 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="412"/>
+        <location filename="../src/TrackList.cpp" line="410"/>
         <source>Electric Piano 2</source>
         <translation>Elektrický klavír 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="413"/>
+        <location filename="../src/TrackList.cpp" line="411"/>
         <source>Harpsichord</source>
         <translation>Cembalo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="414"/>
+        <location filename="../src/TrackList.cpp" line="412"/>
         <source>Clavi</source>
         <translation>Clavichord</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="415"/>
+        <location filename="../src/TrackList.cpp" line="413"/>
         <source>Celesta</source>
         <translation>Celesta</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="416"/>
+        <location filename="../src/TrackList.cpp" line="414"/>
         <source>Glockenspiel</source>
         <translation>Zvonkohra</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="417"/>
+        <location filename="../src/TrackList.cpp" line="415"/>
         <source>Music Box</source>
         <translation>Hrací skříňka</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="418"/>
+        <location filename="../src/TrackList.cpp" line="416"/>
         <source>Vibraphone</source>
         <translation>Vibrafon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="419"/>
+        <location filename="../src/TrackList.cpp" line="417"/>
         <source>Marimba</source>
         <translation>Marimba</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="420"/>
+        <location filename="../src/TrackList.cpp" line="418"/>
         <source>Xylophone</source>
         <translation>Xylofon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="421"/>
+        <location filename="../src/TrackList.cpp" line="419"/>
         <source>Tubular Bells</source>
         <translation>Koncertní zvony</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="422"/>
+        <location filename="../src/TrackList.cpp" line="420"/>
         <source>Dulcimer</source>
         <translation>Dulcimer (citera)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="423"/>
+        <location filename="../src/TrackList.cpp" line="421"/>
         <source>Drawbar Organ</source>
         <translation>Natahovací varhany</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="424"/>
+        <location filename="../src/TrackList.cpp" line="422"/>
         <source>Percussive Organ</source>
         <translation>Perkusivní varhany</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="425"/>
+        <location filename="../src/TrackList.cpp" line="423"/>
         <source>Rock Organ</source>
         <translation>Rockové varhany</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="426"/>
+        <location filename="../src/TrackList.cpp" line="424"/>
         <source>Church Organ</source>
         <translation>Kostelní varhany</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="427"/>
+        <location filename="../src/TrackList.cpp" line="425"/>
         <source>Reed Organ</source>
         <translation>Jazýčkové varhany</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="428"/>
+        <location filename="../src/TrackList.cpp" line="426"/>
         <source>Accordion</source>
         <translation>Akordeon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="429"/>
+        <location filename="../src/TrackList.cpp" line="427"/>
         <source>Harmonica</source>
         <translation>Harmonika</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="430"/>
+        <location filename="../src/TrackList.cpp" line="428"/>
         <source>Tango Accordion</source>
         <translation>Tango harmonika (akordeon)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="431"/>
+        <location filename="../src/TrackList.cpp" line="429"/>
         <source>Acoustic Guitar (nylon)</source>
         <translation>Akustická kytara (nylonové struny)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="432"/>
+        <location filename="../src/TrackList.cpp" line="430"/>
         <source>Acoustic Guitar (steel)</source>
         <translation>Akustická kytara (kovové struny)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="433"/>
+        <location filename="../src/TrackList.cpp" line="431"/>
         <source>Electric Guitar (jazz)</source>
         <translation>Elektrická kytara (jazzová)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="434"/>
+        <location filename="../src/TrackList.cpp" line="432"/>
         <source>Electric Guitar (clean)</source>
         <translation>Elektrická kytara (pravá)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="435"/>
+        <location filename="../src/TrackList.cpp" line="433"/>
         <source>Electric Guitar (muted)</source>
         <translation>Elektrická kytara (tlumená)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="436"/>
+        <location filename="../src/TrackList.cpp" line="434"/>
         <source>Overdriven Guitar</source>
         <translation>Přebuzená elektrická kytara</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="437"/>
+        <location filename="../src/TrackList.cpp" line="435"/>
         <source>Distortion Guitar</source>
         <translation>Zkreslená elektrická kytara</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="438"/>
+        <location filename="../src/TrackList.cpp" line="436"/>
         <source>Guitar harmonics</source>
         <translation>Elektrická kytara - flažolety</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="439"/>
+        <location filename="../src/TrackList.cpp" line="437"/>
         <source>Acoustic Bass</source>
         <translation>Kontrabas (prsty - pizzicato)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="440"/>
+        <location filename="../src/TrackList.cpp" line="438"/>
         <source>Electric Bass (finger)</source>
         <translation>Elektrická baskytara (prsty)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="441"/>
+        <location filename="../src/TrackList.cpp" line="439"/>
         <source>Electric Bass (pick)</source>
         <translation>Elektrická baskytara (trsátkem)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="442"/>
+        <location filename="../src/TrackList.cpp" line="440"/>
         <source>Fretless Bass</source>
         <translation>Bezpražcová baskytara</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="443"/>
+        <location filename="../src/TrackList.cpp" line="441"/>
         <source>Slap Bass 1</source>
         <translation>Slap baskytara 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="444"/>
+        <location filename="../src/TrackList.cpp" line="442"/>
         <source>Slap Bass 2</source>
         <translation>Slap baskytara 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="445"/>
+        <location filename="../src/TrackList.cpp" line="443"/>
         <source>Synth Bass 1</source>
         <translation>Syntetizátorová baskytara 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="446"/>
+        <location filename="../src/TrackList.cpp" line="444"/>
         <source>Synth Bass 2</source>
         <translation>Syntetizátorová baskytara 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="447"/>
+        <location filename="../src/TrackList.cpp" line="445"/>
         <source>Violin</source>
         <translation>Housle</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="448"/>
+        <location filename="../src/TrackList.cpp" line="446"/>
         <source>Viola</source>
         <translation>Viola</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="449"/>
+        <location filename="../src/TrackList.cpp" line="447"/>
         <source>Cello</source>
         <translation>Violoncello</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="450"/>
+        <location filename="../src/TrackList.cpp" line="448"/>
         <source>Contrabass</source>
         <translation>Kontrabas</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="451"/>
+        <location filename="../src/TrackList.cpp" line="449"/>
         <source>Tremolo Strings</source>
         <translation>Smyčce tremolo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="452"/>
+        <location filename="../src/TrackList.cpp" line="450"/>
         <source>Pizzicato Strings</source>
         <translation>Smyčce pizzicato</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="453"/>
+        <location filename="../src/TrackList.cpp" line="451"/>
         <source>Orchestral Harp</source>
         <translation>Orchestrální harfa</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="454"/>
+        <location filename="../src/TrackList.cpp" line="452"/>
         <source>Timpani</source>
         <translation>Kotle</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="455"/>
+        <location filename="../src/TrackList.cpp" line="453"/>
         <source>String Ensemble 1</source>
         <translation>Smyčcový sbor rychlý 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="456"/>
+        <location filename="../src/TrackList.cpp" line="454"/>
         <source>String Ensemble 2</source>
         <translation>Smyčcový sbor pomalý 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="457"/>
+        <location filename="../src/TrackList.cpp" line="455"/>
         <source>SynthStrings 1</source>
         <translation>Syntetické smyčce 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="458"/>
+        <location filename="../src/TrackList.cpp" line="456"/>
         <source>SynthStrings 2</source>
         <translation>Syntetické smyčce 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="459"/>
+        <location filename="../src/TrackList.cpp" line="457"/>
         <source>Choir Aahs</source>
         <translation>Sborový vokál A</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="460"/>
+        <location filename="../src/TrackList.cpp" line="458"/>
         <source>Voice Oohs</source>
         <translation>Hlas O</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="461"/>
+        <location filename="../src/TrackList.cpp" line="459"/>
         <source>Synth Voice</source>
         <translation>Syntetický hlas</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="462"/>
+        <location filename="../src/TrackList.cpp" line="460"/>
         <source>Orchestra Hit</source>
         <translation>Orchestrální akcent</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="463"/>
+        <location filename="../src/TrackList.cpp" line="461"/>
         <source>Trumpet</source>
         <translation>Trubka</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="464"/>
+        <location filename="../src/TrackList.cpp" line="462"/>
         <source>Trombone</source>
         <translation>Pozoun</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="465"/>
+        <location filename="../src/TrackList.cpp" line="463"/>
         <source>Tuba</source>
         <translation>Tuba</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="466"/>
+        <location filename="../src/TrackList.cpp" line="464"/>
         <source>Muted Trumpet</source>
         <translation>Trumpeta s dusítkem</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="467"/>
+        <location filename="../src/TrackList.cpp" line="465"/>
         <source>French Horn</source>
         <translation>Lesní roh</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="468"/>
+        <location filename="../src/TrackList.cpp" line="466"/>
         <source>Brass Section</source>
         <translation>Žesťová sekce</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="469"/>
+        <location filename="../src/TrackList.cpp" line="467"/>
         <source>SynthBrass 1</source>
         <translation>Syntetické žestě 1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="470"/>
+        <location filename="../src/TrackList.cpp" line="468"/>
         <source>SynthBrass 2</source>
         <translation>Syntetické žestě 2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="471"/>
+        <location filename="../src/TrackList.cpp" line="469"/>
         <source>Soprano Sax</source>
         <translation>Sopránový saxofon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="472"/>
+        <location filename="../src/TrackList.cpp" line="470"/>
         <source>Alto Sax</source>
         <translation>Altový saxofon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="473"/>
+        <location filename="../src/TrackList.cpp" line="471"/>
         <source>Tenor Sax</source>
         <translation>Tenorový saxofon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="474"/>
+        <location filename="../src/TrackList.cpp" line="472"/>
         <source>Baritone Sax</source>
         <translation>Barytonový saxofon</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="475"/>
+        <location filename="../src/TrackList.cpp" line="473"/>
         <source>Oboe</source>
         <translation>Hoboj</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="476"/>
+        <location filename="../src/TrackList.cpp" line="474"/>
         <source>English Horn</source>
         <translation>Anglický roh</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="477"/>
+        <location filename="../src/TrackList.cpp" line="475"/>
         <source>Bassoon</source>
         <translation>Fagot</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="478"/>
+        <location filename="../src/TrackList.cpp" line="476"/>
         <source>Clarinet</source>
         <translation>Klarinet</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="479"/>
+        <location filename="../src/TrackList.cpp" line="477"/>
         <source>Piccolo</source>
         <translation>Pikola</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="480"/>
+        <location filename="../src/TrackList.cpp" line="478"/>
         <source>Flute</source>
         <translation>Flétna</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="481"/>
+        <location filename="../src/TrackList.cpp" line="479"/>
         <source>Recorder</source>
         <translation>Zobcová flétna</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="482"/>
+        <location filename="../src/TrackList.cpp" line="480"/>
         <source>Pan Flute</source>
         <translation>Syrinx (Panova flétna)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="483"/>
+        <location filename="../src/TrackList.cpp" line="481"/>
         <source>Blown Bottle</source>
         <translation>Foukání přes láhev</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="484"/>
+        <location filename="../src/TrackList.cpp" line="482"/>
         <source>Shakuhachi</source>
         <translation>Šakuhači</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="485"/>
+        <location filename="../src/TrackList.cpp" line="483"/>
         <source>Whistle</source>
         <translation>Píšťalka</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="486"/>
+        <location filename="../src/TrackList.cpp" line="484"/>
         <source>Ocarina</source>
         <translation>Okarína</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="487"/>
+        <location filename="../src/TrackList.cpp" line="485"/>
         <source>Lead 1 (square)</source>
         <translation>Syntetické sólo 1 (obdélník)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="488"/>
+        <location filename="../src/TrackList.cpp" line="486"/>
         <source>Lead 2 (sawtooth)</source>
         <translation>Syntetické sólo 2 (pila)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="489"/>
+        <location filename="../src/TrackList.cpp" line="487"/>
         <source>Lead 3 (calliope)</source>
         <translation>Syntetické sólo 3 (calliope - parní varhany)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="490"/>
+        <location filename="../src/TrackList.cpp" line="488"/>
         <source>Lead 4 (chiff)</source>
         <translation>Syntetické sólo 4 (chiff, se vzduchem)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="491"/>
+        <location filename="../src/TrackList.cpp" line="489"/>
         <source>Lead 5 (charang)</source>
         <translation>Syntetické sólo 5 (charang)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="492"/>
+        <location filename="../src/TrackList.cpp" line="490"/>
         <source>Lead 6 (voice)</source>
         <translation>Syntetické sólo 6 (hlas)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="493"/>
+        <location filename="../src/TrackList.cpp" line="491"/>
         <source>Lead 7 (fifths)</source>
         <translation>Syntetické sólo 7 (pila s kvintou)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="494"/>
+        <location filename="../src/TrackList.cpp" line="492"/>
         <source>Lead 8 (bass + lead)</source>
         <translation>Syntetické sólo 8 (bas + sólo)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="495"/>
+        <location filename="../src/TrackList.cpp" line="493"/>
         <source>Pad 1 (new age)</source>
         <translation>Plocha 1 (fantazie)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="496"/>
+        <location filename="../src/TrackList.cpp" line="494"/>
         <source>Pad 2 (warm)</source>
         <translation>Plocha 2 (teplá)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="497"/>
+        <location filename="../src/TrackList.cpp" line="495"/>
         <source>Pad 3 (polysynth)</source>
         <translation>Plocha 3 (polyfonní syntetizér)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="498"/>
+        <location filename="../src/TrackList.cpp" line="496"/>
         <source>Pad 4 (choir)</source>
         <translation>Plocha 4 (sborový zvuk)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="499"/>
+        <location filename="../src/TrackList.cpp" line="497"/>
         <source>Pad 5 (bowed)</source>
         <translation>Plocha 5 (skleněná harmonika)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="500"/>
+        <location filename="../src/TrackList.cpp" line="498"/>
         <source>Pad 6 (metallic)</source>
         <translation>Plocha 6 (kovová)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="501"/>
+        <location filename="../src/TrackList.cpp" line="499"/>
         <source>Pad 7 (halo)</source>
         <translation>Plocha 7 (světelný kruh)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="502"/>
+        <location filename="../src/TrackList.cpp" line="500"/>
         <source>Pad 8 (sweep)</source>
         <translation>Plocha 8 (sweep)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="503"/>
+        <location filename="../src/TrackList.cpp" line="501"/>
         <source>FX 1 (rain)</source>
         <translation>FX 1 (ledový déšť)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="504"/>
+        <location filename="../src/TrackList.cpp" line="502"/>
         <source>FX 2 (soundtrack)</source>
         <translation>FX 2 (zvuková stopa)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="505"/>
+        <location filename="../src/TrackList.cpp" line="503"/>
         <source>FX 3 (crystal)</source>
         <translation>FX 3 (křišťál)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="506"/>
+        <location filename="../src/TrackList.cpp" line="504"/>
         <source>FX 4 (atmosphere)</source>
         <translation>FX 4 (atmosféra)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="507"/>
+        <location filename="../src/TrackList.cpp" line="505"/>
         <source>FX 5 (brightness)</source>
         <translation>FX 5 (jas)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="508"/>
+        <location filename="../src/TrackList.cpp" line="506"/>
         <source>FX 6 (goblins)</source>
         <translation>FX 6 (skřítci)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="509"/>
+        <location filename="../src/TrackList.cpp" line="507"/>
         <source>FX 7 (echoes)</source>
         <translation>FX 7 (ozvěny)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="510"/>
+        <location filename="../src/TrackList.cpp" line="508"/>
         <source>FX 8 (sci-fi)</source>
         <translation>FX 8 (sci-fi)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="511"/>
+        <location filename="../src/TrackList.cpp" line="509"/>
         <source>Sitar</source>
         <translation>Sitár</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="512"/>
+        <location filename="../src/TrackList.cpp" line="510"/>
         <source>Banjo</source>
         <translation>Bendžo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="513"/>
+        <location filename="../src/TrackList.cpp" line="511"/>
         <source>Shamisen</source>
         <translation>Šamisen</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="514"/>
+        <location filename="../src/TrackList.cpp" line="512"/>
         <source>Koto</source>
         <translation>Koto</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="515"/>
+        <location filename="../src/TrackList.cpp" line="513"/>
         <source>Kalimba</source>
         <translation>Kalimba</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="516"/>
+        <location filename="../src/TrackList.cpp" line="514"/>
         <source>Bag pipe</source>
         <translation>Dudy</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="517"/>
+        <location filename="../src/TrackList.cpp" line="515"/>
         <source>Fiddle</source>
         <translation>Skřipky</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="518"/>
+        <location filename="../src/TrackList.cpp" line="516"/>
         <source>Shanai</source>
         <translation>Šenai</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="519"/>
+        <location filename="../src/TrackList.cpp" line="517"/>
         <source>Tinkle Bell</source>
         <translation>Rolničky</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="520"/>
+        <location filename="../src/TrackList.cpp" line="518"/>
         <source>Agogo</source>
         <translation>Agogo</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="521"/>
+        <location filename="../src/TrackList.cpp" line="519"/>
         <source>Steel Drums</source>
         <translation>Kovové bubny</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="522"/>
+        <location filename="../src/TrackList.cpp" line="520"/>
         <source>Woodblock</source>
         <translation>Dřevěný blok</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="523"/>
+        <location filename="../src/TrackList.cpp" line="521"/>
         <source>Taiko Drum</source>
         <translation>Buben taiko</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="524"/>
+        <location filename="../src/TrackList.cpp" line="522"/>
         <source>Melodic Tom</source>
         <translation>Melodický tom</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="525"/>
+        <location filename="../src/TrackList.cpp" line="523"/>
         <source>Synth Drum</source>
         <translation>Syntetický buben</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="526"/>
+        <location filename="../src/TrackList.cpp" line="524"/>
         <source>Reverse Cymbal</source>
         <translation>Zvuk činelu pozpátku</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="527"/>
+        <location filename="../src/TrackList.cpp" line="525"/>
         <source>Guitar Fret Noise</source>
         <translation>Hluk kytarového pražce</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="528"/>
+        <location filename="../src/TrackList.cpp" line="526"/>
         <source>Breath Noise</source>
         <translation>Dech</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="529"/>
+        <location filename="../src/TrackList.cpp" line="527"/>
         <source>Seashore</source>
         <translation>Mořský příboj</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="530"/>
+        <location filename="../src/TrackList.cpp" line="528"/>
         <source>Bird Tweet</source>
         <translation>Ptačí zpěv</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="531"/>
+        <location filename="../src/TrackList.cpp" line="529"/>
         <source>Telephone Ring</source>
         <translation>Telefonní zvonek</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="532"/>
+        <location filename="../src/TrackList.cpp" line="530"/>
         <source>Helicopter</source>
         <translation>Vrtulník</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="533"/>
+        <location filename="../src/TrackList.cpp" line="531"/>
         <source>Applause</source>
         <translation>Potlesk</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="534"/>
+        <location filename="../src/TrackList.cpp" line="532"/>
         <source>Gunshot</source>
         <translation>Výstřel</translation>
     </message>
@@ -957,80 +957,80 @@
 <context>
     <name>GuiMidiSetupDialog</name>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="117"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="121"/>
         <source>None (PC Keyboard)</source>
         <translation>Žádná (klávesnice počítače)</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="130"/>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="148"/>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="212"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="134"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="152"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="219"/>
         <source>None</source>
         <translation>Žádná</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="153"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="157"/>
         <source>Note: the Microsoft GS Wavetable Synth introduces an unwanted delay!</source>
         <translation>Poznámka: GS Wavetable Synth od Microsoftu přináší nechtěné zpoždění!</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="49"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="50"/>
         <source>MIDI Setup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="144"/>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="151"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="148"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="155"/>
         <source>The use of MIDI Through is not recommended!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="146"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="150"/>
         <source>MIDI Input Device:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="149"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="153"/>
         <source>No Sound Output Device selected; Choose a MIDI Output Device</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="156"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="160"/>
         <source>MIDI Output Device:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="158"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="162"/>
         <source>%1 mSec</source>
         <translation>%1 ms</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="176"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="183"/>
         <source>Enter a value for the latency fix in milliseconds</source>
         <translation>Zadejte hodnotu pro opravu prodlevy v milisekundách</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="177"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="184"/>
         <source>The latency fix works by running the music ahead of what you&lt;br&gt;are playing to counteract the delay within the sound generator.&lt;br&gt;&lt;br&gt;You will need a piano &lt;b&gt;with speakers&lt;/b&gt; that are &lt;b&gt;turned up&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Enter the time in milliseconds for the delay (1000 mSec = 1 sec)&lt;br&gt;(For the Microsoft GS Wavetable SW Synth try a value of 150)&lt;br&gt;If you are not sure enter a value of zero.</source>
         <translation>Oprava prodlevy pracuje pouštěním hudby před tím, &lt;br&gt;co hrajete, aby působila proti zpoždění v tvůrci zvuku.&lt;br&gt;&lt;br&gt;Budete potřebovat klavír &lt;b&gt;s reproduktory&lt;/b&gt;, jež jsou &lt;b&gt;zesíleny&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Zadejte čas v milisekundách pro zpoždění (1000 ms = 1 s)&lt;br&gt;(Pro Microsoft GS Wavetable SW Synth zkuste hodnotu 150)&lt;br&gt;Pokud si nejste jisti, zadejte jako hodnotu nulu.</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="296"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="303"/>
         <source>Open SoundFont File for fluidsynth</source>
         <translation>Otevřít soubory typu SoundFont pro fluidsynth</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="297"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="304"/>
         <source>SoundFont Files (*.sf2 *.sf3)</source>
         <translation>Soubory typu SoundFont (*.sf2 *.sf3)</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="142"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="146"/>
         <source>If you don&apos;t have a MIDI keyboard you can use the PC keyboard; &apos;X&apos; is middle C.</source>
         <translation>Pokud nemáte klávesnici zařízení MIDI, můžete namísto ní používat klávesnici počítače; &apos;x&apos; je jednočárkované C.</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="154"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="158"/>
         <source>(Try a latency fix of 150msc)</source>
         <translation>(Zkuste opravu prodlevy 150 ms)</translation>
     </message>
@@ -1038,202 +1038,250 @@
 <context>
     <name>GuiPreferencesDialog</name>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="20"/>
         <source>Dialog</source>
-        <translation>Dialog</translation>
+        <translation type="vanished">Dialog</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="26"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="21"/>
         <source>Score Settings</source>
         <translation>Nastavení notového zápisu</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="96"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="101"/>
         <source>Timing Markers</source>
         <translation>Časovací značky</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="57"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="134"/>
         <source>Follow stop point:</source>
         <translation>Sledovat bod zastavení:</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="103"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="32"/>
         <source>Show Note Names</source>
         <translation>Ukázat názvy not</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="37"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="141"/>
         <source>Courtesy Accidentals</source>
         <translation>Pomáhající posuvky</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="136"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="52"/>
         <source>Follow Through Errors</source>
         <translation>Pokračovat skrze chyby</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="143"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="59"/>
         <source>Show color coded notes on the score</source>
         <translation>Označit noty barevnými kódy</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="146"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="62"/>
         <source>Color Coded Notes</source>
         <translation>Barevně označené noty</translation>
     </message>
     <message>
+        <location filename="../src/GuiPreferencesDialog.ui" line="178"/>
+        <source>Show note length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../src/GuiPreferencesDialog.ui" line="171"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="185"/>
+        <source>(experimental)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.ui" line="161"/>
+        <source>Shows the lyrics of karaoke MIDI files between the staves</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.ui" line="164"/>
+        <source>Show lyrics</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.ui" line="197"/>
         <source>Music Course</source>
         <translation>Hudební kurz</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="182"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="208"/>
         <source>Show Tutor Help Pages</source>
         <translation>Ukázat stránky s návodem</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="194"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="220"/>
         <source>Language</source>
         <translation>Jazyk</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="202"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="228"/>
         <source>Language:</source>
         <translation>Jazyk:</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.cpp" line="42"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="12"/>
         <source>Preferences</source>
         <translation>Nastavení</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.cpp" line="43"/>
         <source>Automatic (Recommended)</source>
-        <translation>Automaticky (doporučeno)</translation>
+        <translation type="vanished">Automaticky (doporučeno)</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.cpp" line="44"/>
         <source>On the Beat</source>
-        <translation>Na dobu</translation>
+        <translation type="vanished">Na dobu</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.cpp" line="45"/>
         <source>After the Beat</source>
-        <translation>Po době</translation>
+        <translation type="vanished">Po době</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.cpp" line="83"/>
         <source>System Language</source>
-        <translation>Systémový jazyk</translation>
+        <translation type="vanished">Systémový jazyk</translation>
+    </message>
+</context>
+<context>
+    <name>GuiPreferencesOptionPage</name>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.cpp" line="74"/>
+        <source>System Language</source>
+        <translation type="unfinished">Systémový jazyk</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.cpp" line="181"/>
+        <source>Automatic (Recommended)</source>
+        <translation type="unfinished">Automaticky (doporučeno)</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.cpp" line="182"/>
+        <source>On the Beat</source>
+        <translation type="unfinished">Na dobu</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.cpp" line="183"/>
+        <source>After the Beat</source>
+        <translation type="unfinished">Po době</translation>
     </message>
 </context>
 <context>
     <name>GuiSidePanel</name>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="20"/>
         <source>Form</source>
-        <translation>Formulář</translation>
+        <translation type="vanished">Formulář</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="40"/>
+        <location filename="../src/GuiSidePanel.ui" line="23"/>
         <source>Book:</source>
         <translation>Kniha:</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="66"/>
+        <location filename="../src/GuiSidePanel.ui" line="49"/>
         <source>Song:</source>
         <translation>Píseň:</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="115"/>
+        <location filename="../src/GuiSidePanel.ui" line="98"/>
         <source>Skill</source>
         <translation>Dovednost</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="121"/>
+        <location filename="../src/GuiSidePanel.ui" line="104"/>
         <source>Listen</source>
         <translation>Poslouchat</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="142"/>
+        <location filename="../src/GuiSidePanel.ui" line="125"/>
         <source>Play Along</source>
         <translation>Hrát pospolu</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="158"/>
+        <location filename="../src/GuiSidePanel.ui" line="141"/>
         <source>Hands</source>
         <translation>Ruce</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="166"/>
+        <location filename="../src/GuiSidePanel.ui" line="149"/>
         <source>Right</source>
         <translation>Pravá</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="173"/>
+        <location filename="../src/GuiSidePanel.ui" line="156"/>
         <source>Both</source>
         <translation>Obě</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="180"/>
+        <location filename="../src/GuiSidePanel.ui" line="163"/>
         <source>Left</source>
         <translation>Levá</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="195"/>
+        <location filename="../src/GuiSidePanel.ui" line="178"/>
         <source>Adjust the volume of your piano</source>
         <translation>Upravit hlasitost vašeho klavíru</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="88"/>
+        <location filename="../src/GuiSidePanel.ui" line="276"/>
+        <source>Right Hand Clef:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiSidePanel.ui" line="290"/>
+        <source>Left Hand Clef:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiSidePanel.ui" line="71"/>
         <source>Repeat song</source>
         <translation>Hrát opakovavně</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="218"/>
+        <location filename="../src/GuiSidePanel.ui" line="201"/>
         <source>Rhythm Tapping with:</source>
         <translation>Rytmické ťukání s:</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="230"/>
+        <location filename="../src/GuiSidePanel.ui" line="213"/>
         <source>Parts</source>
         <translation>Hlasy</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="270"/>
+        <location filename="../src/GuiSidePanel.ui" line="253"/>
         <source>Adjust the volume of the selected part</source>
         <translation>Upravit hlasitost vybraného partu</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="236"/>
+        <location filename="../src/GuiSidePanel.ui" line="219"/>
         <source>Mute the currently selected part</source>
         <translation>Ztlumit nyní vybraný part</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="128"/>
+        <location filename="../src/GuiSidePanel.ui" line="111"/>
         <source>Rhythm Tap</source>
         <translation>Rytmické ťukání</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="135"/>
+        <location filename="../src/GuiSidePanel.ui" line="118"/>
         <source>Follow You</source>
         <translation>Následovat vás</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="239"/>
+        <location filename="../src/GuiSidePanel.ui" line="222"/>
         <source>Mute your part when playing</source>
         <translation>Ztlumit při přehrávání váš part</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.cpp" line="79"/>
-        <location filename="../src/GuiSidePanel.cpp" line="274"/>
+        <location filename="../src/GuiSidePanel.cpp" line="80"/>
+        <location filename="../src/GuiSidePanel.cpp" line="282"/>
         <source>Drums</source>
         <translation>Bubny</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.cpp" line="80"/>
-        <location filename="../src/GuiSidePanel.cpp" line="275"/>
+        <location filename="../src/GuiSidePanel.cpp" line="81"/>
+        <location filename="../src/GuiSidePanel.cpp" line="283"/>
         <source>Melody</source>
         <translation>Melodie</translation>
     </message>
@@ -1251,6 +1299,22 @@
         <location filename="../src/GuiSidePanel.cpp" line="103"/>
         <source>Reset Both Parts</source>
         <translation>Nastavit oba hlasy znovu</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiSidePanel.cpp" line="111"/>
+        <location filename="../src/GuiSidePanel.cpp" line="113"/>
+        <location filename="../src/GuiSidePanel.cpp" line="284"/>
+        <location filename="../src/GuiSidePanel.cpp" line="286"/>
+        <source>Treble</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiSidePanel.cpp" line="112"/>
+        <location filename="../src/GuiSidePanel.cpp" line="114"/>
+        <location filename="../src/GuiSidePanel.cpp" line="285"/>
+        <location filename="../src/GuiSidePanel.cpp" line="287"/>
+        <source>Bass</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1467,51 +1531,49 @@
 <context>
     <name>QMessageBox</name>
     <message>
-        <location filename="../src/MidiFile.cpp" line="88"/>
-        <location filename="../src/MidiFile.cpp" line="95"/>
+        <location filename="../src/MidiFile.cpp" line="169"/>
+        <location filename="../src/MidiFile.cpp" line="176"/>
         <source>MIDI File Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/MidiFile.cpp" line="89"/>
+        <location filename="../src/MidiFile.cpp" line="170"/>
         <source>Cannot open &quot;%1&quot;</source>
         <translation>Nelze otevřít &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../src/MidiFile.cpp" line="96"/>
+        <location filename="../src/MidiFile.cpp" line="177"/>
         <source>MIDI file &quot;%1&quot; is corrupted</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtMain.cpp" line="59"/>
         <source>OpenGL support</source>
-        <translation>Podpora pro OpenGL</translation>
+        <translation type="vanished">Podpora pro OpenGL</translation>
     </message>
     <message>
-        <location filename="../src/QtMain.cpp" line="60"/>
         <source>This system does not support OpenGL which is needed to run Piano Booster.</source>
-        <translation>Tento systém nepodporuje OpenGL, jenž je potřeba pro spuštění Piano Boosteru.</translation>
+        <translation type="vanished">Tento systém nepodporuje OpenGL, jenž je potřeba pro spuštění Piano Boosteru.</translation>
     </message>
 </context>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/TrackList.cpp" line="319"/>
+        <location filename="../src/TrackList.cpp" line="317"/>
         <source>L</source>
         <translation>L</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="321"/>
+        <location filename="../src/TrackList.cpp" line="319"/>
         <source>R</source>
         <translation>R</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="394"/>
+        <location filename="../src/TrackList.cpp" line="392"/>
         <source>Drums</source>
         <translation>Bubny</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="397"/>
+        <location filename="../src/TrackList.cpp" line="395"/>
         <source>Unknown</source>
         <translation>Neznámý</translation>
     </message>
@@ -1519,437 +1581,500 @@
 <context>
     <name>QtWindow</name>
     <message>
-        <location filename="../src/QtWindow.cpp" line="59"/>
+        <location filename="../src/QtWindow.cpp" line="74"/>
         <source>Piano Booster</source>
         <translation>Piano Booster</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="208"/>
+        <location filename="../src/QtWindow.cpp" line="246"/>
         <source>Cannot open &quot;%1&quot;</source>
         <translation>Nelze otevřít &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="313"/>
+        <location filename="../src/QtWindow.cpp" line="353"/>
         <source>&amp;Open...</source>
         <translation>&amp;Otevřít...</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="314"/>
+        <location filename="../src/QtWindow.cpp" line="354"/>
         <source>Ctrl+O</source>
         <translation>Ctrl+O</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="315"/>
+        <location filename="../src/QtWindow.cpp" line="355"/>
         <source>Open an existing file</source>
         <translation>Otevřít existující soubor</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="318"/>
+        <location filename="../src/QtWindow.cpp" line="358"/>
         <source>E&amp;xit</source>
         <translation>&amp;Ukončit</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="319"/>
+        <location filename="../src/QtWindow.cpp" line="359"/>
         <source>Ctrl+Q</source>
         <translation>Ctrl+Q</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="320"/>
+        <location filename="../src/QtWindow.cpp" line="360"/>
         <source>Exit the application</source>
         <translation>Ukončit program</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="323"/>
         <source>&amp;About</source>
-        <translation>O &amp;programu</translation>
+        <translation type="vanished">O &amp;programu</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="324"/>
         <source>Show the application&apos;s About box</source>
-        <translation>Ukázat okénko s informacemi o programu</translation>
+        <translation type="vanished">Ukázat okénko s informacemi o programu</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="327"/>
+        <location filename="../src/QtWindow.cpp" line="369"/>
         <source>&amp;PC Shortcut Keys</source>
         <translation>Klávesové &amp;zkratky</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="328"/>
+        <location filename="../src/QtWindow.cpp" line="370"/>
         <source>The PC Keyboard shortcut keys</source>
         <translation>Klávesové zkratky</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="332"/>
+        <location filename="../src/QtWindow.cpp" line="374"/>
         <source>Ctrl+S</source>
         <translation>Ctrl+S</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="336"/>
+        <location filename="../src/QtWindow.cpp" line="378"/>
         <source>Piano &amp;Keyboard Setting ...</source>
         <translation>Nastavení &amp;klávesnice klavíru...</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="337"/>
+        <location filename="../src/QtWindow.cpp" line="379"/>
         <source>Ctrl+K</source>
         <translation>Ctrl+K</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="338"/>
+        <location filename="../src/QtWindow.cpp" line="380"/>
         <source>Change the piano keyboard settings</source>
         <translation>Změnit nastavení klávesnice klavíru</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="341"/>
+        <location filename="../src/QtWindow.cpp" line="383"/>
         <source>&amp;Fullscreen</source>
         <translation>&amp;Celá obrazovka</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="342"/>
+        <location filename="../src/QtWindow.cpp" line="384"/>
         <source>Fullscreen mode</source>
         <translation>Režim celé obrazovky</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="343"/>
+        <location filename="../src/QtWindow.cpp" line="385"/>
         <source>F11</source>
         <translation>F11</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="347"/>
+        <location filename="../src/QtWindow.cpp" line="389"/>
         <source>&amp;Show the Side Panel</source>
         <translation>&amp;Ukázat postranní panel</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="348"/>
+        <location filename="../src/QtWindow.cpp" line="390"/>
         <source>Show the Left Side Panel</source>
         <translation>Ukázat levý postranní panel</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="349"/>
+        <location filename="../src/QtWindow.cpp" line="391"/>
         <source>F12</source>
         <translation>F12</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="354"/>
+        <location filename="../src/QtWindow.cpp" line="396"/>
         <source>Show Piano &amp;Keyboard</source>
         <translation>Ukázat &amp;klávesnici klavíru</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="355"/>
+        <location filename="../src/QtWindow.cpp" line="397"/>
         <source>Show Piano Keyboard Widget</source>
         <translation>Ukázat panel s klávesnicí klavíru</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="363"/>
         <source>&amp;Preferences ...</source>
-        <translation>&amp;Nastavení...</translation>
+        <translation type="vanished">&amp;Nastavení...</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="364"/>
         <source>Settings</source>
-        <translation>Nastavení</translation>
+        <translation type="vanished">Nastavení</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="365"/>
         <source>Ctrl+P</source>
-        <translation>Ctrl+P</translation>
+        <translation type="vanished">Ctrl+P</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="368"/>
+        <location filename="../src/QtWindow.cpp" line="410"/>
         <source>Song &amp;Details ...</source>
         <translation>Podrobnosti pí&amp;sně...</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="369"/>
+        <location filename="../src/QtWindow.cpp" line="411"/>
         <source>Song Settings</source>
         <translation>Nastavení písně</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="370"/>
+        <location filename="../src/QtWindow.cpp" line="412"/>
         <source>Ctrl+D</source>
         <translation>Ctrl+D</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="374"/>
+        <location filename="../src/QtWindow.cpp" line="417"/>
         <source>Shift+F1</source>
         <translation>Shift+F1</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="379"/>
+        <location filename="../src/QtWindow.cpp" line="422"/>
         <source>Alt+F1</source>
         <translation>Alt+F1</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="405"/>
+        <location filename="../src/QtWindow.cpp" line="448"/>
         <source>&amp;File</source>
         <translation>&amp;Soubor</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="415"/>
+        <location filename="../src/QtWindow.cpp" line="475"/>
         <source>&amp;View</source>
         <translation>&amp;Pohled</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="421"/>
+        <location filename="../src/QtWindow.cpp" line="482"/>
         <source>&amp;Song</source>
         <translation>Pís&amp;eň</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="425"/>
+        <location filename="../src/QtWindow.cpp" line="486"/>
         <source>Set&amp;up</source>
         <translation>&amp;Nastavení</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="431"/>
-        <location filename="../src/QtWindow.cpp" line="435"/>
+        <location filename="../src/QtWindow.cpp" line="494"/>
+        <location filename="../src/QtWindow.cpp" line="498"/>
         <source>&amp;Help</source>
         <translation>Nápo&amp;věda</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="436"/>
-        <location filename="../src/QtWindow.cpp" line="526"/>
+        <location filename="../src/QtWindow.cpp" line="499"/>
+        <location filename="../src/QtWindow.cpp" line="627"/>
         <source>Piano Booster Help</source>
         <translation>Nápověda k Piano Boosteru</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="440"/>
+        <location filename="../src/QtWindow.cpp" line="504"/>
         <source>&amp;Website</source>
         <translation>&amp;Internetová stránka</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="441"/>
+        <location filename="../src/QtWindow.cpp" line="505"/>
         <source>Piano Booster Website</source>
         <translation>Stránky Piano Boosteru</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="477"/>
+        <location filename="../src/QtWindow.cpp" line="578"/>
         <source>&amp;%1 %2</source>
         <translation>&amp;%1 %2</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="528"/>
+        <location filename="../src/QtWindow.cpp" line="629"/>
         <source>&lt;h3&gt;Getting Started&lt;/h3&gt;</source>
         <translation>&lt;h3&gt;Začínáme&lt;/h3&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="529"/>
+        <location filename="../src/QtWindow.cpp" line="630"/>
         <source>&lt;p&gt;You need a &lt;b&gt;MIDI Piano Keyboard &lt;/b&gt; and a &lt;b&gt;MIDI interface&lt;/b&gt; for the PC. If you don&apos;t have a MIDI keyboard you can still try out PianoBooster using the PC keyboard, &apos;X&apos; is middle C.&lt;/p&gt;</source>
         <translation>&lt;p&gt;Budete potřebovat &lt;b&gt;klávesy s podporou MIDI&lt;/b&gt; a &lt;b&gt;MIDI rozhraní&lt;/b&gt; pro Váš počítač.Pokud nemáte klávesy, které toto rozhraní podporují, můžete PianoBooster vyzkoušet na klávesnici vašeho počítače, &apos;X&apos; je jednočárkované C.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="537"/>
+        <location filename="../src/QtWindow.cpp" line="638"/>
         <source>&lt;p&gt;PianoBooster works best with MIDI files that have separate left and right piano parts using MIDI channels 3 and 4.</source>
         <translation>&lt;p&gt;PianoBooster pracuje nejlépe s MIDI soubory, které mají rozdělené části na pravou a levou ruku používající MIDI kanály 3 a 4.</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="539"/>
+        <location filename="../src/QtWindow.cpp" line="640"/>
         <source>&lt;h3&gt;Setting Up&lt;/h3&gt;</source>
         <translation>&lt;h3&gt;Počáteční nastavení&lt;/h3&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="207"/>
-        <location filename="../src/QtWindow.cpp" line="215"/>
-        <location filename="../src/QtWindow.cpp" line="239"/>
+        <location filename="../src/QtWindow.cpp" line="245"/>
+        <location filename="../src/QtWindow.cpp" line="253"/>
+        <location filename="../src/QtWindow.cpp" line="277"/>
         <source>PianoBooster MIDI File Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="216"/>
+        <location filename="../src/QtWindow.cpp" line="127"/>
+        <source>Options</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="254"/>
         <source>&quot;%1&quot; is not a MIDI File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="240"/>
+        <location filename="../src/QtWindow.cpp" line="278"/>
         <source>&quot;%1&quot; is not a valid MIDI file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="331"/>
+        <location filename="../src/QtWindow.cpp" line="363"/>
+        <source>&amp;About Piano Booster</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="364"/>
+        <source>Show the application&apos;s about box</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="366"/>
+        <source>About Qt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="373"/>
         <source>&amp;MIDI Setup ...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="333"/>
+        <location filename="../src/QtWindow.cpp" line="375"/>
         <source>Setup the MIDI input and output</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="533"/>
+        <location filename="../src/QtWindow.cpp" line="405"/>
+        <source>&amp;UI settings ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="406"/>
+        <source>UI-related settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="407"/>
+        <source>Ctrl+U</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="458"/>
+        <source>Color theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="461"/>
+        <source>Default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="462"/>
+        <source>Light</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="546"/>
+        <source>UI settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="634"/>
         <source>&lt;p&gt;PianoBooster now includes a built-in sound generator called FluidSynth which requires a General MIDI (GM) SoundFont. Use the ‘Setup/MIDI Setup’ menu option and then the load button on the FluidSynth tab to install the SoundFont.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="540"/>
+        <location filename="../src/QtWindow.cpp" line="641"/>
         <source>&lt;p&gt;First use the &lt;i&gt;Setup/MIDI Setup&lt;/i&gt; menu and in the dialog box select the MIDI input and MIDI output interfaces that match your hardware. </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="542"/>
+        <location filename="../src/QtWindow.cpp" line="643"/>
         <source>Next use &lt;i&gt;File/Open&lt;/i&gt; to open the MIDI file &quot;.mid&quot; or a karaoke &quot;.kar&quot; file. Now select whether you want to just &lt;i&gt;listen&lt;/i&gt; to the music or &lt;i&gt;play along&lt;/i&gt; on the piano keyboard by setting the &lt;i&gt;skill&lt;/i&gt; level on the side panel. Finally when you are ready click the &lt;i&gt;play icon&lt;/i&gt; (or press the &lt;i&gt;space bar&lt;/i&gt;) to roll the music.</source>
         <translation>Dále použijte &lt;i&gt;Soubor/Otevřít&lt;/i&gt; pro otevření MIDI souborů s příponou &quot;.mid&quot; nebo karaoke souborů s příponou &quot;.kar&quot;. Poté si vyberte, jestli chcete hudbu jen &lt;i&gt;poslouchat&lt;/i&gt; nebo &lt;i&gt;hrát pospolu&lt;/i&gt; na vašich klávesách. Je také možné v postranním panelu nastavit &lt;i&gt;úrovně&lt;/i&gt; obtížnosti. Až budete připraveni, ke spuštění hudby klepněte na tlačítko pro &lt;i&gt;přehrávání&lt;/i&gt; (nebo zmáčkněte &lt;i&gt;mezerník&lt;/i&gt;).</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="546"/>
+        <location filename="../src/QtWindow.cpp" line="647"/>
         <source>&lt;h3&gt;Hints on Playing the Piano&lt;/h3&gt;&lt;p&gt;For hints on how to play the piano see: </source>
         <translation>&lt;h3&gt;Rady, jak hrát na klavír&lt;/h3&gt;&lt;p&gt;Pro rady, jak hrát na klavír, se podívejte na: </translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="548"/>
+        <location filename="../src/QtWindow.cpp" line="649"/>
         <source>Piano Hints</source>
         <translation>Rady pro hru na klavír</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="549"/>
+        <location filename="../src/QtWindow.cpp" line="650"/>
         <source>&lt;h3&gt;More Information&lt;/h3&gt;&lt;p&gt;For more help please visit the PianoBooster </source>
         <translation>&lt;h3&gt;Více informací&lt;/h3&gt;&lt;p&gt;Pro více informací, prosím, navštivte </translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="551"/>
+        <location filename="../src/QtWindow.cpp" line="652"/>
         <source>website</source>
         <translation>webovou stránku PianoBoosteru nebo</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="552"/>
+        <location filename="../src/QtWindow.cpp" line="653"/>
         <source>the PianoBooster</source>
         <translation>často kladené otázky ohledně PianoBoosteru</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="552"/>
+        <location filename="../src/QtWindow.cpp" line="653"/>
         <source>FAQ</source>
         <translation>Často kladené dotazy</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="553"/>
+        <location filename="../src/QtWindow.cpp" line="654"/>
         <source>and the</source>
         <translation>a</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="553"/>
+        <location filename="../src/QtWindow.cpp" line="654"/>
         <source>user forum</source>
         <translation>uživatelské fórum</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="563"/>
+        <location filename="../src/QtWindow.cpp" line="666"/>
         <source>About Piano Booster</source>
         <translation>O programu Piano Booster</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="565"/>
+        <location filename="../src/QtWindow.cpp" line="669"/>
         <source>&lt;b&gt;PianoBooster - Version %1&lt;/b&gt; &lt;br&gt;&lt;br&gt;</source>
         <translation>&lt;b&gt;PianoBooster - verze %1&lt;/b&gt; &lt;br&gt;&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="566"/>
+        <location filename="../src/QtWindow.cpp" line="670"/>
         <source>&lt;b&gt;Boost&lt;/b&gt; your &lt;b&gt;Piano&lt;/b&gt; playing skills!&lt;br&gt;&lt;br&gt;</source>
         <translation>&lt;b&gt;Pozvedněte&lt;/b&gt; své &lt;b&gt;dovednosti hry na klavír&lt;/b&gt;!&lt;br&gt;&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="568"/>
+        <location filename="../src/QtWindow.cpp" line="672"/>
         <source>Copyright(c) L. J. Barman, 2008-2020; All rights reserved.&lt;br&gt;</source>
         <translation>Kopírovací právo (c) L. J. Barman, 2008-2020; Všechna práva vyhrazena.&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="569"/>
+        <location filename="../src/QtWindow.cpp" line="673"/>
         <source>Copyright(c) Fabien Givors, 2018-2019; All rights reserved.&lt;br&gt;</source>
         <translation>Kopírovací právo (c) Fabien Givors, 2018-2019; Všechna práva vyhrazena.&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="571"/>
+        <location filename="../src/QtWindow.cpp" line="674"/>
+        <source>Copyright(c) Marius Kittler, 2021-2026; All rights reserved.&lt;br&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="676"/>
         <source>This program is made available under the terms of the GNU General Public License version 3 as published by the Free Software Foundation.&lt;br&gt;&lt;br&gt;</source>
         <translation>Tento program je dostupný za podmínek GNU General Public License verze 3, jak jsou zveřejněny Free Software Foundation.&lt;br&gt;&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="577"/>
+        <location filename="../src/QtWindow.cpp" line="681"/>
         <source>This program also contains RtMIDI: realtime MIDI i/o C++ classes&lt;br&gt;</source>
         <translation>Tento program také obsahuje RtMIDI: třídy MIDI i/o C++ ve skutečném čase&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="578"/>
+        <location filename="../src/QtWindow.cpp" line="682"/>
+        <source>Copyright (c) 2003-2023 Gary P. Scavone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="685"/>
+        <source>Fallback icons from &lt;a href=&quot;https://invent.kde.org/frameworks/breeze-icons&quot;&gt;KDE/Breeze&lt;/a&gt; project (copyright © 2014 Uri Herrera &lt;uri_herrera@nitrux.in&gt; and others, see the according %1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Copyright(c) Gary P. Scavone, 2003-2019; All rights reserved.</source>
-        <translation>Kopírovací právo (c) Gary P. Scavone, 2003-2019; Všechna práva vyhrazena.</translation>
+        <translation type="vanished">Kopírovací právo (c) Gary P. Scavone, 2003-2019; Všechna práva vyhrazena.</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="587"/>
         <source>space</source>
-        <translation>mezerník</translation>
+        <translation type="vanished">mezerník</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="600"/>
+        <location filename="../src/QtWindow.cpp" line="705"/>
         <source>PC Keyboard ShortCuts</source>
         <translation>Klávesové zkratky</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="602"/>
+        <location filename="../src/QtWindow.cpp" line="707"/>
         <source>&lt;h2&gt;&lt;center&gt;Keyboard shortcuts&lt;/center&gt;&lt;/h2&gt;&lt;p&gt;The following PC keyboard shortcuts have been defined.&lt;/p&gt;&lt;center&gt;&lt;table  border=&apos;1&apos; cellspacing=&apos;0&apos; cellpadding=&apos;4&apos; &gt;</source>
         <translation>&lt;h2&gt;&lt;center&gt;Klávesové zkratky&lt;/center&gt;&lt;/h2&gt;&lt;p&gt;Byly stanoveny následující klávesové zkratky.&lt;/p&gt;&lt;center&gt;&lt;table  border=&apos;1&apos; cellspacing=&apos;0&apos; cellpadding=&apos;4&apos; &gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="608"/>
+        <location filename="../src/QtWindow.cpp" line="713"/>
         <source>&lt;tr&gt;&lt;th&gt;Action&lt;/th&gt;&lt;th&gt;Key&lt;/th&gt;&lt;/tr&gt;</source>
         <translation>&lt;tr&gt;&lt;th&gt;Činnost&lt;/th&gt;&lt;th&gt;Klávesa&lt;/th&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="614"/>
+        <location filename="../src/QtWindow.cpp" line="719"/>
         <source>Choose the right hand</source>
         <translation>Vybrat pravou ruku</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="615"/>
+        <location filename="../src/QtWindow.cpp" line="720"/>
         <source>Choose both hands</source>
         <translation>Vybrat obě ruce</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="616"/>
+        <location filename="../src/QtWindow.cpp" line="721"/>
         <source>Choose the left Hand</source>
         <translation>Vybrat levou ruku</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="617"/>
+        <location filename="../src/QtWindow.cpp" line="722"/>
         <source>Play from start toggle</source>
         <translation>Přepnutí pro Přehrát od začátku</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="618"/>
+        <location filename="../src/QtWindow.cpp" line="723"/>
         <source>Play Pause Toggle</source>
         <translation>Přepnutí pro Přehrát/Pozastavit</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="619"/>
-        <location filename="../src/QtWindow.cpp" line="620"/>
+        <location filename="../src/QtWindow.cpp" line="724"/>
+        <location filename="../src/QtWindow.cpp" line="725"/>
         <source>Increase the speed by 5%</source>
         <translation>Zvýšit rychlost o 5 %</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="621"/>
+        <location filename="../src/QtWindow.cpp" line="726"/>
         <source>Change to the Next Song</source>
         <translation>Změnit na další píseň</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="622"/>
+        <location filename="../src/QtWindow.cpp" line="727"/>
         <source>Change to the Previous Song</source>
         <translation>Změnit na předchozí píseň</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="623"/>
+        <location filename="../src/QtWindow.cpp" line="728"/>
         <source>Change to the Next Book</source>
         <translation>Změnit na další knihu</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="624"/>
+        <location filename="../src/QtWindow.cpp" line="729"/>
         <source>Change to the Previous Book</source>
         <translation>Změnit na předchozí knihu</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="626"/>
+        <location filename="../src/QtWindow.cpp" line="731"/>
         <source>&lt;tr&gt;&lt;td&gt;Fake Piano keys&lt;/td&gt;&lt;td&gt;X is middle C&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt; &lt;/center&gt;&lt;br&gt;</source>
         <translation>&lt;tr&gt;&lt;td&gt;Nepravé klávesy klavíru&lt;/td&gt;&lt;td&gt;X je jednočárkované C&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt; &lt;/center&gt;&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="648"/>
+        <location filename="../src/QtWindow.cpp" line="747"/>
         <source>Open MIDI File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="649"/>
+        <location filename="../src/QtWindow.cpp" line="748"/>
         <source>MIDI Files</source>
         <translation type="unfinished"></translation>
     </message>

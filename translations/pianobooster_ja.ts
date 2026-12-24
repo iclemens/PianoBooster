@@ -12,37 +12,37 @@
 <context>
     <name>CDraw</name>
     <message>
-        <location filename="../src/Draw.cpp" line="307"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>C</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="308"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>D</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="309"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>E</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="310"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>F</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="311"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>G</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="312"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>A</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Draw.cpp" line="313"/>
+        <location filename="../src/Draw.cpp" line="358"/>
         <source>B</source>
         <translation type="unfinished"></translation>
     </message>
@@ -50,17 +50,17 @@
 <context>
     <name>CGLView</name>
     <message>
-        <location filename="../src/GlView.cpp" line="229"/>
+        <location filename="../src/GlView.cpp" line="259"/>
         <source>Accuracy:</source>
         <translation>正確性:</translation>
     </message>
     <message>
-        <location filename="../src/GlView.cpp" line="241"/>
+        <location filename="../src/GlView.cpp" line="271"/>
         <source>Song:</source>
         <translation>歌曲:</translation>
     </message>
     <message>
-        <location filename="../src/GlView.cpp" line="264"/>
+        <location filename="../src/GlView.cpp" line="291"/>
         <source>Bar:</source>
         <translation>小節:</translation>
     </message>
@@ -68,17 +68,17 @@
 <context>
     <name>CSettings</name>
     <message>
-        <location filename="../src/Settings.cpp" line="391"/>
+        <location filename="../src/Settings.cpp" line="395"/>
         <source>space</source>
         <translation>スペース</translation>
     </message>
     <message>
-        <location filename="../src/Settings.cpp" line="532"/>
+        <location filename="../src/Settings.cpp" line="527"/>
         <source>ERROR NO SOUND: To fix this use menu Setup/MIDI Setup ...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Settings.cpp" line="534"/>
+        <location filename="../src/Settings.cpp" line="529"/>
         <source>ERROR NO MIDI FILE: To fix this use menu File/Open ...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -86,647 +86,647 @@
 <context>
     <name>CTrackList</name>
     <message>
-        <location filename="../src/TrackList.cpp" line="406"/>
+        <location filename="../src/TrackList.cpp" line="404"/>
         <source>(None)</source>
         <translation>(なし)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="407"/>
+        <location filename="../src/TrackList.cpp" line="405"/>
         <source>Grand Piano</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="408"/>
+        <location filename="../src/TrackList.cpp" line="406"/>
         <source>Bright Piano</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="409"/>
+        <location filename="../src/TrackList.cpp" line="407"/>
         <source>Electric Grand</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="410"/>
+        <location filename="../src/TrackList.cpp" line="408"/>
         <source>Honky-tonk Piano</source>
         <translation>ホンキートンクピアノ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="411"/>
+        <location filename="../src/TrackList.cpp" line="409"/>
         <source>Electric Piano 1</source>
         <translation>エレクトリックピアノ1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="412"/>
+        <location filename="../src/TrackList.cpp" line="410"/>
         <source>Electric Piano 2</source>
         <translation>エレクトリックピアノ2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="413"/>
+        <location filename="../src/TrackList.cpp" line="411"/>
         <source>Harpsichord</source>
         <translation>ハープシコード</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="414"/>
+        <location filename="../src/TrackList.cpp" line="412"/>
         <source>Clavi</source>
         <translation>クラビネット</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="415"/>
+        <location filename="../src/TrackList.cpp" line="413"/>
         <source>Celesta</source>
         <translation>チェレスタ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="416"/>
+        <location filename="../src/TrackList.cpp" line="414"/>
         <source>Glockenspiel</source>
         <translation>グロッケンシュピール</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="417"/>
+        <location filename="../src/TrackList.cpp" line="415"/>
         <source>Music Box</source>
         <translation>オルゴール</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="418"/>
+        <location filename="../src/TrackList.cpp" line="416"/>
         <source>Vibraphone</source>
         <translation>ビフラフォン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="419"/>
+        <location filename="../src/TrackList.cpp" line="417"/>
         <source>Marimba</source>
         <translation>マリンバ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="420"/>
+        <location filename="../src/TrackList.cpp" line="418"/>
         <source>Xylophone</source>
         <translation>シロフォン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="421"/>
+        <location filename="../src/TrackList.cpp" line="419"/>
         <source>Tubular Bells</source>
         <translation>チューブラベル</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="422"/>
+        <location filename="../src/TrackList.cpp" line="420"/>
         <source>Dulcimer</source>
         <translation>(ハンマー)ダルシマー</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="423"/>
+        <location filename="../src/TrackList.cpp" line="421"/>
         <source>Drawbar Organ</source>
         <translation>ドローバーオルガン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="424"/>
+        <location filename="../src/TrackList.cpp" line="422"/>
         <source>Percussive Organ</source>
         <translation>パーカッシブオルガン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="425"/>
+        <location filename="../src/TrackList.cpp" line="423"/>
         <source>Rock Organ</source>
         <translation>ロックオルガン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="426"/>
+        <location filename="../src/TrackList.cpp" line="424"/>
         <source>Church Organ</source>
         <translation>チャーチオルガン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="427"/>
+        <location filename="../src/TrackList.cpp" line="425"/>
         <source>Reed Organ</source>
         <translation>リードオルガン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="428"/>
+        <location filename="../src/TrackList.cpp" line="426"/>
         <source>Accordion</source>
         <translation>アコーディオン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="429"/>
+        <location filename="../src/TrackList.cpp" line="427"/>
         <source>Harmonica</source>
         <translation>ハーモニカ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="430"/>
+        <location filename="../src/TrackList.cpp" line="428"/>
         <source>Tango Accordion</source>
         <translation>タンゴアコーディオン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="431"/>
+        <location filename="../src/TrackList.cpp" line="429"/>
         <source>Acoustic Guitar (nylon)</source>
         <translation>アコースティックギター(ナイロン弦)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="432"/>
+        <location filename="../src/TrackList.cpp" line="430"/>
         <source>Acoustic Guitar (steel)</source>
         <translation>アコースティックギター(スチール弦)</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="433"/>
+        <location filename="../src/TrackList.cpp" line="431"/>
         <source>Electric Guitar (jazz)</source>
         <translation>ジャズギター</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="434"/>
+        <location filename="../src/TrackList.cpp" line="432"/>
         <source>Electric Guitar (clean)</source>
         <translation>クリーンギター</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="435"/>
+        <location filename="../src/TrackList.cpp" line="433"/>
         <source>Electric Guitar (muted)</source>
         <translation>ミュートギター</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="436"/>
+        <location filename="../src/TrackList.cpp" line="434"/>
         <source>Overdriven Guitar</source>
         <translation>オーバードライブギター</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="437"/>
+        <location filename="../src/TrackList.cpp" line="435"/>
         <source>Distortion Guitar</source>
         <translation>ディストーションギター</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="438"/>
+        <location filename="../src/TrackList.cpp" line="436"/>
         <source>Guitar harmonics</source>
         <translation>ギターハーモニクス</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="439"/>
+        <location filename="../src/TrackList.cpp" line="437"/>
         <source>Acoustic Bass</source>
         <translation>アコースティックベース</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="440"/>
+        <location filename="../src/TrackList.cpp" line="438"/>
         <source>Electric Bass (finger)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="441"/>
+        <location filename="../src/TrackList.cpp" line="439"/>
         <source>Electric Bass (pick)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="442"/>
+        <location filename="../src/TrackList.cpp" line="440"/>
         <source>Fretless Bass</source>
         <translation>フレットレスベース</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="443"/>
+        <location filename="../src/TrackList.cpp" line="441"/>
         <source>Slap Bass 1</source>
         <translation>スラップベース1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="444"/>
+        <location filename="../src/TrackList.cpp" line="442"/>
         <source>Slap Bass 2</source>
         <translation>スラップベース2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="445"/>
+        <location filename="../src/TrackList.cpp" line="443"/>
         <source>Synth Bass 1</source>
         <translation>シンセベース1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="446"/>
+        <location filename="../src/TrackList.cpp" line="444"/>
         <source>Synth Bass 2</source>
         <translation>シンセベース2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="447"/>
+        <location filename="../src/TrackList.cpp" line="445"/>
         <source>Violin</source>
         <translation>バイオリン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="448"/>
+        <location filename="../src/TrackList.cpp" line="446"/>
         <source>Viola</source>
         <translation>ビオラ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="449"/>
+        <location filename="../src/TrackList.cpp" line="447"/>
         <source>Cello</source>
         <translation>チェロ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="450"/>
+        <location filename="../src/TrackList.cpp" line="448"/>
         <source>Contrabass</source>
         <translation>コントラバス</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="451"/>
+        <location filename="../src/TrackList.cpp" line="449"/>
         <source>Tremolo Strings</source>
         <translation>トレモロ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="452"/>
+        <location filename="../src/TrackList.cpp" line="450"/>
         <source>Pizzicato Strings</source>
         <translation>ピチカート</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="453"/>
+        <location filename="../src/TrackList.cpp" line="451"/>
         <source>Orchestral Harp</source>
         <translation>ハープ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="454"/>
+        <location filename="../src/TrackList.cpp" line="452"/>
         <source>Timpani</source>
         <translation>ティンパニ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="455"/>
+        <location filename="../src/TrackList.cpp" line="453"/>
         <source>String Ensemble 1</source>
         <translation>ストリングアンサンブル1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="456"/>
+        <location filename="../src/TrackList.cpp" line="454"/>
         <source>String Ensemble 2</source>
         <translation>ストリングアンサンブル2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="457"/>
+        <location filename="../src/TrackList.cpp" line="455"/>
         <source>SynthStrings 1</source>
         <translation>シンセストリングス1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="458"/>
+        <location filename="../src/TrackList.cpp" line="456"/>
         <source>SynthStrings 2</source>
         <translation>シンセストリングス2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="459"/>
+        <location filename="../src/TrackList.cpp" line="457"/>
         <source>Choir Aahs</source>
         <translation>&quot;あー&quot;と言う声</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="460"/>
+        <location filename="../src/TrackList.cpp" line="458"/>
         <source>Voice Oohs</source>
         <translation>&quot;おー&quot;という声</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="461"/>
+        <location filename="../src/TrackList.cpp" line="459"/>
         <source>Synth Voice</source>
         <translation>シンセヴォイス</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="462"/>
+        <location filename="../src/TrackList.cpp" line="460"/>
         <source>Orchestra Hit</source>
         <translation>オーケストラピット</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="463"/>
+        <location filename="../src/TrackList.cpp" line="461"/>
         <source>Trumpet</source>
         <translation>トランペット</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="464"/>
+        <location filename="../src/TrackList.cpp" line="462"/>
         <source>Trombone</source>
         <translation>トロンボーン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="465"/>
+        <location filename="../src/TrackList.cpp" line="463"/>
         <source>Tuba</source>
         <translation>チューバ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="466"/>
+        <location filename="../src/TrackList.cpp" line="464"/>
         <source>Muted Trumpet</source>
         <translation>ミュートトランペット</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="467"/>
+        <location filename="../src/TrackList.cpp" line="465"/>
         <source>French Horn</source>
         <translation>フレンチホルン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="468"/>
+        <location filename="../src/TrackList.cpp" line="466"/>
         <source>Brass Section</source>
         <translation>ブラスセクション</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="469"/>
+        <location filename="../src/TrackList.cpp" line="467"/>
         <source>SynthBrass 1</source>
         <translation>シンセブラス1</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="470"/>
+        <location filename="../src/TrackList.cpp" line="468"/>
         <source>SynthBrass 2</source>
         <translation>シンセブラス2</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="471"/>
+        <location filename="../src/TrackList.cpp" line="469"/>
         <source>Soprano Sax</source>
         <translation>ソプラノサキソフォン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="472"/>
+        <location filename="../src/TrackList.cpp" line="470"/>
         <source>Alto Sax</source>
         <translation>アルトサキソフォン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="473"/>
+        <location filename="../src/TrackList.cpp" line="471"/>
         <source>Tenor Sax</source>
         <translation>テノールサキソフォン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="474"/>
+        <location filename="../src/TrackList.cpp" line="472"/>
         <source>Baritone Sax</source>
         <translation>バリトンサキソフォン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="475"/>
+        <location filename="../src/TrackList.cpp" line="473"/>
         <source>Oboe</source>
         <translation>オーボエ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="476"/>
+        <location filename="../src/TrackList.cpp" line="474"/>
         <source>English Horn</source>
         <translation>イングリッシュホルン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="477"/>
+        <location filename="../src/TrackList.cpp" line="475"/>
         <source>Bassoon</source>
         <translation>バスーン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="478"/>
+        <location filename="../src/TrackList.cpp" line="476"/>
         <source>Clarinet</source>
         <translation>クラリネット</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="479"/>
+        <location filename="../src/TrackList.cpp" line="477"/>
         <source>Piccolo</source>
         <translation>ピッコロ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="480"/>
+        <location filename="../src/TrackList.cpp" line="478"/>
         <source>Flute</source>
         <translation>フルート</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="481"/>
+        <location filename="../src/TrackList.cpp" line="479"/>
         <source>Recorder</source>
         <translation>リコーダー</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="482"/>
+        <location filename="../src/TrackList.cpp" line="480"/>
         <source>Pan Flute</source>
         <translation>パンパイプ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="483"/>
+        <location filename="../src/TrackList.cpp" line="481"/>
         <source>Blown Bottle</source>
         <translation>茶瓶</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="484"/>
+        <location filename="../src/TrackList.cpp" line="482"/>
         <source>Shakuhachi</source>
         <translation>尺八</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="485"/>
+        <location filename="../src/TrackList.cpp" line="483"/>
         <source>Whistle</source>
         <translation>口笛</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="486"/>
+        <location filename="../src/TrackList.cpp" line="484"/>
         <source>Ocarina</source>
         <translation>オカリナ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="487"/>
+        <location filename="../src/TrackList.cpp" line="485"/>
         <source>Lead 1 (square)</source>
         <translation>矩形波</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="488"/>
+        <location filename="../src/TrackList.cpp" line="486"/>
         <source>Lead 2 (sawtooth)</source>
         <translation>鋸波</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="489"/>
+        <location filename="../src/TrackList.cpp" line="487"/>
         <source>Lead 3 (calliope)</source>
         <translation>カリオペ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="490"/>
+        <location filename="../src/TrackList.cpp" line="488"/>
         <source>Lead 4 (chiff)</source>
         <translation>チフ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="491"/>
+        <location filename="../src/TrackList.cpp" line="489"/>
         <source>Lead 5 (charang)</source>
         <translation>チャラング</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="492"/>
+        <location filename="../src/TrackList.cpp" line="490"/>
         <source>Lead 6 (voice)</source>
         <translation>声</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="493"/>
+        <location filename="../src/TrackList.cpp" line="491"/>
         <source>Lead 7 (fifths)</source>
         <translation>フィフスズ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="494"/>
+        <location filename="../src/TrackList.cpp" line="492"/>
         <source>Lead 8 (bass + lead)</source>
         <translation>バス+リード</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="495"/>
+        <location filename="../src/TrackList.cpp" line="493"/>
         <source>Pad 1 (new age)</source>
         <translation>ファンタジア</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="496"/>
+        <location filename="../src/TrackList.cpp" line="494"/>
         <source>Pad 2 (warm)</source>
         <translation>ウォーム</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="497"/>
+        <location filename="../src/TrackList.cpp" line="495"/>
         <source>Pad 3 (polysynth)</source>
         <translation>ポリシンセ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="498"/>
+        <location filename="../src/TrackList.cpp" line="496"/>
         <source>Pad 4 (choir)</source>
         <translation>クワイア</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="499"/>
+        <location filename="../src/TrackList.cpp" line="497"/>
         <source>Pad 5 (bowed)</source>
         <translation>ボウ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="500"/>
+        <location filename="../src/TrackList.cpp" line="498"/>
         <source>Pad 6 (metallic)</source>
         <translation>メタリック</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="501"/>
+        <location filename="../src/TrackList.cpp" line="499"/>
         <source>Pad 7 (halo)</source>
         <translation>ハロー</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="502"/>
+        <location filename="../src/TrackList.cpp" line="500"/>
         <source>Pad 8 (sweep)</source>
         <translation>スイープ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="503"/>
+        <location filename="../src/TrackList.cpp" line="501"/>
         <source>FX 1 (rain)</source>
         <translation>雨</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="504"/>
+        <location filename="../src/TrackList.cpp" line="502"/>
         <source>FX 2 (soundtrack)</source>
         <translation>サウンドトラック</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="505"/>
+        <location filename="../src/TrackList.cpp" line="503"/>
         <source>FX 3 (crystal)</source>
         <translation>クリスタル</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="506"/>
+        <location filename="../src/TrackList.cpp" line="504"/>
         <source>FX 4 (atmosphere)</source>
         <translation>アトモスフィア</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="507"/>
+        <location filename="../src/TrackList.cpp" line="505"/>
         <source>FX 5 (brightness)</source>
         <translation>ブライトネス</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="508"/>
+        <location filename="../src/TrackList.cpp" line="506"/>
         <source>FX 6 (goblins)</source>
         <translation>ゴブリン</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="509"/>
+        <location filename="../src/TrackList.cpp" line="507"/>
         <source>FX 7 (echoes)</source>
         <translation>エコー</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="510"/>
+        <location filename="../src/TrackList.cpp" line="508"/>
         <source>FX 8 (sci-fi)</source>
         <translation>サイファイ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="511"/>
+        <location filename="../src/TrackList.cpp" line="509"/>
         <source>Sitar</source>
         <translation>シタール</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="512"/>
+        <location filename="../src/TrackList.cpp" line="510"/>
         <source>Banjo</source>
         <translation>バンジョー</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="513"/>
+        <location filename="../src/TrackList.cpp" line="511"/>
         <source>Shamisen</source>
         <translation>三味線</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="514"/>
+        <location filename="../src/TrackList.cpp" line="512"/>
         <source>Koto</source>
         <translation>箏</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="515"/>
+        <location filename="../src/TrackList.cpp" line="513"/>
         <source>Kalimba</source>
         <translation>カリンバ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="516"/>
+        <location filename="../src/TrackList.cpp" line="514"/>
         <source>Bag pipe</source>
         <translation>バグパイプ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="517"/>
+        <location filename="../src/TrackList.cpp" line="515"/>
         <source>Fiddle</source>
         <translation>フィドル</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="518"/>
+        <location filename="../src/TrackList.cpp" line="516"/>
         <source>Shanai</source>
         <translation>シャハナーイ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="519"/>
+        <location filename="../src/TrackList.cpp" line="517"/>
         <source>Tinkle Bell</source>
         <translation>ティングルベル</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="520"/>
+        <location filename="../src/TrackList.cpp" line="518"/>
         <source>Agogo</source>
         <translation>アゴゴ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="521"/>
+        <location filename="../src/TrackList.cpp" line="519"/>
         <source>Steel Drums</source>
         <translation>スチールドラム</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="522"/>
+        <location filename="../src/TrackList.cpp" line="520"/>
         <source>Woodblock</source>
         <translation>ウッドブロック</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="523"/>
+        <location filename="../src/TrackList.cpp" line="521"/>
         <source>Taiko Drum</source>
         <translation>太鼓</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="524"/>
+        <location filename="../src/TrackList.cpp" line="522"/>
         <source>Melodic Tom</source>
         <translation>メロディックタム</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="525"/>
+        <location filename="../src/TrackList.cpp" line="523"/>
         <source>Synth Drum</source>
         <translation>シンセドラム</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="526"/>
+        <location filename="../src/TrackList.cpp" line="524"/>
         <source>Reverse Cymbal</source>
         <translation>逆シンバル</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="527"/>
+        <location filename="../src/TrackList.cpp" line="525"/>
         <source>Guitar Fret Noise</source>
         <translation>ギターフレットノイズ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="528"/>
+        <location filename="../src/TrackList.cpp" line="526"/>
         <source>Breath Noise</source>
         <translation>ブレスノイズ</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="529"/>
+        <location filename="../src/TrackList.cpp" line="527"/>
         <source>Seashore</source>
         <translation>海岸</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="530"/>
+        <location filename="../src/TrackList.cpp" line="528"/>
         <source>Bird Tweet</source>
         <translation>鳥のさえずり</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="531"/>
+        <location filename="../src/TrackList.cpp" line="529"/>
         <source>Telephone Ring</source>
         <translation>電話の着信音</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="532"/>
+        <location filename="../src/TrackList.cpp" line="530"/>
         <source>Helicopter</source>
         <translation>ヘリコプター</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="533"/>
+        <location filename="../src/TrackList.cpp" line="531"/>
         <source>Applause</source>
         <translation>拍手</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="534"/>
+        <location filename="../src/TrackList.cpp" line="532"/>
         <source>Gunshot</source>
         <translation>銃声</translation>
     </message>
@@ -957,80 +957,80 @@
 <context>
     <name>GuiMidiSetupDialog</name>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="117"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="121"/>
         <source>None (PC Keyboard)</source>
         <translation>なし (PCキーボード)</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="130"/>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="148"/>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="212"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="134"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="152"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="219"/>
         <source>None</source>
         <translation>なし</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="153"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="157"/>
         <source>Note: the Microsoft GS Wavetable Synth introduces an unwanted delay!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="49"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="50"/>
         <source>MIDI Setup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="144"/>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="151"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="148"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="155"/>
         <source>The use of MIDI Through is not recommended!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="146"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="150"/>
         <source>MIDI Input Device:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="149"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="153"/>
         <source>No Sound Output Device selected; Choose a MIDI Output Device</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="156"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="160"/>
         <source>MIDI Output Device:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="158"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="162"/>
         <source>%1 mSec</source>
         <translation>%1 ミリ秒</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="176"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="183"/>
         <source>Enter a value for the latency fix in milliseconds</source>
         <translation>遅延の補正値をミリ秒で入力します</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="177"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="184"/>
         <source>The latency fix works by running the music ahead of what you&lt;br&gt;are playing to counteract the delay within the sound generator.&lt;br&gt;&lt;br&gt;You will need a piano &lt;b&gt;with speakers&lt;/b&gt; that are &lt;b&gt;turned up&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Enter the time in milliseconds for the delay (1000 mSec = 1 sec)&lt;br&gt;(For the Microsoft GS Wavetable SW Synth try a value of 150)&lt;br&gt;If you are not sure enter a value of zero.</source>
         <translation>遅延補正は、あなたの演奏より早く音楽を流すことで&lt;br&gt;サウンド出力の遅延を打ち消します。&lt;br&gt;&lt;br&gt;ピアノは&lt;b&gt;スピーカー付&lt;/b&gt;で&lt;b&gt;調律済み&lt;/b&gt;のものをご用意ください。&lt;br&gt;&lt;br&gt;ミリ秒単位で数値を入力してください。(1000ミリ秒 = 1秒)&lt;br&gt;(Microsoft GS Wavetable SW Synthでは150で試してみてください)&lt;br&gt;よくわからない場合はゼロを入れてください。</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="296"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="303"/>
         <source>Open SoundFont File for fluidsynth</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="297"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="304"/>
         <source>SoundFont Files (*.sf2 *.sf3)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="142"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="146"/>
         <source>If you don&apos;t have a MIDI keyboard you can use the PC keyboard; &apos;X&apos; is middle C.</source>
         <translation>MIDIキーボードがない場合、パソコンのキーボードも使えます。&apos;x&apos;がミドルCです。</translation>
     </message>
     <message>
-        <location filename="../src/GuiMidiSetupDialog.cpp" line="154"/>
+        <location filename="../src/GuiMidiSetupDialog.cpp" line="158"/>
         <source>(Try a latency fix of 150msc)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1038,202 +1038,242 @@
 <context>
     <name>GuiPreferencesDialog</name>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="20"/>
         <source>Dialog</source>
-        <translation>ダイアログ</translation>
+        <translation type="vanished">ダイアログ</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="26"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="21"/>
         <source>Score Settings</source>
         <translation>スコア設定</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="96"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="101"/>
         <source>Timing Markers</source>
         <translation>タイミングマーカー</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="57"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="134"/>
         <source>Follow stop point:</source>
         <translation>停止ポイントで止まる:</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="103"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="32"/>
         <source>Show Note Names</source>
         <translation>音調を表示</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="37"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="141"/>
         <source>Courtesy Accidentals</source>
         <translation>親切臨時記号</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="136"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="52"/>
         <source>Follow Through Errors</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="143"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="59"/>
         <source>Show color coded notes on the score</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="146"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="62"/>
         <source>Color Coded Notes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../src/GuiPreferencesDialog.ui" line="178"/>
+        <source>Show note length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../src/GuiPreferencesDialog.ui" line="171"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="185"/>
+        <source>(experimental)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.ui" line="161"/>
+        <source>Shows the lyrics of karaoke MIDI files between the staves</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.ui" line="164"/>
+        <source>Show lyrics</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.ui" line="197"/>
         <source>Music Course</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="182"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="208"/>
         <source>Show Tutor Help Pages</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="194"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="220"/>
         <source>Language</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.ui" line="202"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="228"/>
         <source>Language:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.cpp" line="42"/>
+        <location filename="../src/GuiPreferencesDialog.ui" line="12"/>
         <source>Preferences</source>
         <translation>オプション設定</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.cpp" line="43"/>
         <source>Automatic (Recommended)</source>
-        <translation>自動（推奨）</translation>
+        <translation type="vanished">自動（推奨）</translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.cpp" line="44"/>
+        <source>After the Beat</source>
+        <translation type="vanished">遅れぎみ</translation>
+    </message>
+</context>
+<context>
+    <name>GuiPreferencesOptionPage</name>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.cpp" line="74"/>
+        <source>System Language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.cpp" line="181"/>
+        <source>Automatic (Recommended)</source>
+        <translation type="unfinished">自動（推奨）</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiPreferencesDialog.cpp" line="182"/>
         <source>On the Beat</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiPreferencesDialog.cpp" line="45"/>
+        <location filename="../src/GuiPreferencesDialog.cpp" line="183"/>
         <source>After the Beat</source>
-        <translation>遅れぎみ</translation>
-    </message>
-    <message>
-        <location filename="../src/GuiPreferencesDialog.cpp" line="83"/>
-        <source>System Language</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">遅れぎみ</translation>
     </message>
 </context>
 <context>
     <name>GuiSidePanel</name>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="20"/>
         <source>Form</source>
-        <translation>フォーム</translation>
+        <translation type="vanished">フォーム</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="40"/>
+        <location filename="../src/GuiSidePanel.ui" line="23"/>
         <source>Book:</source>
         <translation>フォルダ:</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="66"/>
+        <location filename="../src/GuiSidePanel.ui" line="49"/>
         <source>Song:</source>
         <translation>歌曲:</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="115"/>
+        <location filename="../src/GuiSidePanel.ui" line="98"/>
         <source>Skill</source>
         <translation>スキル</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="121"/>
+        <location filename="../src/GuiSidePanel.ui" line="104"/>
         <source>Listen</source>
         <translation>聴く</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="142"/>
+        <location filename="../src/GuiSidePanel.ui" line="125"/>
         <source>Play Along</source>
         <translation>一緒に弾く</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="158"/>
+        <location filename="../src/GuiSidePanel.ui" line="141"/>
         <source>Hands</source>
         <translation>手</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="166"/>
+        <location filename="../src/GuiSidePanel.ui" line="149"/>
         <source>Right</source>
         <translation>右</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="173"/>
+        <location filename="../src/GuiSidePanel.ui" line="156"/>
         <source>Both</source>
         <translation>両手</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="180"/>
+        <location filename="../src/GuiSidePanel.ui" line="163"/>
         <source>Left</source>
         <translation>左</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="195"/>
+        <location filename="../src/GuiSidePanel.ui" line="178"/>
         <source>Adjust the volume of your piano</source>
         <translation>ピアノの音量</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="88"/>
+        <location filename="../src/GuiSidePanel.ui" line="276"/>
+        <source>Right Hand Clef:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiSidePanel.ui" line="290"/>
+        <source>Left Hand Clef:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiSidePanel.ui" line="71"/>
         <source>Repeat song</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="218"/>
+        <location filename="../src/GuiSidePanel.ui" line="201"/>
         <source>Rhythm Tapping with:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="230"/>
+        <location filename="../src/GuiSidePanel.ui" line="213"/>
         <source>Parts</source>
         <translation>パート</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="270"/>
+        <location filename="../src/GuiSidePanel.ui" line="253"/>
         <source>Adjust the volume of the selected part</source>
         <translation>選択したパートの音量</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="236"/>
+        <location filename="../src/GuiSidePanel.ui" line="219"/>
         <source>Mute the currently selected part</source>
         <translation>選択されたパートをミュート</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="128"/>
+        <location filename="../src/GuiSidePanel.ui" line="111"/>
         <source>Rhythm Tap</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="135"/>
+        <location filename="../src/GuiSidePanel.ui" line="118"/>
         <source>Follow You</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.ui" line="239"/>
+        <location filename="../src/GuiSidePanel.ui" line="222"/>
         <source>Mute your part when playing</source>
         <translation>演奏パートをミュート</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.cpp" line="79"/>
-        <location filename="../src/GuiSidePanel.cpp" line="274"/>
+        <location filename="../src/GuiSidePanel.cpp" line="80"/>
+        <location filename="../src/GuiSidePanel.cpp" line="282"/>
         <source>Drums</source>
         <translation>ドラム</translation>
     </message>
     <message>
-        <location filename="../src/GuiSidePanel.cpp" line="80"/>
-        <location filename="../src/GuiSidePanel.cpp" line="275"/>
+        <location filename="../src/GuiSidePanel.cpp" line="81"/>
+        <location filename="../src/GuiSidePanel.cpp" line="283"/>
         <source>Melody</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1251,6 +1291,22 @@
         <location filename="../src/GuiSidePanel.cpp" line="103"/>
         <source>Reset Both Parts</source>
         <translation>両手のパートをリセット</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiSidePanel.cpp" line="111"/>
+        <location filename="../src/GuiSidePanel.cpp" line="113"/>
+        <location filename="../src/GuiSidePanel.cpp" line="284"/>
+        <location filename="../src/GuiSidePanel.cpp" line="286"/>
+        <source>Treble</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/GuiSidePanel.cpp" line="112"/>
+        <location filename="../src/GuiSidePanel.cpp" line="114"/>
+        <location filename="../src/GuiSidePanel.cpp" line="285"/>
+        <location filename="../src/GuiSidePanel.cpp" line="287"/>
+        <source>Bass</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1467,51 +1523,49 @@
 <context>
     <name>QMessageBox</name>
     <message>
-        <location filename="../src/MidiFile.cpp" line="88"/>
-        <location filename="../src/MidiFile.cpp" line="95"/>
+        <location filename="../src/MidiFile.cpp" line="169"/>
+        <location filename="../src/MidiFile.cpp" line="176"/>
         <source>MIDI File Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/MidiFile.cpp" line="89"/>
+        <location filename="../src/MidiFile.cpp" line="170"/>
         <source>Cannot open &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/MidiFile.cpp" line="96"/>
+        <location filename="../src/MidiFile.cpp" line="177"/>
         <source>MIDI file &quot;%1&quot; is corrupted</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtMain.cpp" line="59"/>
         <source>OpenGL support</source>
-        <translation>OpenGLサポート</translation>
+        <translation type="vanished">OpenGLサポート</translation>
     </message>
     <message>
-        <location filename="../src/QtMain.cpp" line="60"/>
         <source>This system does not support OpenGL which is needed to run Piano Booster.</source>
-        <translation>PianoBoosterに必須のOpenGLがサポートされていません。</translation>
+        <translation type="vanished">PianoBoosterに必須のOpenGLがサポートされていません。</translation>
     </message>
 </context>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/TrackList.cpp" line="319"/>
+        <location filename="../src/TrackList.cpp" line="317"/>
         <source>L</source>
         <translation>L</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="321"/>
+        <location filename="../src/TrackList.cpp" line="319"/>
         <source>R</source>
         <translation>R</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="394"/>
+        <location filename="../src/TrackList.cpp" line="392"/>
         <source>Drums</source>
         <translation>ドラム</translation>
     </message>
     <message>
-        <location filename="../src/TrackList.cpp" line="397"/>
+        <location filename="../src/TrackList.cpp" line="395"/>
         <source>Unknown</source>
         <translation>不明</translation>
     </message>
@@ -1519,437 +1573,496 @@
 <context>
     <name>QtWindow</name>
     <message>
-        <location filename="../src/QtWindow.cpp" line="59"/>
+        <location filename="../src/QtWindow.cpp" line="74"/>
         <source>Piano Booster</source>
         <translation>Piano Booster</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="208"/>
+        <location filename="../src/QtWindow.cpp" line="246"/>
         <source>Cannot open &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="313"/>
+        <location filename="../src/QtWindow.cpp" line="353"/>
         <source>&amp;Open...</source>
         <translation>開く(&amp;O)...</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="314"/>
+        <location filename="../src/QtWindow.cpp" line="354"/>
         <source>Ctrl+O</source>
         <translation>Ctrl+O</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="315"/>
+        <location filename="../src/QtWindow.cpp" line="355"/>
         <source>Open an existing file</source>
         <translation>既存ファイルを開く</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="318"/>
+        <location filename="../src/QtWindow.cpp" line="358"/>
         <source>E&amp;xit</source>
         <translation>終了(&amp;X)</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="319"/>
+        <location filename="../src/QtWindow.cpp" line="359"/>
         <source>Ctrl+Q</source>
         <translation>Ctrl+Q</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="320"/>
+        <location filename="../src/QtWindow.cpp" line="360"/>
         <source>Exit the application</source>
         <translation>アプリを閉じる</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="323"/>
         <source>&amp;About</source>
-        <translation>このソフトについて(&amp;A)</translation>
+        <translation type="vanished">このソフトについて(&amp;A)</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="324"/>
         <source>Show the application&apos;s About box</source>
-        <translation>ソフトの説明</translation>
+        <translation type="vanished">ソフトの説明</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="327"/>
+        <location filename="../src/QtWindow.cpp" line="369"/>
         <source>&amp;PC Shortcut Keys</source>
         <translation>ショートカット(&amp;P)</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="328"/>
+        <location filename="../src/QtWindow.cpp" line="370"/>
         <source>The PC Keyboard shortcut keys</source>
         <translation>ショートカットキー一覧</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="332"/>
+        <location filename="../src/QtWindow.cpp" line="374"/>
         <source>Ctrl+S</source>
         <translation>Ctrl+S</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="336"/>
+        <location filename="../src/QtWindow.cpp" line="378"/>
         <source>Piano &amp;Keyboard Setting ...</source>
         <translation>ピアノ鍵盤設定(&amp;K) 。。。</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="337"/>
+        <location filename="../src/QtWindow.cpp" line="379"/>
         <source>Ctrl+K</source>
         <translation>Ctrl+K</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="338"/>
+        <location filename="../src/QtWindow.cpp" line="380"/>
         <source>Change the piano keyboard settings</source>
         <translation>ピアノの鍵盤設定の変更</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="341"/>
+        <location filename="../src/QtWindow.cpp" line="383"/>
         <source>&amp;Fullscreen</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="342"/>
+        <location filename="../src/QtWindow.cpp" line="384"/>
         <source>Fullscreen mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="343"/>
+        <location filename="../src/QtWindow.cpp" line="385"/>
         <source>F11</source>
         <translation>F11</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="347"/>
+        <location filename="../src/QtWindow.cpp" line="389"/>
         <source>&amp;Show the Side Panel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="348"/>
+        <location filename="../src/QtWindow.cpp" line="390"/>
         <source>Show the Left Side Panel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="349"/>
+        <location filename="../src/QtWindow.cpp" line="391"/>
         <source>F12</source>
         <translation>F12</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="354"/>
+        <location filename="../src/QtWindow.cpp" line="396"/>
         <source>Show Piano &amp;Keyboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="355"/>
+        <location filename="../src/QtWindow.cpp" line="397"/>
         <source>Show Piano Keyboard Widget</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="363"/>
         <source>&amp;Preferences ...</source>
-        <translation>オプション設定(&amp;P) 。。。</translation>
+        <translation type="vanished">オプション設定(&amp;P) 。。。</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="364"/>
         <source>Settings</source>
-        <translation>設定</translation>
+        <translation type="vanished">設定</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="365"/>
         <source>Ctrl+P</source>
-        <translation>Ctrl+P</translation>
+        <translation type="vanished">Ctrl+P</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="368"/>
+        <location filename="../src/QtWindow.cpp" line="410"/>
         <source>Song &amp;Details ...</source>
         <translation>歌曲詳細(&amp;S) 。。。</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="369"/>
+        <location filename="../src/QtWindow.cpp" line="411"/>
         <source>Song Settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="370"/>
+        <location filename="../src/QtWindow.cpp" line="412"/>
         <source>Ctrl+D</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="374"/>
+        <location filename="../src/QtWindow.cpp" line="417"/>
         <source>Shift+F1</source>
         <translation>Shift+F1</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="379"/>
+        <location filename="../src/QtWindow.cpp" line="422"/>
         <source>Alt+F1</source>
         <translation>Alt+F1</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="405"/>
+        <location filename="../src/QtWindow.cpp" line="448"/>
         <source>&amp;File</source>
         <translation>ファイル(&amp;F)</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="415"/>
+        <location filename="../src/QtWindow.cpp" line="475"/>
         <source>&amp;View</source>
         <translation>表示(&amp;V)</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="421"/>
+        <location filename="../src/QtWindow.cpp" line="482"/>
         <source>&amp;Song</source>
         <translation>歌曲(&amp;S)</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="425"/>
+        <location filename="../src/QtWindow.cpp" line="486"/>
         <source>Set&amp;up</source>
         <translation>セットアップ(&amp;U)</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="431"/>
-        <location filename="../src/QtWindow.cpp" line="435"/>
+        <location filename="../src/QtWindow.cpp" line="494"/>
+        <location filename="../src/QtWindow.cpp" line="498"/>
         <source>&amp;Help</source>
         <translation>ヘルプ(&amp;H)</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="436"/>
-        <location filename="../src/QtWindow.cpp" line="526"/>
+        <location filename="../src/QtWindow.cpp" line="499"/>
+        <location filename="../src/QtWindow.cpp" line="627"/>
         <source>Piano Booster Help</source>
         <translation>Piano Boosterヘルプ</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="440"/>
+        <location filename="../src/QtWindow.cpp" line="504"/>
         <source>&amp;Website</source>
         <translation>ウェブサイト(&amp;W)</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="441"/>
+        <location filename="../src/QtWindow.cpp" line="505"/>
         <source>Piano Booster Website</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="477"/>
+        <location filename="../src/QtWindow.cpp" line="578"/>
         <source>&amp;%1 %2</source>
         <translation>&amp;%1 %2</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="528"/>
+        <location filename="../src/QtWindow.cpp" line="629"/>
         <source>&lt;h3&gt;Getting Started&lt;/h3&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="529"/>
+        <location filename="../src/QtWindow.cpp" line="630"/>
         <source>&lt;p&gt;You need a &lt;b&gt;MIDI Piano Keyboard &lt;/b&gt; and a &lt;b&gt;MIDI interface&lt;/b&gt; for the PC. If you don&apos;t have a MIDI keyboard you can still try out PianoBooster using the PC keyboard, &apos;X&apos; is middle C.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="537"/>
+        <location filename="../src/QtWindow.cpp" line="638"/>
         <source>&lt;p&gt;PianoBooster works best with MIDI files that have separate left and right piano parts using MIDI channels 3 and 4.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="539"/>
+        <location filename="../src/QtWindow.cpp" line="640"/>
         <source>&lt;h3&gt;Setting Up&lt;/h3&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="207"/>
-        <location filename="../src/QtWindow.cpp" line="215"/>
-        <location filename="../src/QtWindow.cpp" line="239"/>
+        <location filename="../src/QtWindow.cpp" line="245"/>
+        <location filename="../src/QtWindow.cpp" line="253"/>
+        <location filename="../src/QtWindow.cpp" line="277"/>
         <source>PianoBooster MIDI File Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="216"/>
+        <location filename="../src/QtWindow.cpp" line="127"/>
+        <source>Options</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="254"/>
         <source>&quot;%1&quot; is not a MIDI File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="240"/>
+        <location filename="../src/QtWindow.cpp" line="278"/>
         <source>&quot;%1&quot; is not a valid MIDI file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="331"/>
+        <location filename="../src/QtWindow.cpp" line="363"/>
+        <source>&amp;About Piano Booster</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="364"/>
+        <source>Show the application&apos;s about box</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="366"/>
+        <source>About Qt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="373"/>
         <source>&amp;MIDI Setup ...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="333"/>
+        <location filename="../src/QtWindow.cpp" line="375"/>
         <source>Setup the MIDI input and output</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="533"/>
-        <source>&lt;p&gt;PianoBooster now includes a built-in sound generator called FluidSynth which requires a General MIDI (GM) SoundFont. Use the ‘Setup/MIDI Setup’ menu option and then the load button on the FluidSynth tab to install the SoundFont.&lt;/p&gt;</source>
+        <location filename="../src/QtWindow.cpp" line="405"/>
+        <source>&amp;UI settings ...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="540"/>
-        <source>&lt;p&gt;First use the &lt;i&gt;Setup/MIDI Setup&lt;/i&gt; menu and in the dialog box select the MIDI input and MIDI output interfaces that match your hardware. </source>
+        <location filename="../src/QtWindow.cpp" line="406"/>
+        <source>UI-related settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="542"/>
-        <source>Next use &lt;i&gt;File/Open&lt;/i&gt; to open the MIDI file &quot;.mid&quot; or a karaoke &quot;.kar&quot; file. Now select whether you want to just &lt;i&gt;listen&lt;/i&gt; to the music or &lt;i&gt;play along&lt;/i&gt; on the piano keyboard by setting the &lt;i&gt;skill&lt;/i&gt; level on the side panel. Finally when you are ready click the &lt;i&gt;play icon&lt;/i&gt; (or press the &lt;i&gt;space bar&lt;/i&gt;) to roll the music.</source>
+        <location filename="../src/QtWindow.cpp" line="407"/>
+        <source>Ctrl+U</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="458"/>
+        <source>Color theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="461"/>
+        <source>Default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="462"/>
+        <source>Light</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/QtWindow.cpp" line="546"/>
+        <source>UI settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="634"/>
+        <source>&lt;p&gt;PianoBooster now includes a built-in sound generator called FluidSynth which requires a General MIDI (GM) SoundFont. Use the ‘Setup/MIDI Setup’ menu option and then the load button on the FluidSynth tab to install the SoundFont.&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="641"/>
+        <source>&lt;p&gt;First use the &lt;i&gt;Setup/MIDI Setup&lt;/i&gt; menu and in the dialog box select the MIDI input and MIDI output interfaces that match your hardware. </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="643"/>
+        <source>Next use &lt;i&gt;File/Open&lt;/i&gt; to open the MIDI file &quot;.mid&quot; or a karaoke &quot;.kar&quot; file. Now select whether you want to just &lt;i&gt;listen&lt;/i&gt; to the music or &lt;i&gt;play along&lt;/i&gt; on the piano keyboard by setting the &lt;i&gt;skill&lt;/i&gt; level on the side panel. Finally when you are ready click the &lt;i&gt;play icon&lt;/i&gt; (or press the &lt;i&gt;space bar&lt;/i&gt;) to roll the music.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="647"/>
         <source>&lt;h3&gt;Hints on Playing the Piano&lt;/h3&gt;&lt;p&gt;For hints on how to play the piano see: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="548"/>
+        <location filename="../src/QtWindow.cpp" line="649"/>
         <source>Piano Hints</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="549"/>
+        <location filename="../src/QtWindow.cpp" line="650"/>
         <source>&lt;h3&gt;More Information&lt;/h3&gt;&lt;p&gt;For more help please visit the PianoBooster </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="551"/>
+        <location filename="../src/QtWindow.cpp" line="652"/>
         <source>website</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="552"/>
+        <location filename="../src/QtWindow.cpp" line="653"/>
         <source>the PianoBooster</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="552"/>
+        <location filename="../src/QtWindow.cpp" line="653"/>
         <source>FAQ</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="553"/>
+        <location filename="../src/QtWindow.cpp" line="654"/>
         <source>and the</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="553"/>
+        <location filename="../src/QtWindow.cpp" line="654"/>
         <source>user forum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="563"/>
+        <location filename="../src/QtWindow.cpp" line="666"/>
         <source>About Piano Booster</source>
         <translation>Piano Boosterについて</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="565"/>
+        <location filename="../src/QtWindow.cpp" line="669"/>
         <source>&lt;b&gt;PianoBooster - Version %1&lt;/b&gt; &lt;br&gt;&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="566"/>
+        <location filename="../src/QtWindow.cpp" line="670"/>
         <source>&lt;b&gt;Boost&lt;/b&gt; your &lt;b&gt;Piano&lt;/b&gt; playing skills!&lt;br&gt;&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="568"/>
+        <location filename="../src/QtWindow.cpp" line="672"/>
         <source>Copyright(c) L. J. Barman, 2008-2020; All rights reserved.&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="569"/>
+        <location filename="../src/QtWindow.cpp" line="673"/>
         <source>Copyright(c) Fabien Givors, 2018-2019; All rights reserved.&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="571"/>
+        <location filename="../src/QtWindow.cpp" line="674"/>
+        <source>Copyright(c) Marius Kittler, 2021-2026; All rights reserved.&lt;br&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="676"/>
         <source>This program is made available under the terms of the GNU General Public License version 3 as published by the Free Software Foundation.&lt;br&gt;&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="577"/>
+        <location filename="../src/QtWindow.cpp" line="681"/>
         <source>This program also contains RtMIDI: realtime MIDI i/o C++ classes&lt;br&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="578"/>
-        <source>Copyright(c) Gary P. Scavone, 2003-2019; All rights reserved.</source>
+        <location filename="../src/QtWindow.cpp" line="682"/>
+        <source>Copyright (c) 2003-2023 Gary P. Scavone</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="587"/>
-        <source>space</source>
-        <translation>スペース</translation>
+        <location filename="../src/QtWindow.cpp" line="685"/>
+        <source>Fallback icons from &lt;a href=&quot;https://invent.kde.org/frameworks/breeze-icons&quot;&gt;KDE/Breeze&lt;/a&gt; project (copyright © 2014 Uri Herrera &lt;uri_herrera@nitrux.in&gt; and others, see the according %1)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="600"/>
+        <source>space</source>
+        <translation type="vanished">スペース</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="705"/>
         <source>PC Keyboard ShortCuts</source>
         <translation>PCキーボードショートカット</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="602"/>
+        <location filename="../src/QtWindow.cpp" line="707"/>
         <source>&lt;h2&gt;&lt;center&gt;Keyboard shortcuts&lt;/center&gt;&lt;/h2&gt;&lt;p&gt;The following PC keyboard shortcuts have been defined.&lt;/p&gt;&lt;center&gt;&lt;table  border=&apos;1&apos; cellspacing=&apos;0&apos; cellpadding=&apos;4&apos; &gt;</source>
         <translation>&lt;h2&gt;&lt;center&gt;キーボードショートカット&lt;/center&gt;&lt;/h2&gt;&lt;p&gt;以下のショートカットが使えます。&lt;/p&gt;&lt;center&gt;&lt;table  border=&apos;1&apos; cellspacing=&apos;0&apos; cellpadding=&apos;4&apos; &gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="608"/>
+        <location filename="../src/QtWindow.cpp" line="713"/>
         <source>&lt;tr&gt;&lt;th&gt;Action&lt;/th&gt;&lt;th&gt;Key&lt;/th&gt;&lt;/tr&gt;</source>
         <translation>&lt;tr&gt;&lt;th&gt;アクション&lt;/th&gt;&lt;th&gt;キー&lt;/th&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="614"/>
+        <location filename="../src/QtWindow.cpp" line="719"/>
         <source>Choose the right hand</source>
         <translation>右手を選ぶ</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="615"/>
+        <location filename="../src/QtWindow.cpp" line="720"/>
         <source>Choose both hands</source>
         <translation>両手を選ぶ</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="616"/>
+        <location filename="../src/QtWindow.cpp" line="721"/>
         <source>Choose the left Hand</source>
         <translation>左手を選ぶ</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="617"/>
+        <location filename="../src/QtWindow.cpp" line="722"/>
         <source>Play from start toggle</source>
         <translation>スタート点から演奏</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="618"/>
+        <location filename="../src/QtWindow.cpp" line="723"/>
         <source>Play Pause Toggle</source>
         <translation>再生/静止ボタン</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="619"/>
-        <location filename="../src/QtWindow.cpp" line="620"/>
+        <location filename="../src/QtWindow.cpp" line="724"/>
+        <location filename="../src/QtWindow.cpp" line="725"/>
         <source>Increase the speed by 5%</source>
         <translation>速度を5%ずつ増加</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="621"/>
+        <location filename="../src/QtWindow.cpp" line="726"/>
         <source>Change to the Next Song</source>
         <translation>次の曲へ変更</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="622"/>
+        <location filename="../src/QtWindow.cpp" line="727"/>
         <source>Change to the Previous Song</source>
         <translation>前の曲へ変更</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="623"/>
+        <location filename="../src/QtWindow.cpp" line="728"/>
         <source>Change to the Next Book</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="624"/>
+        <location filename="../src/QtWindow.cpp" line="729"/>
         <source>Change to the Previous Book</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="626"/>
+        <location filename="../src/QtWindow.cpp" line="731"/>
         <source>&lt;tr&gt;&lt;td&gt;Fake Piano keys&lt;/td&gt;&lt;td&gt;X is middle C&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt; &lt;/center&gt;&lt;br&gt;</source>
         <translation>&lt;tr&gt;&lt;td&gt;仮想ピアノ鍵盤&lt;/td&gt;&lt;td&gt;XがミドルC&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt; &lt;/center&gt;&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="648"/>
+        <location filename="../src/QtWindow.cpp" line="747"/>
         <source>Open MIDI File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/QtWindow.cpp" line="649"/>
+        <location filename="../src/QtWindow.cpp" line="748"/>
         <source>MIDI Files</source>
         <translation type="unfinished"></translation>
     </message>
