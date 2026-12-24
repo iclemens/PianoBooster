@@ -170,7 +170,7 @@ public:
 
     void currentRowChanged(int currentRow);
     void examineMidiEvent(CMidiEvent event);
-    bool pianoPartConvetionTest();
+    bool pianoPartConvetionTest(bool oneHand);
     bool findLeftAndRightPianoParts();
     int guessKeySignature(int chanA, int chanB);
 

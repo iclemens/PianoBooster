@@ -83,7 +83,7 @@ void CTrackList::examineMidiEvent(CMidiEvent event)
 }
 
 // Returns true if there is a piano part on channels 3 & 4
-bool CTrackList::pianoPartConvetionTest()
+bool CTrackList::pianoPartConvetionTest(bool oneHand)
 {
     AnalyseItem left = m_midiChannels[CONVENTION_LEFT_HAND_CHANNEL];
     AnalyseItem right = m_midiChannels[CONVENTION_RIGHT_HAND_CHANNEL];
@@ -94,6 +94,10 @@ bool CTrackList::pianoPartConvetionTest()
             return true;
         }
     }
+    // The cases with one hand only are tried after findLeftAndRightPianoParts(), as files
+    // with both hands elsewhere often use channel 3 or 4 for one of them
+    if (!oneHand)
+        return false;
     // Right hand only channel 4 and no left hand on channel 3
     if (right.active() && !left.active()) {
         if (isPianoOrOrganPatch(right.firstPatch())) {
@@ -237,11 +241,11 @@ void CTrackList::refresh()
 
     if (CNote::bothHandsChan() != -2   ) { // -2 for not set -1 for not used
         m_song->setActiveChannel(CNote::bothHandsChan());
-    } else if (pianoPartConvetionTest()) {
+    } else if (pianoPartConvetionTest(false)) {
         m_song->setActiveChannel(CNote::bothHandsChan());
         ppLogInfo("Active both");
     }
-    else if (findLeftAndRightPianoParts()) {
+    else if (findLeftAndRightPianoParts() || pianoPartConvetionTest(true)) {
         m_song->setActiveChannel(CNote::bothHandsChan());
     } else {
         if (m_partsList.count() > 0) {
